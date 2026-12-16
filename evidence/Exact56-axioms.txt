@@ -1,0 +1,4 @@
+'FiveSix.value56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSix.extremizers56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSix.before56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSix.after56' depends on axioms: [propext, Classical.choice, Quot.sound]

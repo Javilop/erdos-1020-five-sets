@@ -1,0 +1,84 @@
+name: Lean proof verification
+# Long-running full build. Start manually from Actions on the published branch.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-proof-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  common:
+    name: Shared imports
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-lean
+        with:
+          group: common
+
+  tables:
+    name: ${{ matrix.group }} tables
+    needs: common
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [K5, K6]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-lean
+        with:
+          group: ${{ matrix.group }}
+
+  calculations:
+    name: ${{ matrix.group }}
+    needs: tables
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: K5-part1
+            tables: K5
+          - group: K5-part2
+            tables: K5
+          - group: K6-part1
+            tables: K6
+          - group: K6-part2
+            tables: K6
+          - group: K6-part3
+            tables: K6
+          - group: K6-part4
+            tables: K6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-lean
+        with:
+          group: ${{ matrix.group }}
+          tables: ${{ matrix.tables }}
+
+  report:
+    name: Final theorems, axiom checks and kernel replay
+    needs: calculations
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-lean
+        with:
+          group: report

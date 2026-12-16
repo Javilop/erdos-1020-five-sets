@@ -1,0 +1,24 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Javi Lopez
+
+The license covers the manuscript "Five-sets with no five or six pairwise disjoint members"
+(paper.pdf and paper.tex), the original explanatory notes and the original
+contributions to the standalone certificate tables and numerical results
+in certificates/, evidence/ and verification.json,
+where such rights apply. It does not impose restrictions on the use of mathematical
+facts, ideas, formulas or results as such.
+
+Please credit Javi Lopez, identify this work by title and version or
+commit, link to the license, retain existing attribution and indicate
+changes. These permissions include commercial reuse, subject to the
+license terms.
+
+License and attribution information
+https://creativecommons.org/licenses/by/4.0/
+Full terms
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+The original software, including the Lean proofs as code, is separately
+licensed under MIT. Third-party material retains its existing terms. See
+LICENSE and THIRD-PARTY-NOTICES.md.

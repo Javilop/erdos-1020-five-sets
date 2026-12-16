@@ -1,0 +1,16 @@
+r=5 k=6 a=2024/625 margin=88173/31250000 rows=[180683, 7511, 9019, 18843, 17011, 0] OK
+OK 233067 rows, 142506 coordinates, 55629 saturated. Weight 2024/625, margin at least 176346/100000/625.
+Counts by t: 180683 7511 9019 18843 17011 0
+Positive control, split the first weight:
+r=5 k=6 a=2024/625 margin=88173/31250000 rows=[180684, 7511, 9019, 18843, 17011, 0] OK
+OK 233068 rows, 142506 coordinates, 55629 saturated. Weight 2024/625, margin at least 176346/100000/625.
+Counts by t: 180684 7511 9019 18843 17011 0
+Rejected by both verifiers: missing saturated inequality
+Rejected by both verifiers: different coefficient
+Rejected by both verifiers: exaggerated margin
+Rejected by both verifiers: unknown ID
+Rejected by both verifiers: forbidden repeats
+Rejected by both verifiers: negative weight
+Rejected by both verifiers: reversed inclusion
+Rejected by both verifiers: zero scale
+All checks passed.

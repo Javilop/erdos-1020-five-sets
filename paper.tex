@@ -1,0 +1,596 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=26mm,right=26mm,top=26mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\definecolor{blueblack}{HTML}{183348}
+\definecolor{accent}{HTML}{106454}
+\usepackage{fontspec}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf,BoldItalicFont=texgyrepagella-bolditalic.otf]
+\usepackage{unicode-math}
+\setmathfont{texgyrepagella-math.otf}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\textcolor{accent}{\textsc{Erdős 1020}}}
+\rhead{\small\textcolor{blueblack}{Five-sets with bounded matching number}}
+\lfoot{\small\textcolor{blueblack}{Javi Lopez \enspace/\enspace 16 December 2026}}
+\rfoot{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\G}{\mathcal G}
+\newcommand{\T}{\mathcal T}
+\newcommand{\B}{\mathcal B}
+\newcommand{\PL}{\mathcal P}
+\newcommand{\Pa}{\mathcal A}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\parskip}{3.3pt}
+\raggedbottom
+\newcommand{\D}{\mathcal D}
+\newcommand{\F}{\mathcal F}
+\newcommand{\W}{\mathcal W}
+\newcommand{\om}{\Omega}
+\newcommand{\dif}{\mathbin{\backslash}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\bs}{\boldsymbol}
+
+\hypersetup{pdftitle={Five-sets with no five or six pairwise disjoint members},pdfauthor={Javi Lopez}}
+\setlength{\parindent}{0pt}
+\newcommand{\repo}{\href{https://github.com/Javilop/erdos-1020-five-sets}{\texttt{github.com/Javilop/erdos-1020-five-sets}}}
+\newcommand{\size}[1]{\lvert #1\rvert}
+\newcommand{\ee}{\mathcal E}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\xx}{\mathcal X}
+\newcommand{\uu}{\mathcal U}
+\newcommand{\llabel}[1]{{\small\sffamily\color{accent}\bfseries #1}}
+\newcommand{\sectionpage}[1]{\newpage\section{#1}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\Ss}{\mathcal S}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Y}{\mathcal Y}
+\newcommand{\sh}{\partial}
+\newcommand{\capN}{\binom{[m]}r}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\fs}{\mathrm f}
+\newcommand{\cmp}{\preceq}
+\newcommand{\shrt}[1]{\texttt{\small #1}}
+\begin{document}
+\thispagestyle{empty}
+\llabel{EXTREMAL SET THEORY}\hfill{\small 16 December 2026}
+\par\vspace{7pt}
+{\LARGE\bfseries\color{blueblack}Five-sets with no five or six\\[2pt]
+pairwise disjoint members\par}
+\vspace{4pt}
+{\large Javi Lopez}\hfill{\small\textcolor{accent}{Version 1}}
+\par\vspace{8pt}
+\hrule
+\medskip
+\textbf{Abstract.}
+We determine the largest size of a family of five-element sets with no
+$k$ pairwise disjoint members, for $k\in\{5,6\}$ and every ground-set size.
+We also determine all equality cases. A sufficient condition for the
+Erdős matching formula at a fixed pair $(r,k)$ is a single weighted
+inequality for $(r-1)$-sets and $r$-sets on $rk-1$ points. We prove
+the implication, including rigidity when the two candidate sizes differ.
+For the indicated pairs we verify the finite inequalities by nonnegative
+integer combinations of local constraints. A path through the large sets
+allows us to subtract overlaps while retaining validity for every
+zero-one family.
+
+\section{The results}
+Write $[n]=\{1,\ldots,n\}$. A matching in a family of sets is a collection
+of pairwise disjoint members. Let $\fs(n,r,k)$ denote the largest size of
+a subfamily of $\binom{[n]}r$ without a matching of size $k$. We use $k$
+for the \emph{forbidden} size, so the matching number is at most $k-1$.
+For $r=5$ put
+\[
+  C_k=\binom{5k-1}{5},\qquad S_k(n)=\binom n5-\binom{n-k+1}5\quad(n\ge k).
+\]
+\begin{theorem}\label{main}
+For every $k$ in the table and every $n\ge0$, with $b=b_k$,
+\[
+ \fs(n,5,k)=
+ \begin{cases}
+  \binom{\min(n,5k-1)}5 & n\le b,\\
+  S_k(n) & n>b .
+ \end{cases}
+\]
+Up to relabelling, the only extremal family in the first range is the
+family of all five-sets on $\min(n,5k-1)$ points. In the second range
+it is the family of all five-sets meeting a fixed $(k-1)$-set.
+\end{theorem}
+
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$k$ & $5k-1$ & $b$ & $C_k$ & $S_k(b)$ & $S_k(b+1)$\\
+\midrule
+5 & 24 & 26 & 42,504 & 39,446 & 47,081\\
+6 & 29 & 31 & 118,755 & 104,131 & 120,646\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the maximum when six disjoint five-sets are forbidden jumps
+from $118{,}755$ at 31 points to $120{,}646$ at 32 points.
+At each displayed $b$, the complete family is strictly larger than
+the family meeting $k-1$ centres. At $b+1$ the inequality reverses.
+Monotonicity of $S_k$ then gives exactly one transition for $n\ge 5k-1$.
+\par\medskip
+{\small\repo}
+
+\sectionpage{The local inequality}
+Erdős's matching conjecture~\cite{erdos} predicts, for $n\ge rk-1$,
+\begin{equation}\label{formula}
+ \fs(n,r,k)=\max\left\{\binom{rk-1}{r},
+                 \binom nr-\binom{n-k+1}r\right\}.
+\end{equation}
+The two terms count a complete family and a family meeting $k-1$ centres.
+Both avoid $k$ disjoint sets. The conjecture is listed as
+\href{https://www.erdosproblems.com/1020}{Erdős problem 1020}.
+
+\paragraph{Context.}
+Frankl~\cite{frankl} proved the formula when
+$n\ge(2k-1)r-k+1$. Between $n=5k$ and this range the intervals are
+$26\le n\le40$ for $k=5$ and $31\le n\le49$ for $k=6$.
+These comparisons locate the finite cases covered here, without
+claiming priority for every value. Large-parameter results include
+\cite{chi,largeN,largeS}. We use the trace perspective of Hou, Hu and
+Liu~\cite[Section 2]{hou} for four-sets. The computations in
+\cite{roman,bm} treat different pairs. Our certificates for $r=5$ and
+$k\in\{5,6\}$ prove a two-layer inequality and yield the
+formula and all equality cases for every $n$.
+
+\paragraph{Notation.}
+Fix $r\ge2$ and $k\ge3$. Put
+\[
+ p=r-1,\qquad m=rk-1,\qquad d=k(r-1)=m-k+1,\qquad
+ S_j=\binom mj-\binom dj .
+\]
+In this notation $S_j$ counts $j$-sets on $[m]$ meeting $[k-1]$.
+For equal-size sets write $A\cmp B$ if each element of $A$ in increasing
+order is at most its counterpart in $B$. A family is shifted if it is
+closed downwards under this order. A pair
+\[
+ H\subseteq\binom{[m]}p,\qquad G\subseteq\binom{[m]}r
+\]
+is \emph{admissible} if both are shifted, every $r$-set containing
+a member of $H$ belongs to $G$, and no partition of $[m]$ has one part
+in $H$ and $k-1$ parts in $G$. Set $Y=\binom{[m]}r\dif G$.
+The condition used throughout is
+\begin{equation}\label{local}
+ \boxed{\quad S_p\,|Y|\ \ge\ \binom dr |H|\quad}
+ \qquad\text{for every admissible pair.}
+\end{equation}
+The complete example $(H,G)=(\varnothing,\binom{[m]}r)$ and the pair
+of layers meeting $[k-1]$ both give equality.
+
+\begin{proposition}\label{reduction}
+If \eqref{local} holds at $(r,k)$, then \eqref{formula} holds for
+all $n\ge m$. If the two values in \eqref{formula} differ, the extremal
+family is unique up to relabelling.
+\end{proposition}
+We prove this implication in Sections~3--6. Sections~7 and~8 verify
+its hypothesis for the pairs of Theorem~\ref{main}.
+\sectionpage{Compression and traces}
+A shift at $i<j$ replaces $j$ by $i$ in every member containing $j$
+but not $i$, whenever the resulting set is absent. It preserves the
+size of the family. To see that it cannot create a matching, consider
+a matching after the shift. At most one of its members is new, since
+each new member contains $i$. Replace that member by its original
+version. If the matching also used a member containing $j$, the latter
+survived the shift because its $i$-version was already present.
+Switching this second member to its $i$-version recovers a matching
+in the original family. Each nontrivial shift strictly decreases
+the sum of the labels over all members. Thus repeated shifts terminate.
+
+Assume $n\ge m+1$. Let $\F$ be shifted, $r$-uniform on $[n]$, without
+a matching of size $k$. For $0\le j\le r$ define
+\[
+  D_j=\left\{A\in\binom{[m]}j:
+      E\cap[m]\subseteq A\ \text{for some } E\in\F\right\},
+  \qquad Z_j=\binom{[m]}j\dif D_j .
+\]
+Each $D_j$ is shifted. Indeed, move a label of $A$ to an earlier
+unused label. If that label of $A$ occurred in the witnessing trace,
+make the same move in $E$. Otherwise retain the witness.
+The $D_j$ are upward closed across the layers, and
+$\sh Z_j\subseteq Z_{j-1}$ for $1\le j\le r$, where $\sh$ denotes the lower shadow.
+
+\begin{lemma}\label{trace}
+The pair $H=D_p$, $G=D_r$ is admissible. Moreover $G=\F\cap\binom{[m]}r$
+and $A\cup\{m+1\}\in\F$ for every $A\in H$.
+\end{lemma}
+\begin{proof}
+Complete a witnessing trace to the prescribed $r$-set inside $[m]$ by
+moving exterior labels to the missing interior positions. For a prescribed
+$p$-set, perform the same operation leaving one exterior position.
+Move the final exterior label to $m+1$ if necessary. These moves
+establish the assertions about membership in $\F$. A forbidden
+partition of $[m]$ would now give a matching in $\F$ by adjoining
+$m+1$ to its small part. The other requirements follow immediately
+from the definition of the layers.
+\end{proof}
+
+\begin{lemma}\label{mixed}
+No admissible $H\cup G$ contains a matching of size $k$.
+\end{lemma}
+\begin{proof}
+Such a matching must have $t\ge1$ small parts since $kr>m$.
+It leaves $t-1$ unused labels. Adjoin one to each of $t-1$ small
+parts. The extension property places all of them in $G$, yielding
+the forbidden partition.
+\end{proof}
+With $u=n-m$, counting the actual traces gives the useful overestimate
+\begin{equation}\label{count}
+  |\F|\le \sum_{j=0}^r\binom u{r-j}|D_j|.
+\end{equation}
+The inequality allows every exterior completion, even if a particular
+completion is absent.
+
+\sectionpage{A shadow estimate}
+For $\A\subseteq\binom{[m]}{j+1}$ let $\sh\A$ consist of all $j$-sets
+contained in members of $\A$. The Kruskal--Katona theorem
+\cite{kruskal,katona} says that, at a fixed size, an initial segment
+in colexicographic order minimizes the shadow. In colex order the later
+of two distinct sets contains the largest element of their symmetric
+difference.
+
+\begin{lemma}\label{chord}
+If $1\le j<d<m$ and $|\A|\ge\binom d{j+1}$, then
+\[
+ \frac{\binom mj-|\sh\A|}{\binom mj-\binom dj}\le
+ \frac{\binom m{j+1}-|\A|}{\binom m{j+1}-\binom d{j+1}}.
+\]
+\end{lemma}
+\begin{proof}
+Take a colex initial segment. The full layer is immediate.
+Otherwise let $q$ be maximal with $\binom q{j+1}\le|\A|$. The segment
+consists of the full $(j+1)$-layer on $[q]$, together with $b$ sets
+containing $q+1$. Delete $q+1$ from these last sets to form a family
+$\B$ of $b$ $j$-sets. Thus
+\[
+ |\A|=\binom q{j+1}+b,\qquad
+ |\sh\A|=\binom qj+|\sh\B|,\qquad
+ |\sh\B|\ge\frac{jb}{q+1-j}.
+\]
+The last inequality counts incidences between $\B$ and its shadow.
+The points $(\binom a{j+1},\binom aj)$ for $d\le a\le m$ have
+successive slopes $j/(a+1-j)$ by Pascal's identity. These slopes decrease.
+Consequently the broken line joining them lies above the chord between
+its endpoints. The three displayed relations place $(|\A|,|\sh\A|)$
+on or above that broken line. The chord gives the stated inequality.
+\end{proof}
+
+\begin{lemma}\label{kkfull}
+If $p\ge1$, $d>p+1$, $|Y|\ge\binom d{p+1}$ and $|\sh Y|\le\binom dp$,
+then $Y$ contains every $(p+1)$-set on some $d$ points.
+\end{lemma}
+\begin{proof}
+Retain exactly $\binom d{p+1}$ members. If more than $d$ points occur,
+some point has positive degree $b<\binom{d-1}p$, by averaging.
+Split at that point into the deletion $\A$ and link $\B$. The link has
+$|\sh\B|>pb/(d-p)$. To see strictness, compress the link in colex order
+onto $d-1$ points. Incidence counting gives the weak bound, and equality
+would force the nonempty compressed family to be closed under all
+one-point exchanges, contradicting $b<\binom{d-1}p$.
+The deletion has size $\binom d{p+1}-b$, hence
+$|\sh\A|\ge\binom dp-pb/(d-p)$ by the last segment of the preceding
+proof. The shadow has at least $|\sh\A|+|\sh\B|$ members, a contradiction.
+On at most $d$ points the retained family must be complete.
+\end{proof}
+
+\sectionpage{Interpolation for every population}
+Assume \eqref{local} and let $H,G$ be the trace pair of Lemma~\ref{trace}.
+Write
+\[
+ \alpha=\frac{|H|}{S_p},\qquad Y=Z_r .
+\]
+We have $0\le\alpha\le1$. Indeed, if $\alpha>1$ then
+$|Y|\ge\binom dr$ by \eqref{local}. Kruskal--Katona gives
+$|\sh Y|\ge\binom dp$, whereas $\sh Y\subseteq Z_p$ and
+$|Z_p|=\binom mp-|H|<\binom dp$.
+
+\begin{lemma}\label{lower}
+For $0\le j\le p$ we have $|D_j|\le\alpha S_j$.
+\end{lemma}
+\begin{proof}
+We have $|Z_p|\ge\binom dp$. Repeated application of the shadow
+bound gives $|Z_j|\ge\binom dj$ down to $j=0$.
+In particular $D_0=\varnothing$. For $1\le j<p$, apply
+Lemma~\ref{chord} to $Z_{j+1}$. Since its shadow is in $Z_j$,
+\[
+ \frac{|D_j|}{S_j}\le\frac{|D_{j+1}|}{S_{j+1}} .
+\]
+The last ratio in this chain is $|H|/S_p$.
+\end{proof}
+
+The $r$-layer costs exactly $|Y|$ missing sets. Inserting the local
+inequality and Lemma~\ref{lower} in \eqref{count} gives
+\begin{align}
+ |\F|&\le \binom mr-\alpha\binom dr+
+     \alpha\sum_{j=0}^{p}\binom u{r-j}
+                 \left(\binom mj-\binom dj\right)\notag\\
+ &= (1-\alpha)\binom mr+\alpha\left(\binom nr-\binom{n-k+1}r\right).
+ \label{interp}
+\end{align}
+The second line is Vandermonde's identity, since $d+u=n-k+1$.
+This proves the upper bound. The two examples give the lower bound.
+If $n\le m$ all $r$-sets may be taken and the unique extremizer is
+the full layer.
+
+\paragraph{Equality for shifted families.}
+If the first term in the maximum is strictly larger, equality in
+\eqref{interp} forces $\alpha=0$. Every member lies on $[m]$, and
+all such members must occur. If the second term is strictly larger,
+then $\alpha=1$. Now $|Y|\ge\binom dr$ and
+$|\sh Y|\le|Z_p|=\binom dp$. Lemma~\ref{kkfull} gives a $d$-set
+$T\subseteq[m]$ with $\binom Tr\subseteq Y$. Every member of $\F$
+meets $[m]\dif T$. Otherwise its trace inside $T$ extends to an
+$r$-set in $T$, contradicting the definition of $Y$. Equality of sizes
+gives the full family through these $k-1$ centres.
+\sectionpage{Reversing one shift}
+It remains to recover equality before shifting. Let $\F$ have no matching
+of size $k$, and let $M$ be its shift at $i<j$. Put $q=k-2\ge1$.
+For a $p$-set $A$ avoiding $i,j$ write $iA=A\cup\{i\}$ and define $jA$
+similarly. A tail $A$ is variable if $iA\in M$ and $jA\notin M$.
+The only freedom in recovering $\F$ is to choose, for every variable
+tail, exactly one of $iA,jA$.
+
+Join two variable tails $A,B$ when they are disjoint and $M$ contains
+$q$ pairwise disjoint sets avoiding
+\[
+  U=A\cup B\cup\{i,j\}.
+\]
+All these $q$ sets already lie in $\F$, as they contain neither shifted
+point. Adjacent tails must have the same choice. Otherwise the two
+chosen sets and the other $q$ sets give a matching of size $k$ in $\F$.
+
+\begin{lemma}\label{reverse}
+Suppose $n\ge rk$ and $M$ is one of the two extremal models.
+Then either there are no variable tails or their graph is connected.
+\end{lemma}
+\begin{proof}
+For $M=\binom Wr$ with $|W|=rk-1$, a variable tail forces $i\in W$,
+$j\notin W$. The tails are exactly the $p$-subsets of $W\dif\{i\}$.
+For two disjoint tails at most $2r-1$ points of $W$ are used by $U$,
+leaving at least $qr$ points for the extra sets.
+
+For the other model write $C$ for the $k-1$ centres. A variable tail
+forces $i\in C$, $j\notin C$, and the tails are all $p$-subsets
+of $[n]\dif(C\cup\{j\})$. Two disjoint tails leave all $q$ centres
+of $C\dif\{i\}$ outside $U$ and $n-2r\ge qr$ points there in total.
+Assign one centre to each extra set and complete the sets disjointly.
+
+In both cases the graph joins every pair of disjoint $p$-sets on a
+ground set of size at least $2p+1$. Two $p$-sets differing in a single
+point have a common disjoint $p$-set, since their union has $p+1$ points.
+Single-point exchanges connect any two $p$-sets, proving the claim.
+\end{proof}
+All variable tails therefore make one common choice. The original
+family is $M$ or its image under the transposition $(i\,j)$.
+Reversing the finite sequence of shifts proves the rigidity assertion
+of Proposition~\ref{reduction}.
+
+\sectionpage{Local inequalities with overlap subtraction}
+Let $x(A)=\ind_{A\in H}$ for $p$-sets and $y(B)=\ind_{B\in Y}$ for
+$r$-sets. Thus $x$ is decreasing and $y$ is increasing in $\cmp$.
+For equal-size sets write $B\wedge C$ for the set whose increasing
+list is the coordinatewise minimum of their increasing lists.
+
+\paragraph{A feasible list.}
+Take a list of $k$ sets, each of size $p$ or $r$, allowing repetition.
+Sort all entries with multiplicity to give $a_1\le\cdots\le a_L$.
+If $a_j\ge j$ for every $j$, the list can be shifted to pairwise
+disjoint sets. Assign label $j$ to the occurrence in position $j$.
+Occurrences from any one set retain their order. Each resulting
+set is below the original in $\cmp$. By Lemma~\ref{mixed}, an admissible
+pair cannot contain every listed set at its designated level.
+
+\begin{lemma}\label{path}
+Suppose a feasible list consists of copies of one $p$-set $A$ and the
+$r$-sets $B_1,\ldots,B_\ell$, with at least one copy of $A$.
+Extra copies of $B_1$ are allowed. Then, for $\ell\ge1$,
+\begin{equation}\label{pathineq}
+ x(A)+\sum_{j=1}^{\ell-1} y(B_j\wedge B_{j+1})
+       \ \le\ \sum_{j=1}^{\ell} y(B_j).
+\end{equation}
+For $k$ feasible copies of $A$ we have $x(A)=0$.
+\end{lemma}
+\begin{proof}
+If $x(A)=1$, some $B_i$ is missing, so $y(B_i)=1$.
+Choose such a position $i$ as the root of the path $1,\ldots,\ell$.
+When $x(A)=0$ choose any position. For each adjacent pair,
+$y(B_j\wedge B_{j+1})$ is at most the $y$-value of either endpoint.
+Assign the term to the endpoint further from the root. This uses
+each nonroot position once. The root covers $x(A)$. For the final
+assertion use feasibility and Lemma~\ref{mixed} directly.
+\end{proof}
+\begin{center}
+\begin{tikzpicture}[x=1.36cm,y=1cm,>=stealth]
+ \foreach \i in {1,2,4,5}{
+   \draw[blueblack,fill=blueblack!4,thick] (\i,0) circle (.32cm);
+   \node at (\i,0) {$B_{\i}$};}
+ \draw[accent,fill=accent!12,thick] (3,0) circle (.32cm);
+ \node[text=accent] at (3,0) {$B_3$};
+ \foreach \i/\j in {3/2,2/1,3/4,4/5}
+   \draw[accent,->,thick,shorten <=.36cm,shorten >=.36cm] (\i,0)--(\j,0);
+ \node[text=accent,below] at (3,-.36) {\small $x(A)\le y(B_3)$};
+\end{tikzpicture}
+\end{center}
+The subtraction matters when several missing sets could pay for
+the same $x(A)$. For example, if $y(B_j\wedge B_{j+1})=1$, both
+endpoints are missing but the right side can lose one unit.
+
+\sectionpage{The certificates}
+\begin{lemma}\label{numeric}
+For $r=5$ and $k\in\{5,6\}$ every admissible pair satisfies
+the inequality in its row.
+\[
+\begin{array}{c|c|r|r|r|r}
+ k & \text{inequality} & S_4 & \binom d5 &
+  \text{columns} & \text{rows}\\ \hline
+ 5 & 5{,}168|H|\le 1{,}927|Y| & 5{,}781 & 15{,}504 & 53{,}130 & 76{,}424\\
+ 6 & 2{,}024|H|\le 625|Y| & 13{,}125 & 42{,}504 & 142{,}506 & 233{,}067\\
+\end{array}
+\]
+\end{lemma}
+\begin{proof}[Proof by integer certificates]
+Index the columns by the four-sets, then the five-sets, in lexicographic
+order within each layer. Call their values $z_i$. Number the columns
+from zero. The text files also use labels starting at zero, so that
+the scheduling test reads $a_j\ge j$ with $j$ starting at zero.
+
+Each row describes $\sum_{i\in P}z_i\le\sum_{i\in N}z_i$
+with multiplicities and a positive integer weight $w$. Only the
+following justifications occur.
+\begin{enumerate}[label=(\roman*),nosep,leftmargin=2em]
+ \item A comparison within a layer, using the monotonicity of $x$ or $y$.
+ \item A feasible list with just one kind of small set, giving
+       $x(A)\le\sum_i y(B_i)$, including the empty sum when feasible.
+       For a single repeated large set one copy suffices on the right.
+ \item The path inequality~\eqref{pathineq}, with all meets recomputed.
+\end{enumerate}
+For a row of the table write its target as $a|H|\le b|Y|$ and take
+$D=10^5$. Start the integer balance of each small column at $-Da$,
+and of each large column at $Db$. Add $w$ to each occurrence in $P$
+and subtract $w$ for each in $N$. The independent checks give
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$k$ & Rows of type (iii) & Zero balances & Least positive balance\\
+\midrule
+5 & 25,137 & 21,285 & 768,538\\
+6 & 52,384 & 55,629 & 176,346\\
+\bottomrule
+\end{tabular}
+\end{center}
+All balances $c_i$ are nonnegative. Hence
+\[
+ 0\le \sum_i c_i z_i
+  =D\big(b|Y|-a|H|\big)+
+     \sum_{\rm rows} w\left(\sum_{i\in P}z_i-\sum_{i\in N}z_i\right)
+  \le D\big(b|Y|-a|H|\big).
+\]
+Each target has $a/b=\binom d5/S_4$, as required.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Apply Proposition~\ref{reduction}. The comparisons on page~1 are strict.
+Monotonicity of $S_k(n)$ gives the two asserted ranges.
+\end{proof}
+\sectionpage{Checking the proof}
+\paragraph{Certificate files.}
+The distribution contains one \texttt{path\_5\_k.txt.gz} per forbidden
+matching size $k$. Each uncompressed file starts with $r,k,D$ and
+a lower bound on the positive balance outside the reference support.
+A subsequent line has fields
+\[
+  w,\quad t,\quad i,\quad j_1,\ldots,j_\ell .
+\]
+An empty tail specifies feasible copies of the small set $i$. With
+$t=0$, a single index in the same layer specifies a comparison.
+The remaining $t=0$ rows use a small source and a list of large targets
+without overlap subtraction. A single target may stand for several
+copies. The check tries each allowed multiplicity. For $t>0$ the row
+uses $t$ copies of the small source and $\ell=k-t$ large targets.
+The check reconstructs the meets from consecutive targets.
+
+\paragraph{Independent integer arithmetic.}
+Run \texttt{python3 check.py} at the repository root with a C++17
+compiler available. The Python program works with ordered lists and
+unbounded integers. The C++ program uses sets encoded as bit masks
+and bounded integer arithmetic. They check the original file, accept
+splitting one multiplier into two, and reject eight malformed or
+mathematically invalid variants per case. Numerical optimization
+was used to find the weights. Its output has no role in the proof
+until the integer inequalities have been checked.
+
+\paragraph{Lean.}
+The development uses Lean and Mathlib v4.33.1. \shrt{Enunciado.lean}
+uses the definitions of \shrt{Erdos1020.f} and its dependencies from
+Formal Conjectures~\cite{fc}. We adapted the formal compression lemmas
+from Bence-Muk's development~\cite{bmcode}.
+The implication and rigidity statements are \shrt{TwoLevels.formula}
+and \shrt{TwoLevels.shape}. The theorems \shrt{TwoLevels.transition}
+and \shrt{TwoLevels.classified} cover populations on both sides
+of an explicit integral transition.
+
+For the finite estimates, the Lean input is a separate representation
+of the rows. A column is encoded by the numbers of elements in successive
+initial segments. Comparing these numbers checks dominance. Adding
+the words and testing every prefix checks the scheduling condition.
+The kernel checks the validity of the column enumeration, the updates
+to the integer balances and the final signs. The helper
+\shrt{kernel\_rfl} supplies a reflexivity term for a closed equality.
+The kernel checks the resulting definitional equality.
+
+For $k=5,6$ the files \shrt{Exact55.lean} and \shrt{Exact56.lean}
+prove the values and the equality cases for every $n$.
+The review file \shrt{Check1020.lean} proves the two specializations
+in the notation of Formal Conjectures. The final theorems use only
+\shrt{propext}, \shrt{Classical.choice} and \shrt{Quot.sound}.
+\par\medskip
+{\small\repo}
+
+\sectionpage{Provenance and references}
+\paragraph{Use of AI.}
+The author directed an investigation using OpenAI Codex. The system
+contributed to the mathematics, the numerical search, the software,
+the Lean development and the writing. The author takes responsibility
+for the manuscript. External mathematical review is pending.
+
+\paragraph{Scope.}
+The finite verifications concern uniformity five and exactly the
+forbidden matching sizes in Theorem~\ref{main}. Proposition~\ref{reduction}
+is an implication with hypothesis~\eqref{local}.
+
+\begingroup\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{10}
+\setlength{\itemsep}{2pt}
+\bibitem{bm} D.-A. Bence-Muk.
+\emph{The Erdős Matching Conjecture for families with no three pairwise
+disjoint edges: the cases $r=4,5$ and $6$}.
+\href{https://arxiv.org/abs/2612.17085}{arXiv:2612.17085}.
+\bibitem{bmcode} D.-A. Bence-Muk.
+\href{https://github.com/bence-muk/erdos-matching-k3/blob/ba22d9910ec26a587a12d1aea72563448c012127/lean/LeanVerifier/Solved/Erdos1020R4K3.lean}{\emph{Erdos1020R4K3.lean}}.
+Revision \texttt{ba22d99}, MIT license.
+\bibitem{chi} C. Chi, S. Sun and Y. Wang.
+\emph{A Proof of the Erdős Matching Conjecture for Large Matchings
+via Sharp Tail Probability for Sums of i.i.d. Nonnegative Random Variables}.
+\href{https://arxiv.org/abs/2610.16203}{arXiv:2610.16203}, Theorem 1.4.
+\bibitem{erdos} P. Erdős. A problem on independent $r$-tuples.
+\emph{Ann. Univ. Sci. Budapest. Eötvös Sect. Math.} \textbf{8} (1965), 93--95.
+\bibitem{frankl} P. Frankl. Improved bounds for Erdős' matching conjecture.
+\emph{J. Combin. Theory Ser. A} \textbf{120} (2013), 1068--1072.
+\bibitem{fc} Google DeepMind and contributors.
+\href{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1020.lean}{\emph{Formal Conjectures, Erdős problem 1020}}.
+Revision \texttt{9097e2f}, Apache 2.0.
+\bibitem{hou} J. Hou, C. Hu and X. Liu. \emph{The Erdős Matching
+Conjecture for 4-uniform hypergraphs}.
+\href{https://arxiv.org/abs/2605.26060v2}{arXiv:2605.26060v2}.
+\bibitem{largeN} E. Iarovikova, M. Koshelev, A. Kupavskii, F. Noskov,
+Y. Shubin, G. Sokolov, N. Terekhov and A. Tian.
+\emph{The Erdős matching conjecture for large $n$}.
+\href{https://arxiv.org/abs/2612.23446}{arXiv:2612.23446}.
+\bibitem{katona} G. O. H. Katona. A theorem of finite sets.
+In \emph{Theory of Graphs}, Academic Press, 1968, 187--207.
+\bibitem{kruskal} J. B. Kruskal. The number of simplices in a complex.
+In \emph{Mathematical Optimization Techniques}, University of California Press,
+1963, 251--278.
+\bibitem{roman} Roman Labs.
+\href{https://api.scinet.pub/f/aec4527d-0276-45b3-82ab-98aa3f965d75}{\emph{Erdős matching conjecture (\#1020) confirmed by exact
+computation in five complete open windows}}. SciNet, 27 July 2026.
+\bibitem{largeS} J. Wen and B. Lv.
+\emph{The Erdős matching theorem for large $s$}.
+\href{https://arxiv.org/abs/2612.23585}{arXiv:2612.23585}.
+\end{thebibliography}
+\endgroup
+\end{document}

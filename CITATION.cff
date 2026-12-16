@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the accompanying paper and the exact commit used for a verification."
+title: "Five-sets with no five or six pairwise disjoint members"
+authors:
+  - family-names: Lopez
+    given-names: Javi
+version: 1.0.0
+repository-code: "https://github.com/Javilop/erdos-1020-five-sets"
+keywords:
+  - extremal combinatorics
+  - matching number
+  - uniform hypergraphs
+  - Lean
+preferred-citation:
+  type: unpublished
+  title: "Five-sets with no five or six pairwise disjoint members"
+  authors:
+    - family-names: Lopez
+      given-names: Javi
+  year: 2026
+  url: "https://github.com/Javilop/erdos-1020-five-sets/blob/main/paper.pdf"

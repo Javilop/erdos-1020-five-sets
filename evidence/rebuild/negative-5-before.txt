@@ -1,0 +1,6 @@
+Altered.lean:2:40: error: Type mismatch
+  Five.before55
+has type
+  Erdos1020.f 26 5 5 = 42504
+but is expected to have type
+  Erdos1020.f 26 5 5 = 42505

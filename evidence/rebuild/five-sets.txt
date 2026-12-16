@@ -1,0 +1,34 @@
+Five.counted {H G : TwoLevels.Family 24} (h : TwoLevels.Allowed 24 4 5 H G) :
+  Finset.card H * 516800000 ≤ (Nat.choose 24 5 - Finset.card G) * 192700000
+'Five.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.local55 : TwoLevels.LocalBound 5 5
+'Five.local55' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.erdos_1020_5_5 (n : ℕ) (hn : 24 ≤ n) :
+  Erdos1020.f n 5 5 = max (Nat.choose 24 5) (n.choose 5 - (n - 5 + 1).choose 5)
+'Five.erdos_1020_5_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.value55 (n : ℕ) : Erdos1020.f n 5 5 = if n ≤ 26 then (min n 24).choose 5 else n.choose 5 - (n - 5 + 1).choose 5
+'Five.value55' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.extremizers55 {n : ℕ} (F : Finset (Finset (Fin n))) (s : Set.Sized 5 ↑F) (no : ¬F.HasHypergraphMatching 5)
+  (sz : F.card = Erdos1020.f n 5 5) : (n ≤ 26 → TwoLevels.IsComplete F 5 (min n 24)) ∧ (26 < n → TwoLevels.isStar F 5 4)
+'Five.extremizers55' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.before55 : Erdos1020.f 26 5 5 = 42504
+'Five.before55' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five.after55 : Erdos1020.f 27 5 5 = 47081
+'Five.after55' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.counted {H G : TwoLevels.Family 29} (h : TwoLevels.Allowed 29 4 6 H G) :
+  Finset.card H * 202400000 ≤ (Nat.choose 29 5 - Finset.card G) * 62500000
+'FiveSix.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.local56 : TwoLevels.LocalBound 5 6
+'FiveSix.local56' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.erdos_1020_5_6 (n : ℕ) (hn : 29 ≤ n) :
+  Erdos1020.f n 5 6 = max (Nat.choose 29 5) (n.choose 5 - (n - 6 + 1).choose 5)
+'FiveSix.erdos_1020_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.value56 (n : ℕ) : Erdos1020.f n 5 6 = if n ≤ 31 then (min n 29).choose 5 else n.choose 5 - (n - 6 + 1).choose 5
+'FiveSix.value56' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.extremizers56 {n : ℕ} (F : Finset (Finset (Fin n))) (s : Set.Sized 5 ↑F) (no : ¬F.HasHypergraphMatching 6)
+  (sz : F.card = Erdos1020.f n 5 6) : (n ≤ 31 → TwoLevels.IsComplete F 5 (min n 29)) ∧ (31 < n → TwoLevels.isStar F 5 5)
+'FiveSix.extremizers56' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.before56 : Erdos1020.f 31 5 6 = 118755
+'FiveSix.before56' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSix.after56 : Erdos1020.f 32 5 6 = 120646
+'FiveSix.after56' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Altered.lean:2:41: error: Type mismatch
+  FiveSix.after56
+has type
+  Erdos1020.f 32 5 6 = 120646
+but is expected to have type
+  Erdos1020.f 32 5 6 = 120647

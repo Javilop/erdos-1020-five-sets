@@ -1,0 +1,9 @@
+formal/.lake/
+__pycache__/
+*.pyc
+*.olean*
+.DS_Store
+/formal/Init*.lean
+/formal/Batch*.lean
+/formal/SixInit*.lean
+/formal/SixBatch*.lean

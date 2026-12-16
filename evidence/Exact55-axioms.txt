@@ -1,0 +1,4 @@
+'Five.value55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.extremizers55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.before55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.after55' depends on axioms: [propext, Classical.choice, Quot.sound]

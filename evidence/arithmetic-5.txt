@@ -1,0 +1,16 @@
+r=5 k=5 a=5168/1927 margin=384269/96350000 rows=[51287, 5943, 8154, 11040, 0] OK
+OK 76424 rows, 53130 coordinates, 21285 saturated. Weight 5168/1927, margin at least 768538/100000/1927.
+Rows with t=0,...,4: 51287 5943 8154 11040 0
+Positive control, split the first weight:
+r=5 k=5 a=5168/1927 margin=384269/96350000 rows=[51288, 5943, 8154, 11040, 0] OK
+OK 76425 rows, 53130 coordinates, 21285 saturated. Weight 5168/1927, margin at least 768538/100000/1927.
+Rows with t=0,...,4: 51288 5943 8154 11040 0
+Rejected by both verifiers: missing saturated inequality
+Rejected by both verifiers: different coefficient
+Rejected by both verifiers: exaggerated margin
+Rejected by both verifiers: unknown ID
+Rejected by both verifiers: forbidden repeats
+Rejected by both verifiers: negative weight
+Rejected by both verifiers: reversed inclusion
+Rejected by both verifiers: zero scale
+All checks passed.

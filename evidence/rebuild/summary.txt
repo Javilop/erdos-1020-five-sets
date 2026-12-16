@@ -1,0 +1,5 @@
+Commit not applicable, private copy
+Run local rehearsal, no GitHub job
+1036 project modules built from source, 40 axiom queries, 40 distinct reports.
+Kernel replay of the four final modules and the separate review bridge passed.
+Verified the two specializations (5,5) and (5,6). Four altered values rejected.

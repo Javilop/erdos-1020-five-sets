@@ -1,0 +1,85 @@
+name: Build one part of the proof
+description: Compile the assigned Lean modules and record their hashes and axiom reports.
+inputs:
+  group:
+    description: Module group in ci/lean_ci.py
+    required: true
+  tables:
+    description: Table object group from the current run
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Install pinned Lean
+      shell: bash
+      env:
+        GROUP: ${{ inputs.group }}
+      run: bash ci/install-lean.sh "$GROUP"
+
+    - name: Check release sources and fetch pinned libraries
+      if: inputs.group == 'common'
+      shell: bash
+      env:
+        MATHLIB_NO_CACHE_ON_UPDATE: '1'
+      run: |
+        sha256sum --quiet -c SHA256SUMS
+        python3 -B check.py
+        python3 -B formal/cotejar.py
+        python3 -B ci/fetch.py
+        cd formal
+        mapfile -t libs < MathlibModules.txt
+        lake exe cache get "${libs[@]}" || lake exe cache get "${libs[@]}"
+        git diff --exit-code -- lake-manifest.json lean-toolchain
+
+    - name: Get shared modules from this run
+      if: inputs.group != 'common' && inputs.group != 'report'
+      uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: objects-common
+        path: ${{ runner.temp }}/incoming
+
+    - name: Get the tables for this part
+      if: inputs.tables != ''
+      uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: objects-${{ inputs.tables }}
+        path: ${{ runner.temp }}/incoming
+
+    - name: Collect objects from this run only
+      if: inputs.group == 'report'
+      uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        pattern: objects-*
+        path: ${{ runner.temp }}/incoming
+        merge-multiple: true
+
+    - name: Expand and hash the Lean data modules
+      shell: bash
+      run: python3 -B prepare.py
+
+    - name: Compile and check
+      shell: bash
+      env:
+        GROUP: ${{ inputs.group }}
+      run: |
+        ulimit -s 65536
+        python3 -u -B ci/lean_ci.py "$GROUP"
+
+    - name: Share intermediate objects within the run
+      if: inputs.group != 'report'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: objects-${{ inputs.group }}
+        path: ${{ runner.temp }}/outgoing/
+        if-no-files-found: error
+        compression-level: 0
+        retention-days: 1
+
+    - name: Publish readable logs and the full inventory
+      if: inputs.group == 'report'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: axiom-report
+        path: ${{ runner.temp }}/outgoing/
+        if-no-files-found: error
+        retention-days: 90
