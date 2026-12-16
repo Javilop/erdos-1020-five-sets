@@ -22,8 +22,8 @@ EXPECTED_COUNT = sum(len(re.findall(rb'^#print axioms ', p.read_bytes(), re.M)) 
 REPORT = re.compile(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$")
 ALLOWED = {'propext', 'Classical.choice', 'Quot.sound'}
 sys.setrecursionlimit(12000)
-SHARDS = {5: 2, 6: 4}
-FINAL = ('FiveSets', 'Exact55', 'FiveSixSets', 'Exact56')
+SHARDS = {5: 2, 6: 4, 7: 9}
+FINAL = ('FiveSets', 'Exact55', 'FiveSixSets', 'Exact56', 'FiveSevenSets', 'Exact57')
 
 def require(test, message):
     if not test:
@@ -55,12 +55,12 @@ def union(names):
 
 def plan():
     """Disjoint sets linked by import dependencies, with final assembly on a fresh machine."""
-    shared={'Audit','Swift','WideAudit','WideSwift','Transitions'} & FILES.keys()
+    shared={'Audit','Swift','WideAudit','WideSwift','Transitions','BookNotation'} & FILES.keys()
     work={'common':union(shared)}
     needs={'common':[]}
     for k,parts in SHARDS.items():
         key='K'+str(k)
-        label={5:'',6:'Six'}[k]
+        label={5:'',6:'Six',7:'Seven'}[k]
         expr=label+r'(Init\d+|BatchL\d+)'
         work[key]={n for n in FILES if re.fullmatch(expr,n)}
         needs[key]=['common']
@@ -155,7 +155,7 @@ def final_check(work, env, all_data, out):
     bridge_line = verify_bridge(work, env, out)
     names=[]
     for k in SHARDS:
-        stem={5:'Five',6:'FiveSix'}[k]
+        stem={5:'Five',6:'FiveSix',7:'FiveSeven'}[k]
         names.extend(stem+'.'+v for v in ['counted',f'local5{k}',f'erdos_1020_5_{k}',
                                               f'value5{k}',f'extremizers5{k}',f'before5{k}',f'after5{k}'])
     audit=work/'CheckPublished.lean'
@@ -167,8 +167,8 @@ def final_check(work, env, all_data, out):
     check.check_returncode()
     focus=reports(check.stdout)
     for k in SHARDS:
-        stem={5:'Five',6:'FiveSix'}[k]
-        b,before,after={5:(26,42504,47081),6:(31,118755,120646)}[k]
+        stem={5:'Five',6:'FiveSix',7:'FiveSeven'}[k]
+        b,before,after={5:(26,42504,47081),6:(31,118755,120646),7:(37,278256,300566)}[k]
         for tag,n,value in [('before',b,before+1),('after',b+1,after+1)]:
             src=work/'Altered.lean'
             src.write_text(f'import Exact5{k}\nexample : Erdos1020.f {n} 5 {k} = {value} := {stem}.{tag}5{k}\n')
@@ -184,8 +184,8 @@ def final_check(work, env, all_data, out):
     header = (f"Commit {os.environ['GITHUB_SHA']}\nRun {os.environ['GITHUB_RUN_ID']}\n"
               f"{len(all_data)} project modules built from source, {len(lines)} axiom queries, "
               f"{len(EXPECTED)} distinct reports.\n"
-              "Kernel replay of the four final modules and the separate review bridge passed.\n"
-              "Verified the two specializations (5,5) and (5,6). Four altered values rejected.\n")
+              "Kernel replay of all six final modules and the separate review bridge passed.\n"
+              "Verified the three specializations (5,5), (5,6) and (5,7). Six altered values rejected.\n")
     print(header, flush=True)
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
         summary.write('## Five-sets\n\n' + header + '\n~~~text\n' + '\n'.join([bridge_line, *focus]) + '\n~~~\n')

@@ -1222,6 +1222,12 @@
     "seconds": 11.19,
     "source": "b15e08614deb4150f569ef12a40bd662a5d06dfa14da9cce3e66e25c0c8cf0f4"
   },
+  "BookNotation": {
+    "axioms": [],
+    "olean": "e7a06a7ff753c56d39c01dc7c783bae43cceced9f69baa0aa8a6499bb3aa76e1",
+    "seconds": 1.65,
+    "source": "4f2b96431dabe8750a0930824986c1bb282a447b0b6d11da2f4c2572916342b6"
+  },
   "CapSlice": {
     "axioms": [],
     "olean": "3efee214883c3ce7f5ef1b3a19be2fe7506d62c64223767a0c8b2d7fc193380d",
@@ -1292,6 +1298,17 @@
     "seconds": 15.51,
     "source": "7abdc1a67f779c90ebca52b38cc83024ca20da00e81b30332e2a5e107757ed73"
   },
+  "Exact57": {
+    "axioms": [
+      "'FiveSeven.value57' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FiveSeven.extremizers57' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FiveSeven.before57' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FiveSeven.after57' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "cc0ff5c4f1fe2bda2d991bd5d56ea2bcfcf81ea13f01f84a9d18d1753cdae482",
+    "seconds": 14.73,
+    "source": "c8400914365edd93f4f75fff9bb32ba4a61574cfe427dfec1771894f5a9cb7b9"
+  },
   "Fill": {
     "axioms": [],
     "olean": "3fb42b966da0351ca22847ecf74cd6afd269b6636fe805b201b942d8d51e9d87",
@@ -1315,6 +1332,16 @@
     "olean": "8d58f0fc377b82b7a07335f1601f0e520ffcd62053e33e6b34a5e887ed46f65d",
     "seconds": 22.84,
     "source": "ce7226780ef53e76ddca7415b3f695c5b86166ecf3e4b4fbefb4f8b1b4175080"
+  },
+  "FiveSevenSets": {
+    "axioms": [
+      "'FiveSeven.counted' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FiveSeven.local57' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'FiveSeven.erdos_1020_5_7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "82ba14e6adb8249cc4231e66b10f03d9fecd6df2dc92824d788b21095e2f637f",
+    "seconds": 148.91,
+    "source": "5aeb104435397d12f3f36f1178393707271a20f3e4aac32302876eaa3e46637c"
   },
   "FiveSixSets": {
     "axioms": [
@@ -1818,6 +1845,2382 @@
     "olean": "88ded125bc6b7010b34bf1e579fe8979995c264b6453db9ebb652e4e24dc62f9",
     "seconds": 6.44,
     "source": "1051d0b1cfab737b2392e3e6852ee472702ec074801b05954b32a286e2359b22"
+  },
+  "SevenBatchC1": {
+    "axioms": [],
+    "olean": "f8d525c3752af25aec22782ba5245993b5d60b2ffe9f408979ea36f352e9c83a",
+    "seconds": 80.92,
+    "source": "906b7ad73f8b8beb9867836137b2792967c775767306a87119604b51fb985233"
+  },
+  "SevenBatchC10": {
+    "axioms": [],
+    "olean": "46bb9faebb31c9176284a6afb3aa4828788c05b6ecdcaded197ce72c34e44110",
+    "seconds": 80.35,
+    "source": "1a06bea0845fc6f70e9cd9f3709b77ef58b2de5847590138c2d63023674c37e8"
+  },
+  "SevenBatchC11": {
+    "axioms": [],
+    "olean": "d2b9950bc7db0c244f5c3ffe38852598fc805873991e1e7efb75d1935b0fb462",
+    "seconds": 135.9,
+    "source": "261443a858b1fc549a70069664734da123f7a9a09ae44e14cf46b17dc3af7228"
+  },
+  "SevenBatchC12": {
+    "axioms": [],
+    "olean": "f7bec15ef7597de4443be95fe181772c3ef1a4ebb60df47464f28a8485f32693",
+    "seconds": 102.24,
+    "source": "ed658b2d1a808cf72b00022a6a1f33fc64b0cd06cfa814b4fc026d3c7ea3e824"
+  },
+  "SevenBatchC13": {
+    "axioms": [],
+    "olean": "93e2b0342d0ac0530fe5c9bf71849f2869d2d5d0d24d3482425fbb5cd26bcc79",
+    "seconds": 81.62,
+    "source": "cc5d920517244388555c506efadb3e843bb1783641a14e0db4af0f116e990ccf"
+  },
+  "SevenBatchC14": {
+    "axioms": [],
+    "olean": "bbf5736db408320c4e8276cc7733c076459885aaae2775c0f757785c91fc0e5f",
+    "seconds": 84.1,
+    "source": "58a1d577f1402f864c76722a26e18162adc35f9f68147c542a3e111ba2d17961"
+  },
+  "SevenBatchC15": {
+    "axioms": [],
+    "olean": "c4e725127045ce40fa6c2d3b930ddebc484f461286cc36f077197746e299b044",
+    "seconds": 60.48,
+    "source": "17442bbaf2229dd472b130eb41816df3e61eda96f590ba59057661661d12d55d"
+  },
+  "SevenBatchC16": {
+    "axioms": [],
+    "olean": "f10674c0e7397570edad5d5874c2b318571c39af271a136f599ee0cd5476dd90",
+    "seconds": 56.34,
+    "source": "8708d421b187d9242d5c24be24429adb36fc867506dbc491787c9027048823ab"
+  },
+  "SevenBatchC17": {
+    "axioms": [],
+    "olean": "50d204e75bbd9da9980caf1ab2e732ae178901f3c5721717055ef4f431977fc9",
+    "seconds": 74.37,
+    "source": "727e869c43e1c6f4afbbe03440f0bba3b627f8b7ffbe8bc0f6b9afdc76904ee4"
+  },
+  "SevenBatchC18": {
+    "axioms": [],
+    "olean": "b21539679fc9787e6ee344d8a788a7dadacf999fbb07a0287493646f44b0a998",
+    "seconds": 112.67,
+    "source": "f99ff77182a6d61da4d949607f349909c40a40de334628241e53968039272a58"
+  },
+  "SevenBatchC19": {
+    "axioms": [],
+    "olean": "54e090ffadacbc2c8357f1ed4ac67ace3f3b6d703b3b3609cddb168c077f2fe9",
+    "seconds": 101.46,
+    "source": "5878fc069fc0ceb04d51460ec158a2462b9d6c80bee1a03e10f64d23c5c20e5a"
+  },
+  "SevenBatchC2": {
+    "axioms": [],
+    "olean": "61aadc9e7696b0d26bd4060fc127802026e45d534becce4869dbcf3315ed2548",
+    "seconds": 172.25,
+    "source": "21ca2b1eb686713494df4dcc6e38533d1fd59ac0d8153510e7d979128793ab2e"
+  },
+  "SevenBatchC20": {
+    "axioms": [],
+    "olean": "d92105b1e664e54734568973425b6a1b5724fb9ea8b0654cc3c048fd85cd5c71",
+    "seconds": 163.96,
+    "source": "280d6d0deb4927c043749f1abff4cc4a3ce6c33e90d1a9eb6c5c7c2f3d282fbd"
+  },
+  "SevenBatchC21": {
+    "axioms": [],
+    "olean": "20d49db67881c9e62082369c2dd165da2136cef41d4e075d50331e22bf8d868f",
+    "seconds": 116.08,
+    "source": "d74657dad9f3713365a5fec2b7863400d4b327bf1db66823d67c73e02fba9b63"
+  },
+  "SevenBatchC22": {
+    "axioms": [],
+    "olean": "9118413a05903a52b4a7a30c36765da00a1688825b9202af64964edd960ab3b8",
+    "seconds": 71.57,
+    "source": "8fae2023fb062c24f3a77c0b64b9fd3639e754acc1983750c0bbaf97c25fb0ee"
+  },
+  "SevenBatchC23": {
+    "axioms": [],
+    "olean": "5532d3473ba569c8f06b356890331cce6c9c43f7e86516fad5cea184308aa164",
+    "seconds": 71.33,
+    "source": "61e99ef966b7f8dbce298075595a74227e7ea260dc235fde1c07cfaab1192fdf"
+  },
+  "SevenBatchC24": {
+    "axioms": [],
+    "olean": "7fc63b4cec426a43e828738a727d18d7546e4b60f8e1b0da174a208c96aa45f8",
+    "seconds": 72.81,
+    "source": "aa6fb37ff5a1c8150616e04f924c6fc30cdd5d3888275d09dedf4005606ea163"
+  },
+  "SevenBatchC25": {
+    "axioms": [],
+    "olean": "d9cd50557fdba048aa738b5616a616c1e5e84e917484cc19770ee1348f0207b2",
+    "seconds": 56.88,
+    "source": "848f52e3e3a8aa3f0beb9931b7b325c307398652a4d3b02cdfc92c46397d2b6b"
+  },
+  "SevenBatchC26": {
+    "axioms": [],
+    "olean": "294699789211bd688d29ec66234ac47bc9f5f336d002904729b6d2dbba224aea",
+    "seconds": 77.63,
+    "source": "ce1e59f5369c88d7783c0a8be9033361899fb47d5a918752b78baadd947a3268"
+  },
+  "SevenBatchC27": {
+    "axioms": [],
+    "olean": "1007d6b8f1e48702b2160006409778cb3bdda815281167da78cb56a186772cc5",
+    "seconds": 98.99,
+    "source": "4a4307816f966cb386d1c13d9d8f911b9eb75a2628730a173964115cff1db64e"
+  },
+  "SevenBatchC28": {
+    "axioms": [],
+    "olean": "b4d63297a0aa6207a0ea0ccb4661273bc1194a302a831d34da71e9e8fe131ca6",
+    "seconds": 95.32,
+    "source": "8cb365a17e92571f233a60861dbeebf23358f564d3f91f011b6a52c4ca4feb01"
+  },
+  "SevenBatchC29": {
+    "axioms": [],
+    "olean": "0d5065d03fa704d7518515393d5bf1df7d69e5ea9df7c61d9ae6df2c94573651",
+    "seconds": 129.31,
+    "source": "cabd3380a997142bffe778f0930523a2216af02441acf0463dce23e4dfca8380"
+  },
+  "SevenBatchC3": {
+    "axioms": [],
+    "olean": "4d37b7c2951af8baf73d57405cab8499cbe65bee0cddf8b9757e516bc21db3cc",
+    "seconds": 110.68,
+    "source": "c353f1e731cd3606e5329fe52d940b71e29292d8b30a1ad4c31c1b007b356028"
+  },
+  "SevenBatchC30": {
+    "axioms": [],
+    "olean": "ef5913b13ff645960bd5061ef62df34a3ba11c5d93adfd500003b30741b29980",
+    "seconds": 200.72,
+    "source": "096962223aae4c7edfa153ac96fcbdcd0f705f9a3b74331deee058f336f00692"
+  },
+  "SevenBatchC31": {
+    "axioms": [],
+    "olean": "7d40701b1e389eb2e32b3a1cd45bd7d95228ca03f6584a9df38890f1c2bcdc3e",
+    "seconds": 80.61,
+    "source": "1de9f1ea5e0cb857820adb970bf9466248116b1d278c8398a441ad3a0307b77f"
+  },
+  "SevenBatchC32": {
+    "axioms": [],
+    "olean": "cf1062c9cb68ab1f642d6b7c1aaf715b680e850eef3d80af8e47dbfcb06b375f",
+    "seconds": 99.35,
+    "source": "b07cd87736ab6c53ae4ef0a2bbd8813d6bcd0df88739f8745d6e0900f07e609f"
+  },
+  "SevenBatchC33": {
+    "axioms": [],
+    "olean": "e7f0bf3e95eea5823af104e3585d465c86d1770fc0b37d1969106059a0fdf4a9",
+    "seconds": 56.35,
+    "source": "4ea30e5c9c30c3995f83f55902ca55c56e14507fbb88213fc77f8f63291542ab"
+  },
+  "SevenBatchC34": {
+    "axioms": [],
+    "olean": "f96f7f8c6a93baa1ab9575f6820e8e7bd8c15bee5af6f36b9c39324bb7cb36f9",
+    "seconds": 53.93,
+    "source": "93efd063ee090b9ce21337500a6e25700a4874799f0efce3b354b5c5138d965a"
+  },
+  "SevenBatchC35": {
+    "axioms": [],
+    "olean": "8df6f273e843401fc68851b6aba983cd3dee03455e8c7b5ff5628b8c8fdf4a4c",
+    "seconds": 71.0,
+    "source": "10d0e717b6a1363d4ac48a5a5afccd43c06450166bcf3d695a9c52579b5a7a3c"
+  },
+  "SevenBatchC36": {
+    "axioms": [],
+    "olean": "188bb8d039322f7675b67cb29a2c2e4b75dffbe612893722071b28912010714d",
+    "seconds": 114.16,
+    "source": "9866595d9f9745833ded682dc2afd537421c6e9430a3b185657966b78e97cc40"
+  },
+  "SevenBatchC37": {
+    "axioms": [],
+    "olean": "e3e1de5972f5c783d09893b5a88eb9eefe402bbe9833f69f3d8357290bcbb52a",
+    "seconds": 89.67,
+    "source": "5172aaf7c1ca14fd4446552614bbb33be3a1a11ba492c6262617a5dcac4b0124"
+  },
+  "SevenBatchC38": {
+    "axioms": [],
+    "olean": "7e1717fee12f63e11ab747ce41858ec289d1bed90e0ddfbc6b5e7e9f4190f2f3",
+    "seconds": 263.94,
+    "source": "2f9857275b12cd3d2a60ff054f57faf233a780ae43fab5753f720414d1117bd4"
+  },
+  "SevenBatchC39": {
+    "axioms": [],
+    "olean": "de362633d2544a14257a89482e79aee571ac859db1a68b2fb43db0e29c95dd28",
+    "seconds": 113.51,
+    "source": "dcc34feaa9780cf356d77163dbf15a7d6c80de0426a833dfad38efda8786de32"
+  },
+  "SevenBatchC4": {
+    "axioms": [],
+    "olean": "1967cdc3fde496c422851d90f66033e527908ce2569d5db3033d6dcb40f7b846",
+    "seconds": 85.9,
+    "source": "5e1c4c5a71e3ca509674b1d9fdb13c3a1de51f55cea8d0505b9033d74f3987c0"
+  },
+  "SevenBatchC40": {
+    "axioms": [],
+    "olean": "924d2f50b840f9e03d9bf9cadb534db097f53e4b5969a016604ef8bb90013293",
+    "seconds": 106.09,
+    "source": "80ce35bd3f7ad66c3e9c59021438cba05177d8790b77b9e309b03a82e19cd8a9"
+  },
+  "SevenBatchC41": {
+    "axioms": [],
+    "olean": "9f9f77ed8eec7eb19add713c65b249e2c7220d89c46381517eb94ae90a68cd3a",
+    "seconds": 82.38,
+    "source": "7d1f4313580a3af3a5ce3861bb05a15f828b94b13eaa1c0070677fefc4c1a25a"
+  },
+  "SevenBatchC42": {
+    "axioms": [],
+    "olean": "2070f616e645028f2946c24a03433d2ff527a645d6725ed3c640a405bf948085",
+    "seconds": 92.12,
+    "source": "bb068468848b91076200bf0eb9089f5cbc461e2d05c937837462031311a672af"
+  },
+  "SevenBatchC43": {
+    "axioms": [],
+    "olean": "6f0c8b1b7272923029aef20869a51d155a2abf0eb2c21b904fb642d33c83e90d",
+    "seconds": 71.23,
+    "source": "0cce2ff54b2b8aa4fa57e2de7a1ec2e0c2d37d4f1bc84372904bbf66f516784d"
+  },
+  "SevenBatchC44": {
+    "axioms": [],
+    "olean": "33e46c53a24f31bf0ccfe408d23764a0f05733794bab94a691f1892f1788104d",
+    "seconds": 75.0,
+    "source": "815141c78dd2fcd25168ade5ff77415ffa6eec86fa68e62e37888eae5fde36c6"
+  },
+  "SevenBatchC45": {
+    "axioms": [],
+    "olean": "f9452a740cdf066c67dd3d8d2f35c7ce53d7ed3a745b2527ab7572ecc213da29",
+    "seconds": 99.62,
+    "source": "2ffdee96746dcc3653070d3996dd5d597dda2526c88deb2b2426b323f8c94578"
+  },
+  "SevenBatchC46": {
+    "axioms": [],
+    "olean": "c5b61d7f02e127eed322e48dcc0389b5a567c88923b08b5662cd3d7f1c9bf065",
+    "seconds": 155.54,
+    "source": "ab234450cd52b8df4a5b3939491880a062c5c126df9e49ad13524bcdecbbac59"
+  },
+  "SevenBatchC47": {
+    "axioms": [],
+    "olean": "78352f73038a80ac679173da81b54dac824a7c14d2f5d9744086ea81b412de39",
+    "seconds": 341.09,
+    "source": "a941fbd103d5acc7b2fb029c8234af320d4e240000a397c1c1090c82601c6e89"
+  },
+  "SevenBatchC48": {
+    "axioms": [],
+    "olean": "51aed777d41fe58152bf5e26f67de2a72028e137f7fcedff52306e501ae3f14b",
+    "seconds": 294.49,
+    "source": "8b76be6294fa3edc76d3487fbd6fed90748df9a708f1f9e8b08e75910be6a980"
+  },
+  "SevenBatchC49": {
+    "axioms": [],
+    "olean": "151e82c851bbfde646dab5a4cf81bb28c134745b2f3f31726d4597cfa38a5119",
+    "seconds": 136.93,
+    "source": "a09891ead7a2f0e992db26b398c5a818760b33eae6e45e57700b66832e849352"
+  },
+  "SevenBatchC5": {
+    "axioms": [],
+    "olean": "eb2edc3ff56d9f208ea17708f78ea3ed23067efa6a6593384b0b9521bfdd9278",
+    "seconds": 72.27,
+    "source": "8ecb2c16655b40619d27ad96f4549a7b54fc753fe4e4fde42da60ffcc770393c"
+  },
+  "SevenBatchC50": {
+    "axioms": [],
+    "olean": "0dc94bc4c7e6c3ca465a63e2bd3163edd4fd6c7ca2e26552cc8e77cf6f5bd504",
+    "seconds": 115.89,
+    "source": "624d5cc3b55698bf850561e9adcdeef76becb8f6f10f8d4d545195499e905080"
+  },
+  "SevenBatchC51": {
+    "axioms": [],
+    "olean": "5e9e8e3c94757af2945629664c4269017894dc296fc80c2a1fbdfbbdfef3dc98",
+    "seconds": 121.35,
+    "source": "9b40105ee95d2902f383dfc85b3b72de20089d34c405bb5e4a9a0e3b7b9c21c7"
+  },
+  "SevenBatchC52": {
+    "axioms": [],
+    "olean": "ecd8c1910f0d093e69a2d12987f3f83d5bf649186ab373400e53f15e2a1b426b",
+    "seconds": 132.21,
+    "source": "20e3dc88c95de6028c576e848fd7bbd8f24dea62c6ac7443bf6356cef8322496"
+  },
+  "SevenBatchC53": {
+    "axioms": [],
+    "olean": "b651b3bfaeb62057b6f4b2bbb78fab0352fefc24ba228221dd4b15af54aba4ce",
+    "seconds": 83.85,
+    "source": "4c70e0490ece7d19651d836a14cf5ec7ef03f18ea7f7d98d40be4775abc56ae7"
+  },
+  "SevenBatchC54": {
+    "axioms": [],
+    "olean": "85a20559eb7e2541c3519ade0da4aa0340cc15be4bac81e4d0199a1109421901",
+    "seconds": 105.93,
+    "source": "2afd00f9d9ec5f682cb8eb5fa67a133ac18745c356ef0aef0247a5d020d7003d"
+  },
+  "SevenBatchC55": {
+    "axioms": [],
+    "olean": "08abee86c87c3ddbb4fd15d170257bfcf14e402b5e2fed7a2f50543398b795d4",
+    "seconds": 202.49,
+    "source": "bd5acece23b769d1ae1c28937ecd9532372263594feef98cdd223c3abb1696e1"
+  },
+  "SevenBatchC56": {
+    "axioms": [],
+    "olean": "475e0213324cac29c5e2ba2cba5748b9a104548bc4634d8afdcf7596d5ae8fb8",
+    "seconds": 355.45,
+    "source": "88b280fe0e589c75d6b0d53d92318cef260945b771c9ff9c5f45e22ad1ee2096"
+  },
+  "SevenBatchC57": {
+    "axioms": [],
+    "olean": "076230d7382f9b3a15831f5f5dca018638f27c92576cd6154f8825682f03c8e2",
+    "seconds": 253.36,
+    "source": "f5bc0e2ec6ea6e076b47b680d2d92a2cc82c63e1436ab09dcfd7b89c481a7452"
+  },
+  "SevenBatchC58": {
+    "axioms": [],
+    "olean": "3e82c325a0c580ddf8dc7839bb769dd232f4f64fbfb042a00c5e6d1b97df8e48",
+    "seconds": 192.08,
+    "source": "bd7ba8a674299110b12a7b33bf505dea66d0ed5fb910f0b4a0cc7775629c88c8"
+  },
+  "SevenBatchC59": {
+    "axioms": [],
+    "olean": "0fcfd03f48c29fd8254c694cb5489f3b1ee330bada6ac64dcffe928541e85df0",
+    "seconds": 39.45,
+    "source": "5f8220e22266559a2ad467a2b013076ebb692ee7dc81b30983b21a5f9b1605fe"
+  },
+  "SevenBatchC6": {
+    "axioms": [],
+    "olean": "6bdccdee3ecd9fb4e6a01fa32df0a32a72b7327e620f0b0d42b5a552a886753e",
+    "seconds": 69.43,
+    "source": "7e0c88284ecdc5982042d95fc235308b8bf6061461acf07819034f5108d4737b"
+  },
+  "SevenBatchC60": {
+    "axioms": [],
+    "olean": "f93b79458270698702759716b404e1209f21cbe66c878416fd8dfa90577ea0ac",
+    "seconds": 37.81,
+    "source": "c957ad47079367691cbea6aac87070a878488df449ae18ec6709f7626866ce03"
+  },
+  "SevenBatchC61": {
+    "axioms": [],
+    "olean": "78bfac524f6c79739c5a1fc3bf39c2e788c68b78022b2976e1527879b877f057",
+    "seconds": 145.6,
+    "source": "6cb64739f2eff9e70c71511ee117e7ffb7cb3cdae996967a8ad9ae78a8383bfa"
+  },
+  "SevenBatchC62": {
+    "axioms": [],
+    "olean": "6bfb63e6f590f4b9ec8f049b12d115e07ab51035bd59a1a4c9a59e8724ca4268",
+    "seconds": 26.57,
+    "source": "4cba5731c1274ada5cdbd25f65f8eaaed29233caa468c8d57a6aca0e1decac20"
+  },
+  "SevenBatchC63": {
+    "axioms": [],
+    "olean": "20c846bd50938b5ccec5ac3e3578181754b3607eb04cc728f8b6c4ae3f5c8f8d",
+    "seconds": 112.5,
+    "source": "aac86ab3a41a046005de0464f638e19bba18e77ddd5ab0336ccdad4c4ca3e537"
+  },
+  "SevenBatchC64": {
+    "axioms": [],
+    "olean": "213bcb869bbd5b4b1de64169c8abaa7cfcf7c15f86651e82741472b7a049dcdf",
+    "seconds": 298.4,
+    "source": "3c220ec4ba0a6461cc1bde2f6343dbb430f644cee1567a0fa44fd215ba34a9db"
+  },
+  "SevenBatchC65": {
+    "axioms": [],
+    "olean": "1d31c4c7824648a842915b489bc32f8eb115716111bc79b68dc517b297b3cc92",
+    "seconds": 190.44,
+    "source": "38e17c2cf99decdc9443356caab766f8b0a458d96ad26f9408629611b9ea3f24"
+  },
+  "SevenBatchC66": {
+    "axioms": [],
+    "olean": "8feffe6403ee4410f62c5e1ffbd3340317765314186398f66870bf6dea2f8f71",
+    "seconds": 226.65,
+    "source": "fcd71a46fff59caef23380dfc576f2051eecfc80db7489ad1d96f7c15715d89f"
+  },
+  "SevenBatchC67": {
+    "axioms": [],
+    "olean": "481ccdebd212590ff0be11c9a36318517a2b48e202c7ac94f4b83f2b31896cc1",
+    "seconds": 220.42,
+    "source": "10688ca540d132a56d00ea6edc04eeebc620fa330eb0bde1f89ba2b06adf2a2c"
+  },
+  "SevenBatchC68": {
+    "axioms": [],
+    "olean": "58406961e6b4442c97ad611a06ed8e3374fa2b4edbab66811e8872b46f59808d",
+    "seconds": 91.94,
+    "source": "4c8fee628f1aee42e4a0b65b3336eb045ddea098fbc68534958577e1c6cb865f"
+  },
+  "SevenBatchC69": {
+    "axioms": [],
+    "olean": "c7e022c2487c03105d1dce299e905f0da69a4dd31c6f50e88afa4137e116ca3b",
+    "seconds": 29.56,
+    "source": "a2a8db6dee7871050985b88943bfd242f3cec3661fa3b3fa3e842980e7a257fb"
+  },
+  "SevenBatchC7": {
+    "axioms": [],
+    "olean": "fb0c50ea448fd0edde4494d262df110a272d8a19686323128502146a8742672e",
+    "seconds": 90.39,
+    "source": "804276e1fcfca2a3427f795d36f5564bf65b0c8be689e0ca80373dc18d11009a"
+  },
+  "SevenBatchC70": {
+    "axioms": [],
+    "olean": "9fa91a857d3c6c6472e7c5737647e158e5be0e43f9f7a0b11f6fb44afb548910",
+    "seconds": 94.1,
+    "source": "68378357b49069260412099e8e36d6983ba36723d8a698d54d9f4ec1a564c330"
+  },
+  "SevenBatchC71": {
+    "axioms": [],
+    "olean": "4a00200d8f581bb0761bb8e42976129466c923ebdd91a516e7a977e83c6e1c9d",
+    "seconds": 44.21,
+    "source": "ba0c3731ce5ea6c67d404809f3b1a39a0f09d7dbedd3b18e09a79173fce9bc7a"
+  },
+  "SevenBatchC72": {
+    "axioms": [],
+    "olean": "f0acd3b9cd5b88786fdeeb6d6ac875f3c23734b6cc2320b883cd6c56055f579a",
+    "seconds": 140.76,
+    "source": "45331322bdc9a024f406b934157a25bdc0feeb418a112548a9579a02d000f14f"
+  },
+  "SevenBatchC73": {
+    "axioms": [],
+    "olean": "0ddf8fcb666d06562e3bded76c67f4b5da470c0b1cb45e87a5e6ffcbde3dce68",
+    "seconds": 39.5,
+    "source": "2572f5893c44fbfa1630f0db9824c09da3ec7df6e2cfc0b98f3656c355f861cd"
+  },
+  "SevenBatchC74": {
+    "axioms": [],
+    "olean": "ca82a2c4f5666990d52074151056c4469d9e0418e0b88e6d809e2241b44028c2",
+    "seconds": 174.28,
+    "source": "38c68141c6d2cdc9194ae4b32027c01cc2bddea53c9b7498a872a5a614b35275"
+  },
+  "SevenBatchC75": {
+    "axioms": [],
+    "olean": "f7375c1655a6e248d3b1cf874fc16072473d221e9a077a991892cb7510440c31",
+    "seconds": 196.76,
+    "source": "d80416ba193a33d5aa7500438ec55144aa0a0b74f423c8799a51d3f58c46ca0a"
+  },
+  "SevenBatchC76": {
+    "axioms": [],
+    "olean": "81ab6cdd8cbf7b7c8d46d3f5ca01c8462260a5580b3ed6ac1f5abae6d1ff893a",
+    "seconds": 196.96,
+    "source": "9b230134dc870c24898af04e05c3bfe797677d48e200ea84402317422bccc13b"
+  },
+  "SevenBatchC77": {
+    "axioms": [],
+    "olean": "c9ab60527560f318eb343eb87b13d1cc40ba7b9917b6f55fc1969759f41bab57",
+    "seconds": 123.43,
+    "source": "1535d6ff0fc9a8ca40544d730071f1864f029442873dd721185df0d841342524"
+  },
+  "SevenBatchC78": {
+    "axioms": [],
+    "olean": "79588a8eaf148f5a3c44cf63278b4446da68a9a3f2a701dd6f6045685940f949",
+    "seconds": 43.35,
+    "source": "393e68c8bff83fdf16007b16d1fdb88c02900a6708e7e7f16573e558bbf2e294"
+  },
+  "SevenBatchC79": {
+    "axioms": [],
+    "olean": "e439e6eec5e8aebbdda4d539df511c023bb43ec4a07e98946880f57281d57166",
+    "seconds": 190.98,
+    "source": "36f8660ac38a0a328971ae7870def47fba5d5d5c1852c3f85ded9c83f90e08d6"
+  },
+  "SevenBatchC8": {
+    "axioms": [],
+    "olean": "fa5b8a745fcf365ece0f3921604e37ea7f152fcd750bea1a91bf245e99b7cc34",
+    "seconds": 65.64,
+    "source": "c4dec0a2fb208f3e3a033b14df856db97d8fdd0845a664dc8aa96b6a4374b55c"
+  },
+  "SevenBatchC80": {
+    "axioms": [],
+    "olean": "f00f1b92c544a19385484721e705db0195c7bcaa1b11f133d8f62933372880a9",
+    "seconds": 65.51,
+    "source": "c10cedb587c25f1fa58c61d878a7d5f02ce71a6ec1ba546a0667db77de9f66b2"
+  },
+  "SevenBatchC81": {
+    "axioms": [],
+    "olean": "c521d763db9ac1717d5492db8c7458d24b49643d31cbfa2b3efaaa19d1f15409",
+    "seconds": 51.0,
+    "source": "712f104ab7b0cdd7bf0decf8bf67b9edc75c87239e52fbb325896f2033bc2ce6"
+  },
+  "SevenBatchC82": {
+    "axioms": [],
+    "olean": "cc9f461baf173b658aea855d53bba62ec9ebfc6d411bc548fe13fc31aa69270b",
+    "seconds": 197.58,
+    "source": "0028949e4ef1fce8d9efd47393af038c8abd15bd39a1eeec84564e2542a394a9"
+  },
+  "SevenBatchC83": {
+    "axioms": [],
+    "olean": "b0755288a8ac83b46c6823f3cf95e7f716451736d60f0abe2e780ddbcdb2d422",
+    "seconds": 474.03,
+    "source": "c3f34a8a401ce3ad2e5d51fea0d8f6ad141b8ac655033a40094d42eefb5be788"
+  },
+  "SevenBatchC84": {
+    "axioms": [],
+    "olean": "b7c81934329e331eaa37be56b432147d218dceb3b8299ae27f433afe9f5f7d93",
+    "seconds": 202.91,
+    "source": "5aab0958084d1bfc07a004ad36c18596835bbd4e6db43e7ce26c17c2869e21ab"
+  },
+  "SevenBatchC85": {
+    "axioms": [],
+    "olean": "919ad8f5468ae3162eb91ce46b39c050a8023af33cd5a7cf22cd839640f28978",
+    "seconds": 409.95,
+    "source": "de18db048f74d6a88e4929ca25395736702e524b4ec289fbc8080b43ce198fa5"
+  },
+  "SevenBatchC86": {
+    "axioms": [],
+    "olean": "144bdc839d965dc5ea0732d523bc71597bfefb3433eb17c9343d3d453b8ab009",
+    "seconds": 252.3,
+    "source": "a86a5218b8ffe1b47efbd02000656d6eebac995bc055c1102e59e4634126d4be"
+  },
+  "SevenBatchC87": {
+    "axioms": [],
+    "olean": "cc25aef2c616b9386983e8d6aa8484abd5e927f3a31333f6c2af9c1e37a2dcfd",
+    "seconds": 156.78,
+    "source": "6c3a308d559b8044a3f36502f6f5293b552c6d102627cf00e9e0a225004d6358"
+  },
+  "SevenBatchC88": {
+    "axioms": [],
+    "olean": "0a3b77e8a3f1c193afa94c8ecb9d26a6ebc36bdb2c99dce9fea458ec46d8c881",
+    "seconds": 288.51,
+    "source": "2ab2281703b7832a7fd6272b8e56b95863da9d95b331be66580884497b892572"
+  },
+  "SevenBatchC89": {
+    "axioms": [],
+    "olean": "6a89693f4c42c8f51ab7c4a1004d2acd97b26a630a9c5c35a202445d36b1a331",
+    "seconds": 208.45,
+    "source": "404dc38edc14288bd99d65ec604f093f14379c0e6aa8f3a4d7443798ee8eea44"
+  },
+  "SevenBatchC9": {
+    "axioms": [],
+    "olean": "9203487205853ed13037bc4b1a286eabb5ad24d230593a3f19aee54ab19f32b6",
+    "seconds": 61.06,
+    "source": "560602f22acf2f66d5e905d1e84d7d3564f6fe5832e6de27df42d3ae3a072400"
+  },
+  "SevenBatchC90": {
+    "axioms": [],
+    "olean": "f7328b87c87631b655631f5c01272e99b66d943a8fe2b0a512832f57d2439888",
+    "seconds": 194.04,
+    "source": "317b2e4ad6ba71f9100dc1cb3e6f86c2fee2f836c1fb6be467d4293e18a9ed5c"
+  },
+  "SevenBatchC91": {
+    "axioms": [],
+    "olean": "eab7fd5b3868ef2d1314cac499a693ab124bc0e922cc22d14ace34a7b9a4e7c1",
+    "seconds": 376.66,
+    "source": "ca2f2efb8a107882bf6480e6ca81654c6851a386e6308721dec73783fd7b94c5"
+  },
+  "SevenBatchL1": {
+    "axioms": [],
+    "olean": "3bc31167543262621d95eaaa75b5b8b3a460e406a1b5b76b63243538b4a2e5ee",
+    "seconds": 9.84,
+    "source": "8619271587d82e1b12d65b81b86a2e7a8e800e2eff7a5487e60cea6f0b4e1bd6"
+  },
+  "SevenBatchL10": {
+    "axioms": [],
+    "olean": "8543074160363c12b0551cac96be818e822aed04173658fe222e3199892306cf",
+    "seconds": 50.34,
+    "source": "ddee301da01d645be5cda70de8546049077593a08f9be98b798724150fd3e24b"
+  },
+  "SevenBatchL11": {
+    "axioms": [],
+    "olean": "56e5ba1d9151517a99560e995a797b2a5f5d72764feb7dd7a78558651f96f315",
+    "seconds": 63.63,
+    "source": "6c67ff808ba142aa1927163c2d204b205960cee95466b0018023b4236e51f321"
+  },
+  "SevenBatchL12": {
+    "axioms": [],
+    "olean": "6a676ad7962a73130642d29389e95720a78c2a9e0320aa36afa4c21003dab82c",
+    "seconds": 41.63,
+    "source": "0831f5a97204c8df89df1add6b3271d25dff06b201f89537d874f49a9c836bac"
+  },
+  "SevenBatchL13": {
+    "axioms": [],
+    "olean": "ab1492e49dd7a4ed4c77c138d943f435cc26864a1c77d38008e429ab5c9ddd81",
+    "seconds": 75.8,
+    "source": "603f0e5a49ae1c3119a2309c81d89e3568ad1f565874d3a9f57358c62071bb5b"
+  },
+  "SevenBatchL14": {
+    "axioms": [],
+    "olean": "518a1ff1485448c64088fe4e26e99cf24c34dba2d73c37934212f3acd01f8051",
+    "seconds": 69.61,
+    "source": "53cde7b72ff057834d593219a409e88a6afffef0421f152ca6e68237a1e31328"
+  },
+  "SevenBatchL15": {
+    "axioms": [],
+    "olean": "2976891fc441d19502ddfd2b45c047dea874221f002b2774626b4e8e8690fe5b",
+    "seconds": 125.91,
+    "source": "d838ed08ce173d6bd0f0bb0e6feb3beacfee076f7db7983ec1ef7a42790ed226"
+  },
+  "SevenBatchL16": {
+    "axioms": [],
+    "olean": "1db8e8b1032440646f231d6200f6aac726e4b4a679a0a1cdca63d1ca2a311dd6",
+    "seconds": 60.68,
+    "source": "015336e344a5437a9650474476c3b0148cf5f458fdd61420957002f4f6694728"
+  },
+  "SevenBatchL17": {
+    "axioms": [],
+    "olean": "f899a2d052172b1b730512485d28a82946a5d663085b6c843149a4913004733c",
+    "seconds": 57.95,
+    "source": "ec4460c38072393c2e208aa01ea8a4d3cdc811eadce6429eaf29566fbe06c105"
+  },
+  "SevenBatchL18": {
+    "axioms": [],
+    "olean": "ca022b86602bd0e14c563d4a77924efaa3bd0ad2ce7a0a4be653c1f9ce8e326c",
+    "seconds": 46.71,
+    "source": "fe838f94e66699a4a2da2ffd2f7ea9b5ffafb56d12d705f224736b8af1d67f7b"
+  },
+  "SevenBatchL19": {
+    "axioms": [],
+    "olean": "146f0669133837335ae54faffc014b2794be2010daa044bb4e6d9d0ce4b390ec",
+    "seconds": 50.53,
+    "source": "e8962e88e455ec761a047716272c38c1b3dbeb9a5df03ae2c8a084031aca742f"
+  },
+  "SevenBatchL2": {
+    "axioms": [],
+    "olean": "3f5c6f837d201cf94a786742172c3844686bf13432e49ea9f60113c40eec06cf",
+    "seconds": 21.38,
+    "source": "206c8fcf5171f357dcf781bd1161d9a09ca1e725b71f2f236c327ec1cabd1127"
+  },
+  "SevenBatchL20": {
+    "axioms": [],
+    "olean": "b859d610b8c2e47baf8ba9576bd04ed88d45e13d59e95078b429eac3ed41e3d8",
+    "seconds": 45.63,
+    "source": "127969ad29c44c184845caa067114e7febb2e783fbb1aa76746484a4c2473c80"
+  },
+  "SevenBatchL21": {
+    "axioms": [],
+    "olean": "2d300aed9385eeb528d886d432f6d891628be635f81fedd6e03e8a30c0574ddf",
+    "seconds": 138.8,
+    "source": "23cb02523ed1145efe74abd241af81f93381071ca1a36c83ef677e3d2a189453"
+  },
+  "SevenBatchL22": {
+    "axioms": [],
+    "olean": "e37500ff436a6138a24af8381d5ccc7e81b7a638cfe471a8cd134ebeaba84d2e",
+    "seconds": 117.02,
+    "source": "fe7a2ecbbe5797e7e694dbf8e6cc1c89f7e364165e933679046db8df3d42c723"
+  },
+  "SevenBatchL23": {
+    "axioms": [],
+    "olean": "62690ba0f82e97ed91ed5d3bec74d360191d9bc897ff381588d666206a81f3be",
+    "seconds": 59.08,
+    "source": "4148bc7b2a5fcbe81b03a5217ac71315850c0c11928a50d8c29d637534b83efc"
+  },
+  "SevenBatchL24": {
+    "axioms": [],
+    "olean": "cdd27b6559ddd318f50ef0041ad4e488032877706da93d237ee0a1b1c035a3b1",
+    "seconds": 121.46,
+    "source": "f37072f69ef9364efc63171406fe4b3ac69d84bb82b286f1f4dcb58fa6ac5b6d"
+  },
+  "SevenBatchL25": {
+    "axioms": [],
+    "olean": "9eead227847fe52559783c39148aba1330989c5a53952263840b9fa858947300",
+    "seconds": 135.3,
+    "source": "c9ae13bfe14a6f549c0c3991a9ce3891949ca366b6c3a7129759e6ebc465533e"
+  },
+  "SevenBatchL26": {
+    "axioms": [],
+    "olean": "76508f121495fad166a357c56eb5c426aebdc7e6a41e0321b734e6338ad623c9",
+    "seconds": 203.94,
+    "source": "77badd312ea26b3220c38206efed139a1df19b860834499434eac6e093604fdf"
+  },
+  "SevenBatchL27": {
+    "axioms": [],
+    "olean": "7100ca9ee9587d74edf1784be59252fa7f6a1c8741db5b76f14de780d67fc2c7",
+    "seconds": 205.22,
+    "source": "db622ee926d39f0023f19d496f70adf0effaf6fa3389cfe80a35172aa2d2bb78"
+  },
+  "SevenBatchL28": {
+    "axioms": [],
+    "olean": "d2c826dff8e03ce3cd716696539faf11f139200d586e3543a789cd0c7616f876",
+    "seconds": 220.43,
+    "source": "bb36c09291ef3fe2adbc144b2e26296e2dacc1dd4e42ad20b48c53f79fcc3f81"
+  },
+  "SevenBatchL29": {
+    "axioms": [],
+    "olean": "559209bbe6825113344aa8a764997ccd78251ee4790358c7f86194a299bc2038",
+    "seconds": 214.67,
+    "source": "7c7929baa5a0e8422a61f40a92eabf183c36bef3008be850bb51c2680e98dbfc"
+  },
+  "SevenBatchL3": {
+    "axioms": [],
+    "olean": "508bb63ff9d593463ead05b5bbeedc9078b672945d8e8cb4ad85e93d63b71e39",
+    "seconds": 22.88,
+    "source": "56b6766320b905989520cfc821415b3bdf23c03f10efabe3f0b350bdaf4f0162"
+  },
+  "SevenBatchL30": {
+    "axioms": [],
+    "olean": "05ce8fa95cee7db43bf658b8be812282e56419f5cd63705d8ac5a64c813c2256",
+    "seconds": 231.47,
+    "source": "731a1f46af73afab1bb9cc54fc315cc7185f5286a3998f8f6d9be537337553c5"
+  },
+  "SevenBatchL31": {
+    "axioms": [],
+    "olean": "b3b4f860126033e52842dd2815394e5c583df4c711786359a8c57e4a4ed97d36",
+    "seconds": 434.88,
+    "source": "39ea7920d3c511cade601d35f4c847aee0d6ef938c237e1b87f7a80bad32942a"
+  },
+  "SevenBatchL32": {
+    "axioms": [],
+    "olean": "50508c6a474566230aee3b413c3b987d46bdf149b1580621e8c3b8771afea766",
+    "seconds": 223.68,
+    "source": "2d3769622f693bda76d3645ad09dfea52c6f1bbf7932b7f3cc3e89df8ae274fa"
+  },
+  "SevenBatchL33": {
+    "axioms": [],
+    "olean": "b14a6a2bbbf1d5eb737420e0c60baceedadb21f2f80b81248ee7800cde0f2bf9",
+    "seconds": 77.24,
+    "source": "514c832fab4f81aa6b4e087d51c7c91a1d70f50a242f047adc3404f66c85f392"
+  },
+  "SevenBatchL34": {
+    "axioms": [],
+    "olean": "1126e907a48d6e300a63dd4a29a96f84cb2adced112a39b029f5dc29a78f92ca",
+    "seconds": 85.5,
+    "source": "5add125ef069be4cc4a56f6e7c3d2483c08b76770804f323691fec34aa2eebef"
+  },
+  "SevenBatchL35": {
+    "axioms": [],
+    "olean": "b51d278d181e4f5794edc016d177aa93e59ffa3769cc7bacff009b3a7933a7ca",
+    "seconds": 195.16,
+    "source": "6525433e60e1b3a5debce6a37d05ebc8218aeb4eada2e4ec3355acafb50f8737"
+  },
+  "SevenBatchL36": {
+    "axioms": [],
+    "olean": "6b88cf192cb1433d65b9b8a54421ee65cf940c412e42fc3342db3c86cc44adf0",
+    "seconds": 144.73,
+    "source": "9fc664179afa4eaa7e0325cacdf216333c78bd7bf3ba81cffd59ab857b3d4a53"
+  },
+  "SevenBatchL37": {
+    "axioms": [],
+    "olean": "dbb577d8d98a1aa6b90abe08c716ca271a9e04b4da03ea6ca448bd43dd2803a8",
+    "seconds": 152.6,
+    "source": "730ba85d99580874bc304143dbb76de03aa1c21ce030a9a9316ee10120ac17a9"
+  },
+  "SevenBatchL38": {
+    "axioms": [],
+    "olean": "3eef8673f8f73441143a9fef08ba09ef4c4572376d54e9c4a516e8339bd98729",
+    "seconds": 209.16,
+    "source": "3afe6b531cece84c98c2b5fbf2120d5a5cb53980c6177dc75a1cfe3cceb4750d"
+  },
+  "SevenBatchL39": {
+    "axioms": [],
+    "olean": "deb3271703b821cdbcddf7baed3d2f870f092e661ab729e09df4b54daf97ef6c",
+    "seconds": 286.07,
+    "source": "1b1793dbaaabf12c855a8f4da8781c732986b1e588d2fe6b47bc9929dc483082"
+  },
+  "SevenBatchL4": {
+    "axioms": [],
+    "olean": "297c6a545cefb3e934b19767e1f7b2547421f08640d695e4e4338a80d4f10003",
+    "seconds": 20.04,
+    "source": "ccb99a6b9aa77d061b3809b1dc3e5f536eb68fd3426bba0d3241b15971614006"
+  },
+  "SevenBatchL40": {
+    "axioms": [],
+    "olean": "3be35adeadbfeaae1ead4ecee305ca48c3ce9475f75e3663f909d1cb1b91809f",
+    "seconds": 207.66,
+    "source": "8f014173a5afbfcf9f423841ee2b23ce98f84c325540c205cf0c45058a7ab522"
+  },
+  "SevenBatchL41": {
+    "axioms": [],
+    "olean": "08241986c77b43e42ae5d830d3ba1c32053d1c10df450fd3c36fd0c138082740",
+    "seconds": 110.46,
+    "source": "5bacfff8d8d166bc0270617b335df6d6e459ec14e350ea9b04e812f577b5b16c"
+  },
+  "SevenBatchL42": {
+    "axioms": [],
+    "olean": "bc6c05d824f55a9206a1e07560427198a868ba546d3e66203f056b836f3d6e2f",
+    "seconds": 219.87,
+    "source": "d6546a4c1f96d61e1c0743345941a82fbad1c68a4c7841ffe7aee2ac84095e2f"
+  },
+  "SevenBatchL43": {
+    "axioms": [],
+    "olean": "b7bfadece54436c6d2c77525b7441f7c1d06f3d9fe7a1814db54f8d1ef6dce5f",
+    "seconds": 219.96,
+    "source": "28ad665fe8f9ce6172683675e8744e9391b7004fd92aa4e15b803296a8df1083"
+  },
+  "SevenBatchL44": {
+    "axioms": [],
+    "olean": "5d0386251dd09110e9c0be72cff10c2bc65476f1d0abe384d13006508e29bed6",
+    "seconds": 195.19,
+    "source": "c00e09de0f76ef701d463e617fb486c525c5918c8d3183b432e5c73a89d2c7ca"
+  },
+  "SevenBatchL45": {
+    "axioms": [],
+    "olean": "c88acaca0c671c21790ef2e203b886e69cfbd28ae02f1a85c3a44f1f561863cd",
+    "seconds": 282.58,
+    "source": "74f9ab87efcee3bc128b104fab630ffa510ebe0aa326a4d706a260c41b51a2ad"
+  },
+  "SevenBatchL46": {
+    "axioms": [],
+    "olean": "52933af1d2efd0b3e4da43054738e051a616ddc6e579461dc6204572ad16a0df",
+    "seconds": 259.76,
+    "source": "23d958b301decb48dbff3d1a1ce9f79574761556d22790427fd0afd417d8dc5f"
+  },
+  "SevenBatchL5": {
+    "axioms": [],
+    "olean": "d7e3fbf7af6536905767d20845f921dc02489cbb6d147170ea20658701bb7ad4",
+    "seconds": 30.18,
+    "source": "647367bb926e373a0d7088ce5e53dd8fd8a0947d6e495ff385a8e1e9a49166bd"
+  },
+  "SevenBatchL6": {
+    "axioms": [],
+    "olean": "f6472e581be39406f261a01e29325f6143080cddd475b37dbda41fd700d10247",
+    "seconds": 53.76,
+    "source": "9c3f84120ef39b1577d7f3c97ae4f637d4960a440adf374e027101a5dcbd886f"
+  },
+  "SevenBatchL7": {
+    "axioms": [],
+    "olean": "1d37ec0d98ba78621ba9cf1969ef2b67d105e47f550bd4d7452718dee3afdaea",
+    "seconds": 19.81,
+    "source": "95201ddc0e57ba4f5719654d720dbf4b034407696e24903e6ac603553da782ff"
+  },
+  "SevenBatchL8": {
+    "axioms": [],
+    "olean": "51b1e03e54fd6b66256ad0838976361ff7e7eda5bcee27a23f2379e1a3b47f69",
+    "seconds": 30.29,
+    "source": "291418282edec42c6ede4545298ef6cc7d64a805d4f5c40775dc42c64c9ba99e"
+  },
+  "SevenBatchL9": {
+    "axioms": [],
+    "olean": "6117ef0631bcaa74a7d14e88c487b070d21928b5eda0b2ea8867bca16dea42bd",
+    "seconds": 27.24,
+    "source": "50e27074c70a2bf48cdd96ea156bd7cb868ebbd47076912df6093bd93c35a3c9"
+  },
+  "SevenBatchZ0": {
+    "axioms": [],
+    "olean": "fd096791b12a8bac0b832579477d37c1d0c23769c2e3b8aaacff09efed5ea533",
+    "seconds": 361.11,
+    "source": "8579822c3a1aea5d5d1ffdfa62b0758a2f8a93c91af31d78df773cb16c21c3b4"
+  },
+  "SevenBatchZ1": {
+    "axioms": [],
+    "olean": "68824ea0a04617bc565ce5e2ca8ff9e47ed0d85c20cf853bb2b31c8fb1771538",
+    "seconds": 310.41,
+    "source": "25b66af2c464428143f9f9cbc6f3e04f8a4f931a28fff4a6ad0ad7cbf102e5a3"
+  },
+  "SevenBatchZ2": {
+    "axioms": [],
+    "olean": "2042764900ba6feef2fb67a0b9a1d31e81f48c2fe06dcb9691cdd93c814738a8",
+    "seconds": 58.69,
+    "source": "53090ad6fa5abb2424eb59b9f4974009ca1526b5d9ef0d00e8e8c356c9f18b7a"
+  },
+  "SevenBatchZ3": {
+    "axioms": [],
+    "olean": "73dae7b2844d923d43aa52fe467e1944a2a2b898cdbeddcff4becde1bc5952bc",
+    "seconds": 64.5,
+    "source": "00f5787843bd2936de30df7d4de28c550d3b68d3dca24673507f4de7c5b7e7d6"
+  },
+  "SevenInit1": {
+    "axioms": [],
+    "olean": "53f84bafd9bc0355bf8a893ac994f9776403b221934ec064b8b5fb88a0f7102e",
+    "seconds": 1.85,
+    "source": "e1b4a4ef3f895aaeed5ad3d40d3519d2006dfee7453b22f539df130461b6a2b6"
+  },
+  "SevenInit10": {
+    "axioms": [],
+    "olean": "309ee0cc845f748122fdd9366473c695f55505a53c9dec83227f10276d49b4fd",
+    "seconds": 1.54,
+    "source": "479daf386376fb736a058007d8ec6ab2362845fe1eebfb1a162054b6e00a1ef5"
+  },
+  "SevenInit100": {
+    "axioms": [],
+    "olean": "f7487ac2628b627405c7e85b8078235c6803541683961527964f5586583fd6fb",
+    "seconds": 6.38,
+    "source": "2d65ee0bd866ce4e66f5436444511eace571ba3c4dff2561f64bfefd71d46d32"
+  },
+  "SevenInit101": {
+    "axioms": [],
+    "olean": "69134e153f6902d43af8de2a464ff467e522980a74151c06d757b038f73881ec",
+    "seconds": 4.94,
+    "source": "635db9cb037a40aa9edcc9517cd3361eb34bf0572540fefb9c26ce14e8b33a39"
+  },
+  "SevenInit102": {
+    "axioms": [],
+    "olean": "ac1ced35e3b70d3f4281944b820c5f89d43d4e4ac83104bb760fd5e013be6fab",
+    "seconds": 3.59,
+    "source": "19399ef7c0eaf3ca713e8800ebaff7b954d86bd66418d2aad0ca933303b397f2"
+  },
+  "SevenInit103": {
+    "axioms": [],
+    "olean": "32de9b78f6969c6498f7f26222b91ee05f2f95840453ddfcf994eba980454ed8",
+    "seconds": 1.53,
+    "source": "5a5f15a29dc2433a51300b228e2e247469fab8f4872ea5a0dc2a392ea9597dc3"
+  },
+  "SevenInit104": {
+    "axioms": [],
+    "olean": "89c80f7221b22c9e099dc49d264132b442558617ac20ff7cc847433cad40e76b",
+    "seconds": 11.59,
+    "source": "903e98e5da6e611be8e4ad4f495d84120d816f5efc5202d5262e15dc2bb5d4e7"
+  },
+  "SevenInit105": {
+    "axioms": [],
+    "olean": "8777a3c81a3b6423fca923b6f0798e8fbebf5e6a5766f885a5ebcf79e78ccecc",
+    "seconds": 6.01,
+    "source": "4bca5e0dca38be10730a3103cad212c7b8a77b2f2eec041f063dcee2978aa9f8"
+  },
+  "SevenInit106": {
+    "axioms": [],
+    "olean": "cf5fa20b11a3526053a59e599179e8d42c216b3f8b4b4224d2d655c80056b949",
+    "seconds": 5.02,
+    "source": "1365a6d6b53dcead0a54895825d1fb541b89b4c9267c139fbf23cb1d577b3236"
+  },
+  "SevenInit107": {
+    "axioms": [],
+    "olean": "2e579a4cd3ee307728144fc17ab39d5fe3500fadb9321dde653a3096d66c249c",
+    "seconds": 4.6,
+    "source": "052fc3b86b64b5ec64d1877b818252a5ac369a0cc7cf77d32521f20c0bb468fb"
+  },
+  "SevenInit108": {
+    "axioms": [],
+    "olean": "6be4184f82984d0c74443f3352c5c9f07fa0d6c52f517a7ecee58fc289a8e706",
+    "seconds": 1.51,
+    "source": "48296bcda9fe6e25fd261a05fda83ab7035605185c31243f57290379d07ed53f"
+  },
+  "SevenInit109": {
+    "axioms": [],
+    "olean": "5c3c709505330b5f9719f714e6463a0785ff113325254540ac664bb1dc150844",
+    "seconds": 1.61,
+    "source": "6991e5921483497dbb2f0cdecdfab9b058efc5ce0a065dd303b9e84f79edcc0a"
+  },
+  "SevenInit11": {
+    "axioms": [],
+    "olean": "038e2a1a92b8158ee9595e0ade5d1e3c29bce7f49a256afce3775122f37dde3a",
+    "seconds": 1.88,
+    "source": "3f78a48a40b9455450f05664c3dd83de1589d39958429a4064198182ebc27bf0"
+  },
+  "SevenInit110": {
+    "axioms": [],
+    "olean": "b74e512d15d7dfadd747c455e0d9a91f8aea79c9bff51365df3bc74768ecd870",
+    "seconds": 4.1,
+    "source": "1dcb40f6a7b140c9026dcb5e746e469deec2f1b79aa30bd3af56ec539b59050b"
+  },
+  "SevenInit111": {
+    "axioms": [],
+    "olean": "caa65a464ff6880ca9764121e71371502f3319fefced26318aee02be60defef9",
+    "seconds": 1.65,
+    "source": "163bb7dba2da55327b610e1b80aa6ab307cc254ae27ac0999ec34bbeda30f7e6"
+  },
+  "SevenInit112": {
+    "axioms": [],
+    "olean": "cfa4de6535969bb79b1dc84e7982f74aafb1732d74f1308cc9d70a8d3d7cb40b",
+    "seconds": 1.5,
+    "source": "b762f52f076fc3a73f6c8092d99b2a0fe0feb5b679aaee8c4d73365a6f437569"
+  },
+  "SevenInit113": {
+    "axioms": [],
+    "olean": "74614abc8e4851f96dc1b18f83f4d1ca85d72c5d522fb96ea024d6c97c6539ca",
+    "seconds": 1.5,
+    "source": "50b71107a53ae0c15bd4893f023b48e96c8380b259551fa4522d72a9a4adca58"
+  },
+  "SevenInit114": {
+    "axioms": [],
+    "olean": "e9c32c3e0c8c4eece9bc65560deba24568871cce020f6ec53f8a3b5c523adaf9",
+    "seconds": 1.45,
+    "source": "2b0c153e7679ab2d50fb52003b4037fefabc34bce464ecc779e61db446e965a8"
+  },
+  "SevenInit115": {
+    "axioms": [],
+    "olean": "18c7a57a972c2fbc31d130de09905907c03fe53c1d0ea58dd3aa5083e9296868",
+    "seconds": 1.71,
+    "source": "2c1db09aef3a0b3b05e8d8a735458c71fc9bb24163e8a8b6bd78bee7a9e21efb"
+  },
+  "SevenInit116": {
+    "axioms": [],
+    "olean": "2acd64497b46d21bdf6cdecf9271ef36b595e59a923af35b4ab2827f2bf7b331",
+    "seconds": 1.68,
+    "source": "f0dd82bf77d61315f5c6c797ecae4b807957373bdfeccc55b8af8821ec2937b6"
+  },
+  "SevenInit117": {
+    "axioms": [],
+    "olean": "d9ed48681bdce3976286b555c9fdb637387b699a44b6a482baaa43f0abade6c1",
+    "seconds": 5.34,
+    "source": "7bfdbef7768e4eef333c4ab5567fa649924d2eee937beef2ded4db01a2766300"
+  },
+  "SevenInit118": {
+    "axioms": [],
+    "olean": "6bc5726867b4fcbf60a1ab2efb6973e3dd03f999ff9c9436587d9a5370adffbb",
+    "seconds": 1.96,
+    "source": "f27d6d9fc062c2986a62d9ddccdfe0faff3b247ce233e4929683813726c6ce8f"
+  },
+  "SevenInit119": {
+    "axioms": [],
+    "olean": "89371f722da243a1fc69e7cc40ebb0d8e7f4bf5182ca1e6641abcb16a1c55920",
+    "seconds": 1.97,
+    "source": "b9b65e80998392ccb247dcb087a045b9e52f3c3a3ad4b892071aac29cb4c5f85"
+  },
+  "SevenInit12": {
+    "axioms": [],
+    "olean": "8c74951e12f1fac3c727550e7dba68377bac6a3ee759a18b79b99b05af2cebb5",
+    "seconds": 2.25,
+    "source": "7c16bd478178a276cca4b809d43d64934ce927552eecb3a9a7f2d6215b9642cf"
+  },
+  "SevenInit120": {
+    "axioms": [],
+    "olean": "9f2c3f254c1e3fd437c80523377343d736cba7282cf92c8942bb89297be93e07",
+    "seconds": 1.73,
+    "source": "a7703106d3cd0db384d6f8e78061ddcdf20545b46a1c627047ad0646eee95b23"
+  },
+  "SevenInit121": {
+    "axioms": [],
+    "olean": "d8d143eb6011d25268d2c3f95b16ec61a08ab46d2ff153c139b3fbf12024b1bf",
+    "seconds": 1.57,
+    "source": "84e0c6a391fffcc42126fe1c5393fcc8ea4734f1dba55f992d605d92e61b363e"
+  },
+  "SevenInit122": {
+    "axioms": [],
+    "olean": "b9b273a6c2317fa52a7f84e5d592abd6f55b3bb19ead154ee36e841ca0da5e58",
+    "seconds": 2.24,
+    "source": "b0c2f16f83a7be857e6335628d677c361f66aa04f5599d449acee4dfd303487c"
+  },
+  "SevenInit123": {
+    "axioms": [],
+    "olean": "35e39a6ee35875fa1d959ed75667389f18a787d2d669f128b4a9d38083fe9b95",
+    "seconds": 6.61,
+    "source": "430c76506b543150c6492ba1f3bce09ed177ee503c189189b10516c740c049ce"
+  },
+  "SevenInit124": {
+    "axioms": [],
+    "olean": "01b9fbb806a8d076b9e20ceb5b3d5dc7efd23d42d739b5007d3833673139c1b9",
+    "seconds": 2.89,
+    "source": "9c07139eacb2d923a20ebad5eb2746037358630e1d4a67701de68e38a346f0d8"
+  },
+  "SevenInit125": {
+    "axioms": [],
+    "olean": "3abe84522dec0811a6f98f9f8dcac2a1fcc3dd3942ddb5269b23e04ad99350a4",
+    "seconds": 1.82,
+    "source": "c58e18f94d7ebbe3a90b41473c7ff07a44b509737020428a88ff1fe5ec99e85b"
+  },
+  "SevenInit126": {
+    "axioms": [],
+    "olean": "4f411a601848cb0c2754584f343cd29861c02a11314b5cbb03f44e416986df36",
+    "seconds": 2.4,
+    "source": "d70b92d6e4b1347852bcde36d454c3017e3a111c578d8213f3de71a6c1e19bd9"
+  },
+  "SevenInit127": {
+    "axioms": [],
+    "olean": "1db8e318c2cbe13003e02c35988b8420010fa09682b6477383893f8b65aec731",
+    "seconds": 1.5,
+    "source": "7ea2f92a0961ce8e2c9cb80b13f8d7408141681fec87d297909bf065ddad80b0"
+  },
+  "SevenInit128": {
+    "axioms": [],
+    "olean": "0054da13b2471e43c583472aba627dfe5cee7409080e69b0954c470e6539b67c",
+    "seconds": 73.16,
+    "source": "12546d9d3cc83c156d47fb8aaac59a079c100f0661bb70c652277b30bb1bf6f7"
+  },
+  "SevenInit129": {
+    "axioms": [],
+    "olean": "cd1943fa23837351c530aacca675c605295aceee14e26100539ab849251c7a21",
+    "seconds": 35.62,
+    "source": "13ebd7e736bca0ca69c04b27cf1430ad11475e761446378d157ed7a29b254bdd"
+  },
+  "SevenInit13": {
+    "axioms": [],
+    "olean": "5f18b2834bb0193a35d4f61f5de8da7d8440ec3e8776f34edc45674ab6eddbd0",
+    "seconds": 1.54,
+    "source": "fb6daf57eff063ee7a732c32eeae71a59f130e0bcfdefba4ddcfeaba3cd2b94c"
+  },
+  "SevenInit130": {
+    "axioms": [],
+    "olean": "385a7548b5a942de9ae569d4e7753fdea85485ac9c1ae56ad5bfba05283236f1",
+    "seconds": 53.77,
+    "source": "f8644f6230eb90f94a5e7d2af5e4cd5848d56c16c3f07b4fbfafd6189c57fea0"
+  },
+  "SevenInit131": {
+    "axioms": [],
+    "olean": "38a498db86f89ebae9ebd83850bc9fadb19b2a05dc7f85c091cea2c0865dcd16",
+    "seconds": 36.42,
+    "source": "d3037a14066983c8916a653516fe1c4086938508d6f2cf2b65f6df0a57e08020"
+  },
+  "SevenInit132": {
+    "axioms": [],
+    "olean": "c227210bfdb26a8f85888d93b5d50003b02c3b1a1616ea63a468228550353ac2",
+    "seconds": 51.99,
+    "source": "da8a006aea59115446edd406a609f3180a804f3e94b74c625e745e75acdd8b4e"
+  },
+  "SevenInit133": {
+    "axioms": [],
+    "olean": "98b6db3a17573d7cfda2985c1446a0546632102fcd3e962caa952aa555ffded2",
+    "seconds": 30.3,
+    "source": "5cc518c42aef3e500f1912f977581ada6221350827947d38899d530c4e1929ea"
+  },
+  "SevenInit134": {
+    "axioms": [],
+    "olean": "5be4b1fa9c43bce5d982b842b7b44474c784f14f9369b7d5dd9bc054e8cf3063",
+    "seconds": 50.5,
+    "source": "e1ffb1d779c8c43b315fba5a6eac2a9fc9295efa5340d351fae4599f61b3e8d4"
+  },
+  "SevenInit135": {
+    "axioms": [],
+    "olean": "0c47e9cb8d2c4a8b644f611af81c4d620dbfff0997fe03b4ea59596e65c0e91e",
+    "seconds": 30.68,
+    "source": "6792dafbdbcea1735cbf73e7c302f6300661a844afac8310b8a829a7fb2f722d"
+  },
+  "SevenInit136": {
+    "axioms": [],
+    "olean": "55e741cc887d615cc41e92743d40d42bae4a45fc1bae9c146552c118e1cfa8b2",
+    "seconds": 28.98,
+    "source": "0dccf179dfc8504e711564cbf2aab1d0239a80f56e9e1ea6f4e69fec7664bdb1"
+  },
+  "SevenInit137": {
+    "axioms": [],
+    "olean": "02bb59d59e843f400e6933f1762cff513b815f4b0b42c7381d39d7b3b5d0eb45",
+    "seconds": 35.07,
+    "source": "07f35577d249f588d803ad77a329d46419b1397c4f23ade0c8bf6d217163d977"
+  },
+  "SevenInit138": {
+    "axioms": [],
+    "olean": "2982aca1f673d5d8c47da12c7bee295c0283d764b099ea6767a5ff4153e3aa91",
+    "seconds": 39.71,
+    "source": "19ff64c13d22ccb9015f2d7658a5ce52a59d0078c90dc6ea9cd59d1a3959e5a2"
+  },
+  "SevenInit139": {
+    "axioms": [],
+    "olean": "86162466356ee7c6033092c8507b18592699574e988f1d09e673cf7a0645997b",
+    "seconds": 32.91,
+    "source": "998354b95f433188160cad98832e4df714cdfb3910d31625cdffba04c38c4907"
+  },
+  "SevenInit14": {
+    "axioms": [],
+    "olean": "652103f866446a9e16be61ff9cc2eef7198aa88c5e4ef8e5691cbedd12b8d1fc",
+    "seconds": 1.65,
+    "source": "68fa2eb348f0efd62a1eeb76931a950dfa8316a9915c65dda19983f0a77309f9"
+  },
+  "SevenInit140": {
+    "axioms": [],
+    "olean": "23916b15df5f528a95e2c293e407fc5325676ed50f80e3343bffaec9b77c85d6",
+    "seconds": 28.02,
+    "source": "43530b3c6319212ff2b0c40f91765f55b4efd21eb9e87d4d08733eb42f81f5e1"
+  },
+  "SevenInit141": {
+    "axioms": [],
+    "olean": "001ca17523c84c5f3f0585580928efb8273a2295fd8b27494ece898564e8d904",
+    "seconds": 26.39,
+    "source": "655e662b5101d63d9eaed87482fc483c013ff618d50e895d1b693c828beb0a39"
+  },
+  "SevenInit142": {
+    "axioms": [],
+    "olean": "f6a913741b1722bb4cc72641e446b6787630b33574d8b2748b925e44b50337dc",
+    "seconds": 23.63,
+    "source": "4a4c168168a26b9b927d57dd527ac52d4085ad547552fcd158cf0abdd30f049a"
+  },
+  "SevenInit143": {
+    "axioms": [],
+    "olean": "70c65f4084af98349093bc63ee27917bf409bdfabb20e2532377cfdf1c123574",
+    "seconds": 24.64,
+    "source": "8a4463643d10e66a6703dffd9f59a16128c00df833495714f9f7ba7e435d07ea"
+  },
+  "SevenInit144": {
+    "axioms": [],
+    "olean": "937315ee098294d2eef3b72ca229303cce54f5d85c178bd9d09c4f62fc81359c",
+    "seconds": 27.35,
+    "source": "31b8aaef2c5e33cf11a9084e5e4a0e546baa87515364b8eddf96278d1b67bdff"
+  },
+  "SevenInit145": {
+    "axioms": [],
+    "olean": "cddd2deb3e374a264cf0d515fece6dd93b7853477872d0fad9c9a8fcf3517a38",
+    "seconds": 17.01,
+    "source": "3844842b2fe89923a579b4c52bbbfdcd6ea3406b26e0a5cebec2a5ac99d070f6"
+  },
+  "SevenInit146": {
+    "axioms": [],
+    "olean": "6fe8d673a9be4dceb3f4d1a630e58cbf196ad8539abd2f5ec03cb25200382f58",
+    "seconds": 51.35,
+    "source": "bf22dccf3b8ba3744b2559cd365b13175d14f63c76f37674232ad7dca00171a6"
+  },
+  "SevenInit147": {
+    "axioms": [],
+    "olean": "bde45c138b96085529ba60af7293c5358048196e48d0beed04230fccd3e6a18e",
+    "seconds": 51.2,
+    "source": "9c1ae799fa3536874f942ceb38c18a2fade8d53693bc0ac8cc676fd9224ede3f"
+  },
+  "SevenInit148": {
+    "axioms": [],
+    "olean": "63b91afbacb1bd5959c6e65c27d93b160166c8354e37836d1f5d1f7d34930fef",
+    "seconds": 59.9,
+    "source": "bda66a48f5d4a8b0bdce9ac750d919f3cff67d3668dfd62e1bbfaa2ec15497a1"
+  },
+  "SevenInit149": {
+    "axioms": [],
+    "olean": "42a48af8ed5b2df970ee77a35b5f7d43115f87ea85b3c4103a931a89bb932d68",
+    "seconds": 42.76,
+    "source": "a16f6ea4424c6c5b2085195fcf25726e87cdea5523b4e7117d0b968793af0d96"
+  },
+  "SevenInit15": {
+    "axioms": [],
+    "olean": "1259f025b597f8e2bfea0d75f585de9caa25bc56edc55dbf643aeb13b2a87f19",
+    "seconds": 4.05,
+    "source": "8771c7e1408620a65f4af171b90bac1177fe8a7fce02c66c6b4a54fdf59f33ab"
+  },
+  "SevenInit150": {
+    "axioms": [],
+    "olean": "90f7bae06dc6d803d86110f8dc9f6cadbb2ed3a176ca8b2fe446c70474b43633",
+    "seconds": 66.22,
+    "source": "c8215a240b8c91a920fcbe695fa9bacfc270f8230f4411ee3247abe4d3f2ca26"
+  },
+  "SevenInit151": {
+    "axioms": [],
+    "olean": "130cb3273ca08dca7ff01091f10263edaec06ad6e44ed86c1686f06337d15f4f",
+    "seconds": 37.76,
+    "source": "63da5951a2da2e893d24a47a4faddde83b72cf35166d507ba0a90207c3005662"
+  },
+  "SevenInit152": {
+    "axioms": [],
+    "olean": "84d1ed73574087d97252e8d322804b0d93804dee4353f12f5b4bccf163eed5b9",
+    "seconds": 37.77,
+    "source": "e7d3527432e6299d8850e47870e44e422e3585380c528952fee8b8dec0deb5e4"
+  },
+  "SevenInit153": {
+    "axioms": [],
+    "olean": "bb2408c4c9df688f2ff15b7e0fa4485e6f8e04704d232c192138cb61917df9f8",
+    "seconds": 59.16,
+    "source": "036288e350a1a4d84424dadc0881133dcf38f354a83a63f2b34ee22e492355cc"
+  },
+  "SevenInit154": {
+    "axioms": [],
+    "olean": "8d782920e59547a757e10f0b67bcc837b2e6b105325a2f6812ddbe0973ddf1d1",
+    "seconds": 36.83,
+    "source": "d1cba596fa04aa3b5225b7bccbe500ca4853b2ab75b7eca2d081a2796cc459cb"
+  },
+  "SevenInit155": {
+    "axioms": [],
+    "olean": "a36bbc244e909c78103eca10d3e558ea88c181c7c10c1146137e16cbd673c145",
+    "seconds": 38.63,
+    "source": "2914e6515248a293a22fa1b43f3baa6f65111c293ba00f06d675f1ef8bdae7d7"
+  },
+  "SevenInit156": {
+    "axioms": [],
+    "olean": "d2be357eeb7336299e236358336e22e3ee32c3558e51ee143ab5360affa350d6",
+    "seconds": 39.34,
+    "source": "688fd2ce6aaa5d7b17e2c1731c6656d7affb1d886a1250cba92079fc70ed64de"
+  },
+  "SevenInit157": {
+    "axioms": [],
+    "olean": "41098ef5b674708bfdfb704d8997c346ab07849db7e7f9d591f907f8d080513b",
+    "seconds": 32.48,
+    "source": "91902011c00d05ff5e8608911254a07b65c95a002a5b8d0f5095d6f53696261a"
+  },
+  "SevenInit158": {
+    "axioms": [],
+    "olean": "d0e881d501f77e46b42b3832652262a9c47e663c78d9c5115e09b8cd5aac9772",
+    "seconds": 22.14,
+    "source": "cae1032f8b4513f9430d2dd13e612da59d6b5a08c106f691634c0ba666808d62"
+  },
+  "SevenInit159": {
+    "axioms": [],
+    "olean": "f899958aca3f2a461abc520ec5af24046d35f20fc86006700940dbde71c67295",
+    "seconds": 21.87,
+    "source": "5f2802628f1cb2a204f7f79d9a38283a9f805148f0263c99b03965bbe9627e6b"
+  },
+  "SevenInit16": {
+    "axioms": [],
+    "olean": "a30c71550a1cad19f3150155747db4b60522f908cce4fe1abb56bd4faca1efc9",
+    "seconds": 1.65,
+    "source": "b52c4e0f89e06b0bd7910f477ae197b996dcdfa49a84152d429edf6fc176951b"
+  },
+  "SevenInit160": {
+    "axioms": [],
+    "olean": "506d67e7897066c0013541528290b2d563f4c707c6979e4cf783bf3c42051060",
+    "seconds": 13.6,
+    "source": "d95ef9c9d6eb29cd5e710265bc47d310de3842098862a9d24792880053bc1c60"
+  },
+  "SevenInit161": {
+    "axioms": [],
+    "olean": "6e5563d51e21baec6141b2446d994c1f4640c61f499fd4a23d773176833dd5c8",
+    "seconds": 9.81,
+    "source": "e587491710589010579abfc67fdb8daa5883a8bf28765e4235ac4437d44a9204"
+  },
+  "SevenInit162": {
+    "axioms": [],
+    "olean": "3c120599f6a3ef92ec075c1c4ae822c3ec45336b4206b3d621d2b3588d50fc69",
+    "seconds": 49.93,
+    "source": "1dc55158833ba36367311d4843077a233f6b4826d9ee5fc3c2ae41d87af4b150"
+  },
+  "SevenInit163": {
+    "axioms": [],
+    "olean": "d6edade7e208b64c7c29ab8763e737726cda2c94a70bd82523e730dd71407820",
+    "seconds": 38.47,
+    "source": "cbf3ee4b69d626327e36221278b68c5363f63d6bad50d3dadd090441964a92d3"
+  },
+  "SevenInit164": {
+    "axioms": [],
+    "olean": "de48f9cb742cd8e0be85028e876452bc83e5fbd258b86f68a614c1ebe2ae4081",
+    "seconds": 46.03,
+    "source": "8a28593022d99483b7b77147755c3f38a2fcd600a19bf2315df7c30956244726"
+  },
+  "SevenInit165": {
+    "axioms": [],
+    "olean": "c3060a828430210dca3f83e29ff81ba07ee5068cd2b21a26fddb3a25cbd75756",
+    "seconds": 32.2,
+    "source": "8533d9b06a59d8c97d3e4165acae165b83007c0b60b30dbc1749627f7f5bd779"
+  },
+  "SevenInit166": {
+    "axioms": [],
+    "olean": "2e72ea24e127679925e4fb0276746c3b614d35113965c5538ca1628b9b05271a",
+    "seconds": 42.27,
+    "source": "10473e1f7e9936b207ba4f06ece3cceb5ac424eb7b48be5557a81388f37e1761"
+  },
+  "SevenInit167": {
+    "axioms": [],
+    "olean": "8c2c40e4610f0b1fe33ba2ddab73197bf3c32bf7bdfbbcf3f51c9d28dc9eecac",
+    "seconds": 40.0,
+    "source": "d9e4069be00110f4254c6cd0960eb1d8c4a35dcfd6ed2c93dd3a3c8aed7f089d"
+  },
+  "SevenInit168": {
+    "axioms": [],
+    "olean": "a7faca8500d068053de128617d05aef78d0f53037162823244dd6408c5896b8b",
+    "seconds": 33.89,
+    "source": "60d9048e2fd2256c1d4f9d55de0b7cd94db38c679ddec708102dedc3f07f9eaf"
+  },
+  "SevenInit169": {
+    "axioms": [],
+    "olean": "cf324f7ee3dad9d780089a11f9ae69a3f986ef2895ab8295c7e6adf17d4ba641",
+    "seconds": 27.05,
+    "source": "dd53ad4e9f3611b8f0aa22304a7b2b28b461bd8566cab2e30ef28b48fbec05e8"
+  },
+  "SevenInit17": {
+    "axioms": [],
+    "olean": "64db8793b0b2711854e4316926327750aa6a61da5a9122e1592c7715e9cb24f8",
+    "seconds": 1.66,
+    "source": "52d173680ff3fef796bbc62180f8991c5bb719eeb56e6acc9efe52784ad148dd"
+  },
+  "SevenInit170": {
+    "axioms": [],
+    "olean": "b7c0c586823dc0b8d80a5bdc0063c80521ab1ac616d4940418971c4b49570b83",
+    "seconds": 37.28,
+    "source": "42d758e9ca31ce9e23c85bbf1ae3cf601e0824112c539242f35a695083bee680"
+  },
+  "SevenInit171": {
+    "axioms": [],
+    "olean": "6b4bd3935fdab23492fe2624ea5911a7cd38a888cc38cc0df5fe14e121c06cb6",
+    "seconds": 39.26,
+    "source": "8073d3589ccf104c0987fd869aac73a76f7c67d87db628dc5eae757703f2b957"
+  },
+  "SevenInit172": {
+    "axioms": [],
+    "olean": "08de4ea044344c6f629fb5a0832ff4de5748584cc15b46499279f189ce2350ee",
+    "seconds": 20.76,
+    "source": "336618136c61b6faca929d498698aa5e649364eb7db8e845727ca9a8eb6e0742"
+  },
+  "SevenInit173": {
+    "axioms": [],
+    "olean": "c46a2614fbcf61136aacacce3f5a175e641386d98b4275f306ee715ddb470e5b",
+    "seconds": 19.99,
+    "source": "f89a03108c3319217abc8504259dc87ac5a5549bab2cc149de4429510c3daf3f"
+  },
+  "SevenInit174": {
+    "axioms": [],
+    "olean": "e15b220844c24297aa16879a2e33750b6106d7314072ac048d8927a0847f13ec",
+    "seconds": 17.5,
+    "source": "994e892c5e48f2e75eb6131b6c821e88663ff8a781405e9f313f3127bd6999a1"
+  },
+  "SevenInit175": {
+    "axioms": [],
+    "olean": "3391bcdbd93d9465c613595340e3bef73ef215ca63cd309ad6694a58e5f24fe2",
+    "seconds": 13.52,
+    "source": "4ec9d874904a6a0a9f53567b3e7d8473a75a0bc7a356d9874b4092c86db51c1d"
+  },
+  "SevenInit176": {
+    "axioms": [],
+    "olean": "923025c228307a108026e74ae804919a07492944c88a25e500f7093eae6ac83a",
+    "seconds": 23.19,
+    "source": "3293710943dac561ed1395cc4ab22bec47bdac28e493cdbc1e906c4f413f65a8"
+  },
+  "SevenInit177": {
+    "axioms": [],
+    "olean": "85aa90e4468aeb9698af9a4246df13200c914a765328d045aaea9a892b1d8757",
+    "seconds": 46.84,
+    "source": "e9856ab280c1bf73d8215c685abcccb24eb318012c6831783d08e25e4433c99d"
+  },
+  "SevenInit178": {
+    "axioms": [],
+    "olean": "73aaa6dae53a4c2d01ddcf47b0c98f0bf3316c5956784cedb6515ef3f1e338ef",
+    "seconds": 51.26,
+    "source": "618ad46b28c5aaa57d8398209cd025b9f832c1467839382d0f890a35bb5f0b8d"
+  },
+  "SevenInit179": {
+    "axioms": [],
+    "olean": "2fd2348d39f1fc8b72a3ae8a3ea323ce169b846c2724ae1d8f71181e0d469913",
+    "seconds": 43.37,
+    "source": "b965407260ac565acabac1a0d1e1eb8e4e23d59994d4fe6553daa67e0605ae81"
+  },
+  "SevenInit18": {
+    "axioms": [],
+    "olean": "f472deb4f4a412f84597b1c8d1ae3a801fc00fa8e4f80dbd18aea0724438153e",
+    "seconds": 1.91,
+    "source": "0ae65b10b74ea573c828f45ea0bb45dcebb14eabbd3fc3c0b92efdf28ead2757"
+  },
+  "SevenInit180": {
+    "axioms": [],
+    "olean": "2d30a8d04b7e880b8312cc7769b170e3ce8515dd77d6d008ad72f70a0c50b54c",
+    "seconds": 32.54,
+    "source": "8965be51e85160f5bf23cceae0bdd48c9768f5e31a9afdde4a9d7ecc7951ffe4"
+  },
+  "SevenInit181": {
+    "axioms": [],
+    "olean": "402cd99a80a0d8c906481b91215768afe460fc3cc8fca269794720d7cb7a0847",
+    "seconds": 45.25,
+    "source": "998cf00159c2844214f1678b92b51460f423b530fe80bf6eb724b7aa307abf51"
+  },
+  "SevenInit182": {
+    "axioms": [],
+    "olean": "16c3a6ffdc29f17968ff845d8178e3baf06c8d2771e805cb3f4b31e6b28af87c",
+    "seconds": 47.61,
+    "source": "eec2a9742707206211838d89f6880658d325e165053f32442e08f9ab36d92aac"
+  },
+  "SevenInit183": {
+    "axioms": [],
+    "olean": "fdeaec087ac6cd7ffdebc0b2b676282c77ace201bd31bbadba2858bdd7ee9cab",
+    "seconds": 37.2,
+    "source": "f33f778a2b0a01df456f08aa8992b16d060f970d8ef1aa09420a18d273a4e52d"
+  },
+  "SevenInit184": {
+    "axioms": [],
+    "olean": "0306ee19145f413fcde415c6de723124d0de280afec0f1902776eb0eb6ae9b80",
+    "seconds": 30.51,
+    "source": "2831bcfae2b107e908a5f23b51216334d35e6638d52ddc53a4b392a1522e9821"
+  },
+  "SevenInit185": {
+    "axioms": [],
+    "olean": "91459c0f9f19d9b7ae7ef07dd5146d44d309bdcd771ddc621dab9980498a1bbe",
+    "seconds": 23.84,
+    "source": "ed0cb0f36a343d53d8ed4eba4230ad890073a995c83c73f09d03c3d8fba4f170"
+  },
+  "SevenInit186": {
+    "axioms": [],
+    "olean": "b3ee6492b4542837dbedd722baf1561478287035e8c575fc821caa4a2a1af6a7",
+    "seconds": 20.74,
+    "source": "b6d7be694c7c843df3508d743142e424031a916c56413077c087b3eba35811f9"
+  },
+  "SevenInit187": {
+    "axioms": [],
+    "olean": "872ce1d40e796785340226c6e44a7ffa7f887afd4253baec1850bfb88c566e7e",
+    "seconds": 19.27,
+    "source": "ddd3f9e04681ec3d9deec8fb58347bd92962202fe81858196a2c7c6960562850"
+  },
+  "SevenInit188": {
+    "axioms": [],
+    "olean": "087eaea84499b195f49b218ad6f41907e2a3701c5836362e81adbeaa1ef4c17f",
+    "seconds": 8.96,
+    "source": "1d7bed24e46428e197c45a707944de414802390e731d24de2dd8603b788d78db"
+  },
+  "SevenInit189": {
+    "axioms": [],
+    "olean": "f8f810c8e50a9ba5a89056457e4fea5f946cbddf57283e2b9b948f299615f371",
+    "seconds": 66.05,
+    "source": "11213ae5292bf581bcb649f30afa6ab317f25b7288be4b4890322e20894b4c71"
+  },
+  "SevenInit19": {
+    "axioms": [],
+    "olean": "577672a59047e1758b0e8c2f89e5f25f062f4281b8be5a67be743aed686242fd",
+    "seconds": 1.69,
+    "source": "0a269fd8fc8edb86f3d9fc30df91ba64ae21e5f475eb69d57f98d024abcd7c0e"
+  },
+  "SevenInit190": {
+    "axioms": [],
+    "olean": "96bd8ddc126c6e00af8f76055692cd1c61444767ffa1824880c9c32424c32504",
+    "seconds": 48.36,
+    "source": "0f96f56a9727c31c24905e12c211513def44dfeafd7f465447a28de2c151600e"
+  },
+  "SevenInit191": {
+    "axioms": [],
+    "olean": "58afb4fac923ebe6c61be1b0c242cb39fb555968928855ae940e0a580a119107",
+    "seconds": 41.97,
+    "source": "d97fdd95e6c8c9542578ecdb8bba86c639e090936f9963116a008b54600aad4e"
+  },
+  "SevenInit192": {
+    "axioms": [],
+    "olean": "441769072ed65ea8b31ff3357f328d7e648506ad8975ad53dc7b8ac428e6ea60",
+    "seconds": 33.41,
+    "source": "5640d87cfe59845e8630662ac53b8e769599cd92ef4e5d4411980d12b5e544f9"
+  },
+  "SevenInit193": {
+    "axioms": [],
+    "olean": "1a485d36ad85b0d84c9f79eaa44a2956c3aba7de6009a2bc3005f60790bb8d5d",
+    "seconds": 40.88,
+    "source": "cb038c7dd37960feaf16800f8ece9bfe62338fdbc6319fbd9565fdededada23d"
+  },
+  "SevenInit194": {
+    "axioms": [],
+    "olean": "0a0fa3bb39c14d6e5d9563e8f7be709c9ea6c1ebc62eee3127cde2921912d4fc",
+    "seconds": 37.01,
+    "source": "0434ce18209c4afbae04b49eb4ed53292378b3cacee1b44fbb2a9377db99c6dd"
+  },
+  "SevenInit195": {
+    "axioms": [],
+    "olean": "6c36505189aebe82092a65f4ee0f54b8a23eb641fda263e73440ebfbbf799f0d",
+    "seconds": 31.47,
+    "source": "09695ec831584247b25ad3fd4de3adcfb031828392a9bd76379ed3ae5dbbde91"
+  },
+  "SevenInit196": {
+    "axioms": [],
+    "olean": "e1c9856950d4db31b41181a759d49203d9539bc91a257811442ca3c468ef099c",
+    "seconds": 40.43,
+    "source": "e59fdfcba4903087a6e243cc0b26ee1d3bc72c8dac8e7dd4bcb33f1ed3c2c069"
+  },
+  "SevenInit197": {
+    "axioms": [],
+    "olean": "f40fbc078f0f11aae5bc896cd8b7b39db7adb78f543ca929fb944d407e3a067f",
+    "seconds": 39.21,
+    "source": "9acedabdf0006ce8c9cdee9b5a57227a3bae753c863765c995ab737e22c2c1c6"
+  },
+  "SevenInit198": {
+    "axioms": [],
+    "olean": "a7605261e88c08a01868127f917783acc80c69532cc0512d35643956c4eba877",
+    "seconds": 28.75,
+    "source": "dd4a6e527e2a738d1c2c32e5dfe770b0991fb5cf2d3ebe4b996320e0fd5c8a83"
+  },
+  "SevenInit199": {
+    "axioms": [],
+    "olean": "b8639b1d94cfd16f42bf94dfba7103629d505a1386e420b01035e83f1f3e14ea",
+    "seconds": 20.99,
+    "source": "968951826106fdcff31a3caa6ddd5ad68ed95a1ceb51931b06b17c2c858f5b37"
+  },
+  "SevenInit2": {
+    "axioms": [],
+    "olean": "ad33b25a45643dc8168fe43365e69099d1653c1304832f4c9d943e015485f011",
+    "seconds": 6.86,
+    "source": "f20c229f1846ba3f929c5903188bc0470e786d227792bc8515c8ac7bcfa27b3f"
+  },
+  "SevenInit20": {
+    "axioms": [],
+    "olean": "a43f8a6e303efb75939a877ce33a7c5578795ab33ffa3de13773ec578863b8b2",
+    "seconds": 1.66,
+    "source": "7d0b6b9d29e090373a89620a9f7ff45909ffd69691e7bea552b565a922e83a83"
+  },
+  "SevenInit200": {
+    "axioms": [],
+    "olean": "347227be12d6a52f85f8703fd2489be27dad6cc9d371e16dea971105b7296aa9",
+    "seconds": 348.01,
+    "source": "6e817ad6ab53e289c033ba3d0a6ad8162f81ad9b527d05db7940bcf4139c18fd"
+  },
+  "SevenInit201": {
+    "axioms": [],
+    "olean": "efdb4e94aa7790b4f80bc8e9297c8b08fd89c0b509ab4160fe20d31445ab097d",
+    "seconds": 40.93,
+    "source": "0980b23804d49aa0c5ce68df51d689225bffd3c118666e8476a9e666647d9ce3"
+  },
+  "SevenInit202": {
+    "axioms": [],
+    "olean": "44875ca83a4016184e68f3d1aa25dee63a51ef7abfbecbe99d6d1f6057f1de7a",
+    "seconds": 27.11,
+    "source": "58f584f2098400f8070fed0306024a223374ff0c12c54c0826c5d9ff413b006b"
+  },
+  "SevenInit203": {
+    "axioms": [],
+    "olean": "8017d5b8e118c02b12d18c49d10956a4920adbd377023b0e62dd6091a6e14cb1",
+    "seconds": 24.7,
+    "source": "1cacc793967e09d2ea4b26705a1f60b0f6ef55920373e57f1a9a72ece1f12409"
+  },
+  "SevenInit204": {
+    "axioms": [],
+    "olean": "bc89733ea5ba3a462e4f78e3ff53f70ca643a49bc0818a3e4aa412ac84c87b98",
+    "seconds": 20.33,
+    "source": "ca116c2245f6cac1ddbd46589828cc610f8296d857e8399374bd7441b939adf2"
+  },
+  "SevenInit205": {
+    "axioms": [],
+    "olean": "28c81f70e9122eacb94942dd398f7f53ee5414c091b205ea11865e955c20b825",
+    "seconds": 22.98,
+    "source": "8a1a210326c6e9e085e73b3a9ca6751d4ddf328b542749a9108a59a8508bdd7c"
+  },
+  "SevenInit206": {
+    "axioms": [],
+    "olean": "d2d3bd892396f9410b5836f9527421a4b3ea0823cfd2523820590d97097b0ec0",
+    "seconds": 19.64,
+    "source": "769a47d0e4360d123f992a27bd068f09651ec8800714405d41366ddfea5927fa"
+  },
+  "SevenInit207": {
+    "axioms": [],
+    "olean": "3aac5d4d2d86dbd25c7268648533ffe447d34aafbda922b0b89948977995a52b",
+    "seconds": 13.42,
+    "source": "231bc49e9b8e771bebf7bebd259c4008ba7796b377c087dec9ea699324cf398f"
+  },
+  "SevenInit208": {
+    "axioms": [],
+    "olean": "1779378fe91d2eafaeae06d0f751ca892432af629bb76c254333edb2257b5bb3",
+    "seconds": 7.2,
+    "source": "acf940e62f611f06c167910559cf9a5b209230145743164067e2188b21455d35"
+  },
+  "SevenInit209": {
+    "axioms": [],
+    "olean": "47569b4a360d92761bc9e4675ee66dda56c21e71693aca150bec6d5c5ec29e4a",
+    "seconds": 28.02,
+    "source": "e0654b3901ee7401edbf12c5987c74efee687c599bfbd178c3465d710dd30398"
+  },
+  "SevenInit21": {
+    "axioms": [],
+    "olean": "388610ed3e21ad552ec8082b68024b6de0e16f84f142778898c2423aca3a4719",
+    "seconds": 1.66,
+    "source": "0873c3ef87a9458afb4158c95956692de954490f2d8e5811a48b0a4f3333eb4c"
+  },
+  "SevenInit210": {
+    "axioms": [],
+    "olean": "fd7d9ca783b0578c7bc3098f979d73de39488ed8c1c525fb04d3943f0339a3f6",
+    "seconds": 27.99,
+    "source": "005d8ddbda63457b68a5ca55598af411d6d0fff33dd4fbf802e9510268da3deb"
+  },
+  "SevenInit211": {
+    "axioms": [],
+    "olean": "cc51296bec7704a2067545f9ed9f57ea958f99a56a7a5d1a6d3be96f6629dfc3",
+    "seconds": 25.0,
+    "source": "a35257a1d5984fc7920d3f15e65f09e20d1180384e790b73c7444b99d64fb417"
+  },
+  "SevenInit212": {
+    "axioms": [],
+    "olean": "dc509b4a5d4d81afac7d08f988e41ffa09ccf897b109b150ab1d24b32cecdba0",
+    "seconds": 36.2,
+    "source": "d42f108456a45408f402c8607e0703e1ebafc6fd9f6156b0ff721391d6677c9f"
+  },
+  "SevenInit213": {
+    "axioms": [],
+    "olean": "f000de6d9f4e98d809e194e396533840d4e6be8455274e68f5f294cbfa65d442",
+    "seconds": 29.23,
+    "source": "e6750cb3a67d1dcc7544b4d4bd4d26521785bd47abfd46ba6db68825f8ec6294"
+  },
+  "SevenInit214": {
+    "axioms": [],
+    "olean": "86b557293f7fd9f5ee37f998bd90e98a44dbbb6b236f4dd1bf2eb9ca651329d5",
+    "seconds": 24.39,
+    "source": "1eb0c4ece6f24d339aba25965b1cd90f81d44745b8f6f013b382ecbc5a436e52"
+  },
+  "SevenInit215": {
+    "axioms": [],
+    "olean": "ca03a3569d0abc8c986a71c2c892863ce7e8fb7aef5f0bf52b8feff95c9e1fef",
+    "seconds": 14.03,
+    "source": "4aa8ae8973fc55c8ac75239ee9d0bab593ef9c3a9c54eb9c7989dd7eb6313c54"
+  },
+  "SevenInit216": {
+    "axioms": [],
+    "olean": "f5120b93781b5af9a4329c972ce9144f5a241aaf7eeb53c6af550dcb9dec9af3",
+    "seconds": 10.34,
+    "source": "2c3295d76998b1b04ae6ddfb6c85caa016a784096e4da77cb3fd13b323f4a103"
+  },
+  "SevenInit217": {
+    "axioms": [],
+    "olean": "209ff3976e1a71065a621cb3205f9a7280683d5177c2f07b16d34ecae46b116f",
+    "seconds": 24.0,
+    "source": "295773567149bbed802c15d02f201955c3f4e433b3533b741f6b28ec87dcce01"
+  },
+  "SevenInit218": {
+    "axioms": [],
+    "olean": "2ff36374cdfe0c92fd3c5df57347afb9f489ebfafa3d5453ba37f7a4a18f28ae",
+    "seconds": 24.5,
+    "source": "52602d1bc127920497f60d728db5551f1284590053dd85d5c1efc6ebb39243c9"
+  },
+  "SevenInit219": {
+    "axioms": [],
+    "olean": "c23e3f3e57890a60f617b85a81a409315d19043c9719b70d478f24071c0e060f",
+    "seconds": 19.84,
+    "source": "22f61dce649209046a5c1973530c508640b01e23f09a338a0a023fa87dbe848c"
+  },
+  "SevenInit22": {
+    "axioms": [],
+    "olean": "38419ce9090521b1e01618bf7dc1311f83392562d4ff345775ec3cc6936c25b1",
+    "seconds": 1.88,
+    "source": "f35535fba269a8cc393bbfa3c3c8e1a84edf586034a20c52b659bcfca27d9a8a"
+  },
+  "SevenInit220": {
+    "axioms": [],
+    "olean": "045d0572bd9fed2a77d24885665011f3045343a2bfa80c234fe8be703459c202",
+    "seconds": 20.45,
+    "source": "8abb5163fa951ae14f758ee005d63a2ff21763e4c955e9a495b85913ac6aa49a"
+  },
+  "SevenInit221": {
+    "axioms": [],
+    "olean": "f3a4e77d8cfbe9464bd6d4a96892accb5230cd8d724974fb4aec71ca9163039a",
+    "seconds": 14.6,
+    "source": "b27ce6609418668a497692560b800a9cca9b62171b648928ccf10d9b1ba44966"
+  },
+  "SevenInit222": {
+    "axioms": [],
+    "olean": "9fbc1443259532dd1d9cd08187bcc660da9208e63e3be3bf4c62d960bc532682",
+    "seconds": 12.96,
+    "source": "534f67e1a3383816b9c00acc441b69964827df485fcd1e8d9dea9cda285e2c98"
+  },
+  "SevenInit223": {
+    "axioms": [],
+    "olean": "07f321684677eb28bc05ad929fc8d947ecd63ab16d7f91641c6efe32cee56c8f",
+    "seconds": 7.84,
+    "source": "8465574eef33bdb4e80abf81d2fde6759b038a9b21df9fdecbf0f07adcf4ab91"
+  },
+  "SevenInit224": {
+    "axioms": [],
+    "olean": "303858adc0ae296806dd005fca0d8383f5f850621d3f0e78c060c1be9220318d",
+    "seconds": 19.1,
+    "source": "3d96abc2ecd3a2f516d51ea5fd0dcdd16c1dceb9b57f3cc091c0ca3f2beefe98"
+  },
+  "SevenInit225": {
+    "axioms": [],
+    "olean": "95ea5cfd03f3466b824e27ae30e40e0b4943366e11202ea8209033613e967688",
+    "seconds": 19.6,
+    "source": "8f528f9c0a79f925f661f176ef140a94e55ff98c72bc5677581a6330b404e4ed"
+  },
+  "SevenInit226": {
+    "axioms": [],
+    "olean": "d599e444a120ce489d09b71fccd280d438ef13f81420e91f82f9c0ffee06f8fb",
+    "seconds": 20.61,
+    "source": "db05d4734924960f6ff9bbe1cccc3debc1cd7f7c74560ef0b2d2b3852ff4ab55"
+  },
+  "SevenInit227": {
+    "axioms": [],
+    "olean": "abc66706c40b447b261de495966e8043b7b6bfc159530d84b4c89ea12a941dfd",
+    "seconds": 14.5,
+    "source": "6d6a7d056791700b277ed1bc499cc43afeac688f151b1ac7fcf83cf386f61349"
+  },
+  "SevenInit228": {
+    "axioms": [],
+    "olean": "b8ca017fd5a94b8b27e16b1f9736a3b3b5c6b4429513329bbe47dbaa69fd3c47",
+    "seconds": 10.55,
+    "source": "fc4b5c6831ff77b0c48cb310821de6b319585682bf60ec60d6fa75985123d25a"
+  },
+  "SevenInit229": {
+    "axioms": [],
+    "olean": "536b0f3034d2821cd6dc8a525172b5eb6130a8fc5c15bf817100aa6f3b0f707a",
+    "seconds": 8.73,
+    "source": "b790d46b5ed52580ddbbbd86941548883160644c0b871c57a59c25df0e89f504"
+  },
+  "SevenInit23": {
+    "axioms": [],
+    "olean": "de1da802132d0387cdc39e6893fff52f487fa7ccc9650026735a11a0a25bc978",
+    "seconds": 1.46,
+    "source": "9669267d32492ad9e9cc6bac7161ae929e52bacaa7a16942075dccf23f34e311"
+  },
+  "SevenInit230": {
+    "axioms": [],
+    "olean": "7ac49ae2dca25c2d69559ceed41108fed5f2a8c40586386e14219358457be64c",
+    "seconds": 25.67,
+    "source": "d14fd08c7522f1c59ed8db79467bffd65d4868994ccf1d36f8d79f8f16c6c7c8"
+  },
+  "SevenInit231": {
+    "axioms": [],
+    "olean": "d85043c2a0a54220419085b41b430f5acc13977e3ccd3a746a93b94c7159118f",
+    "seconds": 19.93,
+    "source": "c1da7323696c63691941ac9d35e4b247d8fb60058c0cf07562d70fff7956667e"
+  },
+  "SevenInit232": {
+    "axioms": [],
+    "olean": "42e5706ff8309fab519a2dec73404d93b1ff05a2e51d769928643d16926ed5a1",
+    "seconds": 15.12,
+    "source": "7de5be684ac40a117840cbfc3f64809f6ac3c367a138226ed8e8a2200b442e96"
+  },
+  "SevenInit233": {
+    "axioms": [],
+    "olean": "ea5bf325830cad31796eceb8bc19442e8987ae8ef88070a465aac0ef43ce3cd6",
+    "seconds": 11.91,
+    "source": "bd1f778b6df11249316f6f97c38501d0c0bb95aa5d97e3d1698482f82de4f60d"
+  },
+  "SevenInit234": {
+    "axioms": [],
+    "olean": "434a106f0e250fcf3b62b6a6abb763a7d738fa312a441917805948f9e874d84d",
+    "seconds": 6.82,
+    "source": "40158e1b43866f3633c0a0a53e2c1cd6f47fbd2d5f7767a4249b9133218432e9"
+  },
+  "SevenInit235": {
+    "axioms": [],
+    "olean": "fb9ebf4b1ff7d592346484eabcf839a060cace2e4db6a36ddd9d463624711064",
+    "seconds": 20.3,
+    "source": "b34966732f3223f0b31f8fb65283c8e8ba95fd9d0565021db416191af82b9ec4"
+  },
+  "SevenInit236": {
+    "axioms": [],
+    "olean": "f0f0f867141e978328fcaf013cfeb34e9493765e917f6a06f7b72d10f71ed896",
+    "seconds": 18.08,
+    "source": "6a48359e249b725f21a6370c64a784440e596e798314508960249426a0b37c11"
+  },
+  "SevenInit237": {
+    "axioms": [],
+    "olean": "471e1e4101aea71455e2a3d73b9bb775a9677db0b6c193f23ad204989e5739d6",
+    "seconds": 21.09,
+    "source": "41b8622bf08448cdce1bd03ec43fcb3f4001e00a5fccbacb32c6580ef862111a"
+  },
+  "SevenInit238": {
+    "axioms": [],
+    "olean": "f9b27e1b2112461255df6676c59f178d5d6af9e8d1ee043552d712a5ac5fbde2",
+    "seconds": 11.71,
+    "source": "8345fbd125bfa48cd40d5800bd0398e1a91f5539d8dadee5cec1580b10c96b8f"
+  },
+  "SevenInit239": {
+    "axioms": [],
+    "olean": "8936de2268814a16708dfe84fa309865096bb4d6cdef22cd4d164fbb912ea40d",
+    "seconds": 20.62,
+    "source": "43f98e710b131b4f3221dc4da3f9cec190084ae3bd68980485f4f3c7a9376621"
+  },
+  "SevenInit24": {
+    "axioms": [],
+    "olean": "bb74e6a1d0ba840a3e6e6855755b2ac13780cfdb2b302aa6bf6f8b014ebe5baa",
+    "seconds": 1.6,
+    "source": "6e8d6950f2199f5252a9629bfec0ca4160504326bb591249d24fd41f7d163b0f"
+  },
+  "SevenInit240": {
+    "axioms": [],
+    "olean": "dc57b67a4c55184de4a370b8094716ef92d1015b2e668027983e93bbde2c7f2c",
+    "seconds": 17.91,
+    "source": "872e141f1dfcd82d9b01cf064066081c49d2beae81e1a40d9442f581d481758e"
+  },
+  "SevenInit241": {
+    "axioms": [],
+    "olean": "2c1398bec055671edcf11c9d135af7d4bd44511008654a8e702af44acbbf3abc",
+    "seconds": 10.76,
+    "source": "791673f8ec8d4636cb28784e16c84700db2af41c317f3ad43ad71122a17ddc4d"
+  },
+  "SevenInit242": {
+    "axioms": [],
+    "olean": "e907ce6ce793039c95074b0bbaac27627949a3108920f2a3f3c5e182f1aef3f8",
+    "seconds": 12.39,
+    "source": "a1d4c39cc9c9807f6be23f3ef6de2b00470f89d75f3c6b8a51703f61f2f4cbe1"
+  },
+  "SevenInit243": {
+    "axioms": [],
+    "olean": "bb47fc5f8d700c4b7b27a7decceef81defc57bad5365f3a3c28aa085751bc95c",
+    "seconds": 15.57,
+    "source": "5a829dd6d2867bdab2091e6d9b7e30c77dbba7ecf74290be473516e0d8ed7568"
+  },
+  "SevenInit244": {
+    "axioms": [],
+    "olean": "79defb5ec87eb4cc225d26548385b5bb4743537827fd7a18c86f743d6de95590",
+    "seconds": 11.95,
+    "source": "06233e69e43ab54ff7fa54269fe301d18a09ec24a664dcc56a094d2d75642c40"
+  },
+  "SevenInit245": {
+    "axioms": [],
+    "olean": "e6e7c6ee436efff5dcbd2062e65574b21976db3cceaf949f21412673a3cb921c",
+    "seconds": 13.52,
+    "source": "cc44975d587c5e0bd6cd5a1c2df5e63b8818726cb9bc16c523e73272810ad703"
+  },
+  "SevenInit246": {
+    "axioms": [],
+    "olean": "5dee11755e4d8bab3fe42fed4a0c6cb2bef2e2656b1f67b726cb7959a951ff61",
+    "seconds": 13.6,
+    "source": "286970f2bf0175815c78b2a6987215e35680b914fedf89d097ced1c3372a0a5a"
+  },
+  "SevenInit247": {
+    "axioms": [],
+    "olean": "48769a184a7acda553c891ac5b6f52dec7cfb0d3a2f4cd87873d18133fde3ed4",
+    "seconds": 13.43,
+    "source": "5d4ff98ea7b11f0dc3a164335ff8d832f6107dc49c238917681a7b5cd33d1d5d"
+  },
+  "SevenInit248": {
+    "axioms": [],
+    "olean": "8f8d8c295cc5b3cee6abd63d023ed60ee19227268b9efe5b2f10ac53a15bd664",
+    "seconds": 18.43,
+    "source": "49c4a020cdf56a36026bea9ade0c1292700de711184ffe3d6428122c41730499"
+  },
+  "SevenInit249": {
+    "axioms": [],
+    "olean": "1cfd02d6e1911c709e983fc108fc2830979416ed217668e216d06ecdf0385f19",
+    "seconds": 8.88,
+    "source": "93c31d12e1a2dda1470edf09a3f67ad9ca3fcbfd24da2aa1b23bf4df9c9ae43a"
+  },
+  "SevenInit25": {
+    "axioms": [],
+    "olean": "af4c9cf6ba9cc8d96b49a09862d4dfde7326fcc02f445e35d44e0cd2b1e2b80b",
+    "seconds": 1.57,
+    "source": "c85bc585607ee376d37b5c37360463267f1491780b54bd4381bfea2fe70131ee"
+  },
+  "SevenInit250": {
+    "axioms": [],
+    "olean": "60e1e578082cfc0bf5a23c0144aa66fd9717140e93663b51b135b1b80022c38e",
+    "seconds": 12.98,
+    "source": "9d273172acd7c9cd628bdd9c44716fa4d86d8da59e74b5925fec3543943208b4"
+  },
+  "SevenInit251": {
+    "axioms": [],
+    "olean": "a7ae8cc7e00f483cbaebed3ad5f32851615e8c11da83a551c1d761ffde88d992",
+    "seconds": 7.87,
+    "source": "e88f53ef33c86a360eef53f414e89a5fb65a5a6f3482e38d92488533c1371306"
+  },
+  "SevenInit252": {
+    "axioms": [],
+    "olean": "a42c29bfed356d4dba9df2b1886023dc3806744ebedb81ef70dbb8b6df230475",
+    "seconds": 9.5,
+    "source": "f2ccd6708fbc3506ac0f30dc813538c0627513c8c609418878564b97750acc5e"
+  },
+  "SevenInit253": {
+    "axioms": [],
+    "olean": "76474b5f6c28c5518bbc2fc07b250cee34f339b2d538080a8db08e19819654de",
+    "seconds": 9.58,
+    "source": "382d690b8b39488ac6072fc7d166c804779cfe6f5e334c884467596f4ae0e713"
+  },
+  "SevenInit254": {
+    "axioms": [],
+    "olean": "d572d8e8d2af8d9ceaed472c1809703246c6c56248fc35847c9d3dce2a0f8e2e",
+    "seconds": 6.77,
+    "source": "0a0d70946bcf7cc1b8561e01f8fad0ca917d3879b31dc88997b8bceefdf05fed"
+  },
+  "SevenInit255": {
+    "axioms": [],
+    "olean": "22e576c29be3d06305954e13d95031e170efff29e6c246ad9e7fd07ec30c094a",
+    "seconds": 11.87,
+    "source": "3bfe0d964fd561e227148f92c643e9e60a95f61cd4aed745549cbc2025b97a98"
+  },
+  "SevenInit26": {
+    "axioms": [],
+    "olean": "c3dcaecb10988a5ed3acaa4a2e672d626cfe5649ba0dc0beb19b1e3521301b2f",
+    "seconds": 2.52,
+    "source": "c00d3ae5a4cc2c1984943974d7633c1fbb77994e288bdfb2c468871f65638299"
+  },
+  "SevenInit27": {
+    "axioms": [],
+    "olean": "3163ab471be0dd4778b043469747927a7037efb255b3c87653c170e3781cc2c5",
+    "seconds": 1.75,
+    "source": "3fefd6519dce9e8c7ee8fc6cef291e1c372e283ca9d0f9a60ed1f71b699d7ed9"
+  },
+  "SevenInit28": {
+    "axioms": [],
+    "olean": "0a58e1ca0aafafe8fbe5890c270d8f0bb23fd8be29a784b278bd5a6b4aac4164",
+    "seconds": 1.76,
+    "source": "6048bc7de3f894cf5cfcf8f61094614109e3a4ea89da37fdba62fe10e84c9c13"
+  },
+  "SevenInit29": {
+    "axioms": [],
+    "olean": "8b081a894d183d3e1e5f3580e4cd69d78519a6bf41b9fac0fec3777f462342cf",
+    "seconds": 1.89,
+    "source": "e7711fea417c75e028b71d55edab44a601ef3c5549c7f6e24e18a97c280947d7"
+  },
+  "SevenInit3": {
+    "axioms": [],
+    "olean": "23e55b2365f93f887398bbf724d4adedb8fd5500717e64a5957abff31c1469f5",
+    "seconds": 2.17,
+    "source": "dfb7ea9563bac3d059cd9f22228fe1d41a79cf74e5961692a22a29abf5fca1a5"
+  },
+  "SevenInit30": {
+    "axioms": [],
+    "olean": "6fead502f68f08e28014eb6140ecabca40f24bf5138dbcc36f6c8b283e1d5deb",
+    "seconds": 1.65,
+    "source": "42487e27bd5a5495c0e9e4183c9e635ca5812f036ae991327b96be278821989a"
+  },
+  "SevenInit31": {
+    "axioms": [],
+    "olean": "38daed259f09291ece67c27c549d859bfd0149c72e6416c93c1d81b0b24e137e",
+    "seconds": 1.57,
+    "source": "9ed2156ce6e27703e3d875f61c0e6a97bb372d86eae38112bcd2af298fa5edda"
+  },
+  "SevenInit32": {
+    "axioms": [],
+    "olean": "cbc74a55f5cf4b5c49a19075ebf849b3645233dec2a880494bc930c13f29a2bc",
+    "seconds": 1.53,
+    "source": "6f8d6ea56f4519d08ec8bfabf35adb569767fdaa1e99e97efb4ab7ed353f9d49"
+  },
+  "SevenInit33": {
+    "axioms": [],
+    "olean": "2ef3f11836c8c7a729490d40b4df50c5745f7686385dd268046069bd71a792ef",
+    "seconds": 1.46,
+    "source": "83a85b1efb8729694d4f66c3033bcd27cbe793e30fde8e36bbd9714f0f8452d5"
+  },
+  "SevenInit34": {
+    "axioms": [],
+    "olean": "40eefd24df9f13fdc3ec9170bd88da4a43f55027b80785ef848dff1e55d5cf50",
+    "seconds": 1.64,
+    "source": "1cc21020a8debefc7b652fcc1b6e4510a961755314483a4ae3b0fb478e887da3"
+  },
+  "SevenInit35": {
+    "axioms": [],
+    "olean": "c3e23b9cf5e32f890b397c89d9179431b5944e86f3f5a2af047a7d41816c4684",
+    "seconds": 1.77,
+    "source": "87a0ef3d90c468ee44348e42b605fd4e9aadfcf5eefa976e9818f4d3a4b2b725"
+  },
+  "SevenInit36": {
+    "axioms": [],
+    "olean": "9432ef1d272748a540ec46525d1e640e8dcec0b5c477339f25a7471207fb971a",
+    "seconds": 1.66,
+    "source": "48e99e8454832dfee671f4eb6d275a0d5174816989723cb9844c22707371d6b3"
+  },
+  "SevenInit37": {
+    "axioms": [],
+    "olean": "bbe58908780bbb45e5a2d156050f16420d82d1afc4eb44cfdc0053c1eb37751e",
+    "seconds": 1.75,
+    "source": "495b9c1f93c48fd9140eaab34151054773f5fc15172dbf6c4cd13b59ef184e96"
+  },
+  "SevenInit38": {
+    "axioms": [],
+    "olean": "077dd2e2104badca797a56adba7cf57248c85d1bae250ec7c72706d17d709987",
+    "seconds": 1.69,
+    "source": "19aa5989d4cd63e14a59673025722d2d92e6f573e168ae5caa52d6225eeb1c50"
+  },
+  "SevenInit39": {
+    "axioms": [],
+    "olean": "ee04fc3a29b89b95d2132d62333e55860cb2780bae085b67dbb3cbb75a4ccce3",
+    "seconds": 1.79,
+    "source": "7d7f0bfe24a77d9835128232ce7858406e5af4784df8600c09e328cb1baaaedf"
+  },
+  "SevenInit4": {
+    "axioms": [],
+    "olean": "1d47d2f3611c1857df089ef26469159b194e7d1010a27725d1126b9537523ca3",
+    "seconds": 1.65,
+    "source": "ba1921df90de550a83e6246cd5b70ec70288b64b3a3ef52d20245562577634c1"
+  },
+  "SevenInit40": {
+    "axioms": [],
+    "olean": "7b0153d9c81470a984c4cc00c77891ba55b51df58ccaa5b50936aeb4ad36a1f6",
+    "seconds": 1.67,
+    "source": "cac757ef2e126db9cb876b03880d77bac25729ada1af0fe39f29245b4c2a5e5d"
+  },
+  "SevenInit41": {
+    "axioms": [],
+    "olean": "e14ee4b523d802d4137b29f788e31503509200014e70098fa297284dd4074d32",
+    "seconds": 1.85,
+    "source": "7e674f6c7da8d364ca3b4c8d7ebc8dfee62f725aa20d84f338d813dfed461cbb"
+  },
+  "SevenInit42": {
+    "axioms": [],
+    "olean": "49ad2ab0097d24922e0783c42fb4cbb48775bd404d20faf990336dbda076fb9c",
+    "seconds": 1.67,
+    "source": "3e53c02b94a56a32497c0c0e16871c558b845d7e80dea9aac09ece9d1c8135d3"
+  },
+  "SevenInit43": {
+    "axioms": [],
+    "olean": "3f1002171920aaf48237d891c66d0a036206f965dd01f48e41f62a4bc74b9240",
+    "seconds": 3.99,
+    "source": "e609edc75ac68698be7e3f612b1e7907b800fca7995ab89d18d0004d8f16eda8"
+  },
+  "SevenInit44": {
+    "axioms": [],
+    "olean": "66902f9721e100a498c2a5393b63e6115022b12ac8556817038973c82160c37c",
+    "seconds": 1.91,
+    "source": "6e74b72d6a3886f24a45dc30db04b5d4878dfd877ce076d59be4770c4850a02e"
+  },
+  "SevenInit45": {
+    "axioms": [],
+    "olean": "37fd911c8e58541d93c88a758b72e951fefc419fc7943d25541c8b3117730658",
+    "seconds": 3.61,
+    "source": "1c92c5d47bb24ce6ab1f4ca36afd771a327edd3230892a3a902135954864f3a0"
+  },
+  "SevenInit46": {
+    "axioms": [],
+    "olean": "3aa9a3a1f9432a8884d28f77281216121093412c40fbb8841098d85c9a7994f5",
+    "seconds": 1.73,
+    "source": "c699f0d1342d1d1a9a6950bb7326ba3531336d5e13de3de00286190ec7d35bbf"
+  },
+  "SevenInit47": {
+    "axioms": [],
+    "olean": "e615fc0c95703d747d783a2c8e97be037400641e9a838454a9eee8552eaaf782",
+    "seconds": 1.59,
+    "source": "6c8d1fe5563c82b57b25551757056392d7f2dbf6f95345e9f4e2f9732abe86cc"
+  },
+  "SevenInit48": {
+    "axioms": [],
+    "olean": "a4dd0f3a4005a99e5bd27fc367fa8e9abcfeabc29faa2b70cc9271b91e333299",
+    "seconds": 1.48,
+    "source": "2bea0876dda0adeae295f60d62755710d6033927f92c24ab900b61a08cc0c629"
+  },
+  "SevenInit49": {
+    "axioms": [],
+    "olean": "d5b318da05d3f42b2d4015a1fe2acbd332d3cadafe0aeb9224c4f5aee410d79a",
+    "seconds": 1.44,
+    "source": "623c4c9d7341092e8665bdd644ec587eff3260fe73ae667473fb0aec0575ac3a"
+  },
+  "SevenInit5": {
+    "axioms": [],
+    "olean": "d642234b0c3e74ee5f85dea74d4a7ec6b3ebb9dedf078b17fe40a6acb021044b",
+    "seconds": 1.89,
+    "source": "8782c4b2edb3151d237afbac92ee23d0e143498ff534decc20d1ef58eed6d80f"
+  },
+  "SevenInit50": {
+    "axioms": [],
+    "olean": "4b1227535d127627d9a3f7ae3a3635f24cc31a10e17744a51f5b9514cf94d96f",
+    "seconds": 4.99,
+    "source": "91104193d6a9381745f62479757af587628ee012ea65eec9d98a17a550181481"
+  },
+  "SevenInit51": {
+    "axioms": [],
+    "olean": "a5fd738000fbec7e0831e338ca35ae2970a99a6475d07ea4191a0c02c4a6112e",
+    "seconds": 1.78,
+    "source": "52c8de01dd9715e30e0e23da473e28ee9732b968ccdac852299ce7ea905bd1b4"
+  },
+  "SevenInit52": {
+    "axioms": [],
+    "olean": "2f6152272494f40fd626d0cdfb067f0bbd2cd9bef594e4e005f9a0def1b35e13",
+    "seconds": 2.77,
+    "source": "1e949675b56ac44c7f7677eaf9c720e3f2913e7ddd06f7facaa58c52a8b5b266"
+  },
+  "SevenInit53": {
+    "axioms": [],
+    "olean": "4c0da3b788da4e7ac1472390413e3e072e6c2ce37e5c51455399cee72d53332a",
+    "seconds": 2.74,
+    "source": "588a3c580dcf2efada267dcc0fafcdef126671f9d220fda7268c279a4a8a64c6"
+  },
+  "SevenInit54": {
+    "axioms": [],
+    "olean": "95b496d174c5f3359b4ec7dff545dce08db5c7d27ada970ddeee99d2e71a05e3",
+    "seconds": 3.22,
+    "source": "ff9c5fde68fc1dbbd956fb45a5eb9bfc8c071ecaa852cf1ce62eef12b53be9aa"
+  },
+  "SevenInit55": {
+    "axioms": [],
+    "olean": "028fd6acc9be4705eda69d07335b8e0cd4a1401c74d21aed54fa67da329e2482",
+    "seconds": 4.51,
+    "source": "cd2d430819eb866e24a39b11c12b0fd34b49325dc615876c13ccce52efd2026c"
+  },
+  "SevenInit56": {
+    "axioms": [],
+    "olean": "405df196b5915997b4fb242062a7a423f48726947f35d57fa6c5ac771a6c2ac3",
+    "seconds": 1.63,
+    "source": "0bb0619d323893ea96e1100f819c9399883856fa303db32e9f7ce4385a83aeb2"
+  },
+  "SevenInit57": {
+    "axioms": [],
+    "olean": "6b6b63c877ceb6d9bbb720bcd421fc180dabb41f3b22a5ae9b42dbd8106b292b",
+    "seconds": 1.75,
+    "source": "767b9e7acde557966457da6be9da8073cb2625743cf87e4b435711777f80d57a"
+  },
+  "SevenInit58": {
+    "axioms": [],
+    "olean": "97f715ac7b1a60fcf881df0604ad68423d58ac60c40a8d18fd8f2d73e62a075a",
+    "seconds": 1.83,
+    "source": "4d0da4b896fc0e3b093ea31d3af8bffadfc6c0a31c8a717a1d1397f201a1cbcf"
+  },
+  "SevenInit59": {
+    "axioms": [],
+    "olean": "cf9576d5bf2e49d250992df2ddb39e2b417210178353998915a08e8006ef9021",
+    "seconds": 5.81,
+    "source": "a2ea1cd00f3c4723e64047d6f56eb6fbe3d3419b23d161975b1a169301466f92"
+  },
+  "SevenInit6": {
+    "axioms": [],
+    "olean": "0da014b6226d182346e6a9e5586bfd2683b6bb58e45fe9b58ec00dcf5afe2039",
+    "seconds": 1.64,
+    "source": "e735c1c9f20bb95c7981fd97ccdbe2c2259ac623bd4c34bebeca04487e6631cb"
+  },
+  "SevenInit60": {
+    "axioms": [],
+    "olean": "2c08741f78a3829bceb8f0e4097386723ce616750842ea6d3f9e551057d404c0",
+    "seconds": 7.89,
+    "source": "660d4d05adcd5cb626ff502b3f3eb0083109573db8c65b60468e0fd00a8b917f"
+  },
+  "SevenInit61": {
+    "axioms": [],
+    "olean": "1c3baf97c28277333c02938e387c5d568ccebdf0fe80cb1a7b5f630d1c0c495b",
+    "seconds": 1.84,
+    "source": "858633284b46fa41964ec4c00c03db6d9e30d63014bb665b553f0e5619c19d71"
+  },
+  "SevenInit62": {
+    "axioms": [],
+    "olean": "d5e7affdaa7ad7f751895c73f89f36935a124db6a759e8a465d2c29bbfc6cb36",
+    "seconds": 1.76,
+    "source": "e8e7401b68c65a155485727d420736be4b590d442e68d7011978eb6c8837baeb"
+  },
+  "SevenInit63": {
+    "axioms": [],
+    "olean": "a5337bb8cf64b6cdf243944b13b8b5f23b942fe07786d50303a0625f93ddbb23",
+    "seconds": 1.83,
+    "source": "a3b12feb38803069dcc37326fea6b3f86f37953597ac98e2ad14481fc0a14a4a"
+  },
+  "SevenInit64": {
+    "axioms": [],
+    "olean": "69f9bc5ab6d19e58c8597692b08a1df21a4f47d966741a399998989bb8e4b40e",
+    "seconds": 1.68,
+    "source": "5df65ef8f7ea6c5dcce1a0f334b12a29cb05c4a15f6d57e1429761c32aa666b3"
+  },
+  "SevenInit65": {
+    "axioms": [],
+    "olean": "24db24609d7e454ebd87071a453d921be8b14ef21ed7c095cb647922f155218d",
+    "seconds": 1.67,
+    "source": "0a53d99af257ccd8ad5ca79eacd288c6b621f0eb3810656b2b63e891cfaf2f58"
+  },
+  "SevenInit66": {
+    "axioms": [],
+    "olean": "7d9f86a762a7992304ee034a4b9f22918867706a7969afe33faba951becfa4ea",
+    "seconds": 1.59,
+    "source": "aba005a3b306c1439262c3d0693d39ed701a6383fe5591fcff6387c9e9ad18ce"
+  },
+  "SevenInit67": {
+    "axioms": [],
+    "olean": "5634c47ed6145b1510e9994e5c0ca52bb2740a6e92a1a43f7341bbcf1bc7b77e",
+    "seconds": 1.49,
+    "source": "1d318c2dada8ca3cfaefdce38757271815d780933cdeb05a6ad27b2448d48375"
+  },
+  "SevenInit68": {
+    "axioms": [],
+    "olean": "8d799756879d59000364b1f19dcdfb38c903e168de4fb3df5ec06724422f3ad8",
+    "seconds": 1.48,
+    "source": "f4ac30027ea370379e66368ba3a708871f1ee69b7313d0cce408fa03c8a3b983"
+  },
+  "SevenInit69": {
+    "axioms": [],
+    "olean": "be37472dd31c583287a53060af7a4cdf93f15f92c4c3db787cfcbb4419813f43",
+    "seconds": 1.79,
+    "source": "e4f4e0fc94e461be52221ff2f6048d567e4849584b3f6d11a4805f53b98e0a0a"
+  },
+  "SevenInit7": {
+    "axioms": [],
+    "olean": "a1ac2d26d9d950a78a7e10efc0e1c63b30c59cd2b007adc755714fb8b38532d6",
+    "seconds": 1.85,
+    "source": "2b2cf4c864726e0bd855c725de17d0244a54e8bbb6d9d2d402419792a785ea4d"
+  },
+  "SevenInit70": {
+    "axioms": [],
+    "olean": "9169cd1faa9a578586eede459421488e1b7464d1ac1770a077bcbe40e54e80ed",
+    "seconds": 1.93,
+    "source": "5603d5354e196abd4b19a680b2737aa41e2ad7f4b6db91bbd27f257e31b894c3"
+  },
+  "SevenInit71": {
+    "axioms": [],
+    "olean": "c7c871608137eb262181d6237b55bf5f97399d0230ed6b96baf3d6d309928f91",
+    "seconds": 1.66,
+    "source": "02e9980f51aca67c118892239a7432facd3f07714fc9fd97c7fee9cc24fc487b"
+  },
+  "SevenInit72": {
+    "axioms": [],
+    "olean": "8d92aceb593d6685ff7af752a8bc83ab613176cebaf767fc20e42c91ced0f6ab",
+    "seconds": 1.81,
+    "source": "6e30cdd38a8342badd74064f77dd1de6bc346a891e88f1b30285e11da7c8132d"
+  },
+  "SevenInit73": {
+    "axioms": [],
+    "olean": "7946f7dcc324e84a1b49b065c22f2be19a41c78542488ec232358ef1cef52e62",
+    "seconds": 1.57,
+    "source": "fad17b10ba8f302eb7857b7a6289a8604d83cd17c423e3ac60a6dea8a7db1ed0"
+  },
+  "SevenInit74": {
+    "axioms": [],
+    "olean": "30a06809cc26a1b4289838e8f9c25aad8bb646863ac3dc51c2dc5856678caff9",
+    "seconds": 1.64,
+    "source": "dd6fc798d0c5680bcd6a8a9c08fcabe530e9c2bc012fb600582c2de75b0d9401"
+  },
+  "SevenInit75": {
+    "axioms": [],
+    "olean": "8b3315846ab0852c80344522aab01115f6bbc0403218a5ec60f45da8d4bf3e7d",
+    "seconds": 1.59,
+    "source": "385a301da50d939e3ce5388cc542350a68a41aad75e7ab5079de68e4b6aee5c4"
+  },
+  "SevenInit76": {
+    "axioms": [],
+    "olean": "978c96e528fc5ff44eac0f2d3a56fb15a96987da3a819f0b88ce0322f69013f8",
+    "seconds": 1.66,
+    "source": "92617c492d2d335300081002c2b833d48ae56e61794c1e66079fdc9d7d9fc07c"
+  },
+  "SevenInit77": {
+    "axioms": [],
+    "olean": "242712f75112f13b1b845156594794e96e4c4dd51e93b8d1dd6c155d7ed614fd",
+    "seconds": 1.95,
+    "source": "278449ffd92239d0824687c8e14fd2e3fa33d344bd18e352e461e28f8236a898"
+  },
+  "SevenInit78": {
+    "axioms": [],
+    "olean": "38ae003f13f509e25c68bac8f96ccb85c94a66cbbb4e37a94c3922f889d7337b",
+    "seconds": 5.95,
+    "source": "86348a4c0dfff4f79b82fb09f3f20638a23d8a1701e3fd07dbb74bff4b954919"
+  },
+  "SevenInit79": {
+    "axioms": [],
+    "olean": "eee6c7708f0a4852d19ae8b26396005a607e69439f29418aef3c4e80c21cca7d",
+    "seconds": 3.82,
+    "source": "c773c24897a6749564705fd912c320a2c4b776878b8a141967bfa94303239c45"
+  },
+  "SevenInit8": {
+    "axioms": [],
+    "olean": "d88bcbbdb4dd48fe4f606458321eb6c2e056360ad687cb5ec0d9b93fd66324e7",
+    "seconds": 3.09,
+    "source": "05965f26b238ef6f50b6e94ca3c02127805cea202279d5c9c8a3f1c2156edb4f"
+  },
+  "SevenInit80": {
+    "axioms": [],
+    "olean": "b7510d5ab30aeac5d9609fbb27770a92a9c90268aee2c3cafce778a996d992bd",
+    "seconds": 1.9,
+    "source": "c8519a281cf2a65463f0ac3759baa9dfcce78dbe2e904b97fca97725d534c514"
+  },
+  "SevenInit81": {
+    "axioms": [],
+    "olean": "7988a6efd18b62c172969545986706c59c853fc354a5ddc3410cecc19d4c8070",
+    "seconds": 1.63,
+    "source": "580e021e36aabaa7b748b3b813b6c48a00facf9bced02c65979f10fb62d535f2"
+  },
+  "SevenInit82": {
+    "axioms": [],
+    "olean": "f45170b4bfa68e3bc950f8e2ccb4d29490c75ab7dc94766f6972d78d54703923",
+    "seconds": 1.59,
+    "source": "61231fbb4473521267a90b0b768f341f775b5b3b38ae4384e4e766a37cbcf3c8"
+  },
+  "SevenInit83": {
+    "axioms": [],
+    "olean": "1cc36e6665761f999d3adf0aacbf2574ddaea945f5f0f6fef9d0930793c422f1",
+    "seconds": 1.56,
+    "source": "48f2e2f05bced53243580e23860e5f09a7a51a2d73f931f7f2124aa576d77f5d"
+  },
+  "SevenInit84": {
+    "axioms": [],
+    "olean": "acba7d52d1454653f1013fd225a3831feee1fea24aa827ca565bfefb378b9e75",
+    "seconds": 1.56,
+    "source": "e6a86afdcfb7128e64dd14b855b7b3040c8734212cbac10a57bb561e8d05f85c"
+  },
+  "SevenInit85": {
+    "axioms": [],
+    "olean": "83be330da9be20e779d7696fe809a9eb78563d2e647fe50a28ce6af15bc055ab",
+    "seconds": 1.66,
+    "source": "0ba6d56423eae17ae56e7a3206a4956b67f00f59ae13b419136f804a05a48444"
+  },
+  "SevenInit86": {
+    "axioms": [],
+    "olean": "5a6a13e24216e441f56b37c075c6a92edf2b69d42bd0786e12fae4d3d470ae8a",
+    "seconds": 2.07,
+    "source": "083420b4a0007f6ed3c9a6d552efa2a846053ae4c7fee4e403d432e0dbb6efa1"
+  },
+  "SevenInit87": {
+    "axioms": [],
+    "olean": "6b97cf687eab7a86fb372c77e213d4591726a4642ed9580947a92881ca5dbddb",
+    "seconds": 3.51,
+    "source": "4bd7b96636a6387046391d6f1f340423e15d031d4fef1479971c3b4c2d19d491"
+  },
+  "SevenInit88": {
+    "axioms": [],
+    "olean": "fd8c7739eb9cc166a0b9732ff82231ba085822095629b7e7d04ebf69e30ecf86",
+    "seconds": 1.7,
+    "source": "a3c7aa440e8f575b6b115d944c8b538849f3c14b7b20e8367607355caaf42513"
+  },
+  "SevenInit89": {
+    "axioms": [],
+    "olean": "d68e0ec17b061af5633047de81148307093e10bf2678ee98882c2c4149977a3d",
+    "seconds": 1.65,
+    "source": "7de3e7eb178faeac8163bd27f6004d0c64f02fc227095f9337f0a43a615f4c73"
+  },
+  "SevenInit9": {
+    "axioms": [],
+    "olean": "31f1048532af93ca14c92b42cb3279283ce30c840f4101e72df24972f64ab59c",
+    "seconds": 1.69,
+    "source": "ecaa9e3c4606d6f250343765997f12619887e6601cfdb609d7da8c9f06a450c0"
+  },
+  "SevenInit90": {
+    "axioms": [],
+    "olean": "4f864116429f7a81c2fae21e70d96be2a3dec78d0ec455dc41e455a7a8b8614d",
+    "seconds": 1.56,
+    "source": "780761ce105d5e9e37ae264e4b33c12da912c767a3cb0b739b2983a611d90fe0"
+  },
+  "SevenInit91": {
+    "axioms": [],
+    "olean": "24dc3acd03de578b01d0f22243df4c87c27899be1a61e327a5c33f5a5f2b26de",
+    "seconds": 2.69,
+    "source": "3209f0a200ea4daa586c3cccfac79b32af859c178fd503b3cdc47b39d47167e3"
+  },
+  "SevenInit92": {
+    "axioms": [],
+    "olean": "579c6dd310b0f0b686ff008c2803e175cd23ad68213939d0aa4c4db5226def46",
+    "seconds": 1.7,
+    "source": "4adfd1ed6b01ee3dc8ccdda7534d2850072a645f042c522b76170bc6c0ef4661"
+  },
+  "SevenInit93": {
+    "axioms": [],
+    "olean": "77a7ba3f03ccc069b01ffe8d6dc07527164c426491c2a19cba8e04da490c239d",
+    "seconds": 1.85,
+    "source": "ab6022a9c3287de54caddf871062b99bd6c7f4f5499fab47af75bbed13a0727b"
+  },
+  "SevenInit94": {
+    "axioms": [],
+    "olean": "c09f54fdc0126028841d4c8610e9a2da362772696294942cc1b94ce7e5d9da8c",
+    "seconds": 1.6,
+    "source": "48b489be590d6e1636cc05bd018f2547fa81e205c9f28bfd01dd4b48c36525bd"
+  },
+  "SevenInit95": {
+    "axioms": [],
+    "olean": "84d4f9be1d97c3826bfb0b29518a4f5af64ef9e4dc17b6f3dd0f5f6fef2cef78",
+    "seconds": 1.65,
+    "source": "9a05bfccd9613231020da8be5cd8584e10d4ff63333cc5526d470c8cfb2a11ac"
+  },
+  "SevenInit96": {
+    "axioms": [],
+    "olean": "d4c06d05b40f795985cd8f33490713831820a0073f511b20e9be66286206bab2",
+    "seconds": 1.76,
+    "source": "9df128b1ec0e8cc3f3404e842621f1787d067bef1ac762afef1e921648df074c"
+  },
+  "SevenInit97": {
+    "axioms": [],
+    "olean": "6863d539943fbe8cb17dcc141fb9868c383138c7c8f14f79476d53db3758b3f5",
+    "seconds": 1.63,
+    "source": "e02bb6d3a5a691deca180c4e17770c8baf59543afe557d55a8b32058741c1623"
+  },
+  "SevenInit98": {
+    "axioms": [],
+    "olean": "e6ef54ce4177c19203de9364a41e58ee70c0cdc133e40828ab4c2ccd25a469e4",
+    "seconds": 2.0,
+    "source": "6ac8741534289b89c9159d8cc9ff22630998b291eb97b766b8dfbe23c17a327d"
+  },
+  "SevenInit99": {
+    "axioms": [],
+    "olean": "ba0105bf8d367a317c1784e06cb4d894baf059997f55fc30bc75f4ab6d0d334a",
+    "seconds": 2.12,
+    "source": "b82b52726bb8a9bf534bbb032db6f5a149ff7b139d8c6a6c8e9eed0d661cc339"
   },
   "Shapes": {
     "axioms": [],
@@ -6275,6 +8678,77 @@
     "olean": "da78294eaf75e42409605612f59fc36df76633df5e84f53ea55e4edbe1ccc0ad",
     "seconds": 1.65,
     "source": "45c79afd54c4b979f2fb0b1018cd6180ba7f18ea4b4c154933e5024338c2f27e"
+  },
+  "WideAudit": {
+    "axioms": [
+      "'TwoLevels.Wide.sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'TwoLevels.Wide.done' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "58ca23ed42f19826f393ebb1083f43974596723828c543f9094c534777f89ae2",
+    "seconds": 7.44,
+    "source": "f742c9b75a278d9887d308574801b6675d94e8e16de2696c9aa473ecd43056ce"
+  },
+  "WideBook": {
+    "axioms": [],
+    "olean": "a27ff5cfa27ca9486c6b2ffae4fc99ee13455e080bb84632d0bf13d1037e457a",
+    "seconds": 2.16,
+    "source": "e989c44671a8b0989e483dc2309dff1bfe0a07be3e037d9974232c990b16326e"
+  },
+  "WideDigits": {
+    "axioms": [],
+    "olean": "34b4697a30f91d9698c69ac567e2624fa6988274b7e314daa7e324dc0b5e4b5f",
+    "seconds": 9.03,
+    "source": "5061adf9e982e1038b9d91fe59c7093ab7789091e1405e67fab4417dde8919ab"
+  },
+  "WideFitting": {
+    "axioms": [
+      "'TwoLevels.Wide.contradict_fit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "6f1617c26415c96770e90cb4a3764fdd71caa1fc89807be35232f43ebb13cb57",
+    "seconds": 6.63,
+    "source": "f1fc1b8ce5bfd8e4fd9554121593f77d21d0a34eeac4107c8b7422dfe3946a31"
+  },
+  "WideRule": {
+    "axioms": [
+      "'TwoLevels.Wide.Rule.sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "b7296e4bcffe77877ff15c4d395879aabcb3522250fd4e6202d77b9890023ae1",
+    "seconds": 6.18,
+    "source": "f6564bc8d3c9b6bcb3a6a3238702a84574f3068ba44203be77c7f5a6033ac537"
+  },
+  "WideSeed": {
+    "axioms": [],
+    "olean": "47aa4ca4733b7ad22377d5c9bee46add2b271d4ec5f34da3a4e050790c17dd27",
+    "seconds": 2.23,
+    "source": "d9e842c085a8ede849682a6a7e564a1bdbc9973d443a415c6326864968531bec"
+  },
+  "WideSwift": {
+    "axioms": [
+      "'TwoLevels.Wide.Book.from_swift' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "c2d2297a6697bbeaaabc680c1e32061476e7bbc5b8c8ff4a21321bd3ca0a4fcb",
+    "seconds": 4.16,
+    "source": "7559280d3a2bd3c985d8a2fbe092684bc31b6ee34dc139c5a06d0ec2e6d0ca17"
+  },
+  "WideTotals": {
+    "axioms": [],
+    "olean": "85af51aee3dfdddec1b1d611070a4d199444d5b0736161521ccdb3eb87246c60",
+    "seconds": 4.01,
+    "source": "5437c22f6b762d9bd60014d4e6c34e770b61516b960d50bbc948c7e28a19f5ea"
+  },
+  "WideTrail": {
+    "axioms": [
+      "'TwoLevels.Wide.Trail.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean": "450f7de64e6c9b92ecc6450fe798006e2191405229a1f46775f5c38c2a22f929",
+    "seconds": 8.29,
+    "source": "e083d808e7e44621e0cf3f086d0c1ba0312488fe3a2e0da4a5a249f28e22b32f"
+  },
+  "WideWords": {
+    "axioms": [],
+    "olean": "4f5a1a6242dfd858650e805aafbb7a8f34d9f356e25b070f6b9c54b550a0780b",
+    "seconds": 10.44,
+    "source": "effbd289533b7b951a7d7e804f8612f0dedfa6227a5311e691d846103ba409d9"
   },
   "Words": {
     "axioms": [],

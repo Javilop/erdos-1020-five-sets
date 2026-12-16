@@ -36,7 +36,7 @@ def main():
             upstream = text[text.index('theorem erdos_1020 '):].split(' := by', 1)[0]
             bridge = (Path(__file__).resolve().parents[1] / 'review' / 'Check1020.lean').read_text(encoding='utf-8')
             statement = bridge[bridge.index('theorem check_1020 '):].split(' := by', 1)[0]
-            constraints = ' (size : r = 5) (cases : k = 5 ∨ k = 6)'
+            constraints = ' (size : r = 5) (cases : k = 5 ∨ k = 6 ∨ k = 7)'
             if statement.count(constraints) != 1:
                 raise ValueError('Missing or changed parameter restrictions')
             transformed = statement.replace('theorem check_1020 ', 'theorem erdos_1020 ', 1).replace(constraints, '', 1)

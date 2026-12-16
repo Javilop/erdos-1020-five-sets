@@ -42,7 +42,7 @@
 \newcommand{\card}[1]{\lvert #1\rvert}
 \newcommand{\bs}{\boldsymbol}
 
-\hypersetup{pdftitle={Five-sets with no five or six pairwise disjoint members},pdfauthor={Javi Lopez}}
+\hypersetup{pdftitle={Five-sets with no five, six or seven pairwise disjoint members},pdfauthor={Javi Lopez}}
 \setlength{\parindent}{0pt}
 \newcommand{\repo}{\href{https://github.com/Javilop/erdos-1020-five-sets}{\texttt{github.com/Javilop/erdos-1020-five-sets}}}
 \newcommand{\size}[1]{\lvert #1\rvert}
@@ -66,16 +66,16 @@
 \thispagestyle{empty}
 \llabel{EXTREMAL SET THEORY}\hfill{\small 16 December 2026}
 \par\vspace{7pt}
-{\LARGE\bfseries\color{blueblack}Five-sets with no five or six\\[2pt]
+{\LARGE\bfseries\color{blueblack}Five-sets with no five, six or seven\\[2pt]
 pairwise disjoint members\par}
 \vspace{4pt}
-{\large Javi Lopez}\hfill{\small\textcolor{accent}{Version 1}}
+{\large Javi Lopez}\hfill{\small\textcolor{accent}{Version 2}}
 \par\vspace{8pt}
 \hrule
 \medskip
 \textbf{Abstract.}
 We determine the largest size of a family of five-element sets with no
-$k$ pairwise disjoint members, for $k\in\{5,6\}$ and every ground-set size.
+$k$ pairwise disjoint members, for $k\in\{5,6,7\}$ and every ground-set size.
 We also determine all equality cases. A sufficient condition for the
 Erdős matching formula at a fixed pair $(r,k)$ is a single weighted
 inequality for $(r-1)$-sets and $r$-sets on $rk-1$ points. We prove
@@ -115,11 +115,13 @@ $k$ & $5k-1$ & $b$ & $C_k$ & $S_k(b)$ & $S_k(b+1)$\\
 \midrule
 5 & 24 & 26 & 42,504 & 39,446 & 47,081\\
 6 & 29 & 31 & 118,755 & 104,131 & 120,646\\
+7 & 34 & 37 & 278,256 & 265,986 & 300,566\\
 \bottomrule
 \end{tabular}
 \end{center}
-For example, the maximum when six disjoint five-sets are forbidden jumps
-from $118{,}755$ at 31 points to $120{,}646$ at 32 points.
+\href{https://github.com/Javilop/erdos-1020-five-sets/releases/tag/v1.0.0}{Version 1}
+treated $k=5,6$. This version adds $k=7$. In that case the maximum
+increases from $278{,}256$ at 37 points to $300{,}566$ at 38 points.
 At each displayed $b$, the complete family is strictly larger than
 the family meeting $k-1$ centres. At $b+1$ the inequality reverses.
 Monotonicity of $S_k$ then gives exactly one transition for $n\ge 5k-1$.
@@ -140,12 +142,13 @@ Both avoid $k$ disjoint sets. The conjecture is listed as
 Frankl~\cite{frankl} proved the formula when
 $n\ge(2k-1)r-k+1$. Between $n=5k$ and this range the intervals are
 $26\le n\le40$ for $k=5$ and $31\le n\le49$ for $k=6$.
+The corresponding interval for $k=7$ is $36\le n\le58$.
 These comparisons locate the finite cases covered here, without
 claiming priority for every value. Large-parameter results include
 \cite{chi,largeN,largeS}. We use the trace perspective of Hou, Hu and
 Liu~\cite[Section 2]{hou} for four-sets. The computations in
 \cite{roman,bm} treat different pairs. Our certificates for $r=5$ and
-$k\in\{5,6\}$ prove a two-layer inequality and yield the
+$k\in\{5,6,7\}$ prove a two-layer inequality and yield the
 formula and all equality cases for every $n$.
 
 \paragraph{Notation.}
@@ -198,9 +201,11 @@ a matching of size $k$. For $0\le j\le r$ define
       E\cap[m]\subseteq A\ \text{for some } E\in\F\right\},
   \qquad Z_j=\binom{[m]}j\dif D_j .
 \]
-Each $D_j$ is shifted. Indeed, move a label of $A$ to an earlier
-unused label. If that label of $A$ occurred in the witnessing trace,
-make the same move in $E$. Otherwise retain the witness.
+To see that $D_j$ is shifted, take $A\in D_j$ with witness $E$.
+Replace $v\in A$ by $u<v$ with $u\notin A$. Since $u\in[m]$ and
+$E\cap[m]\subseteq A$, we have $u\notin E$. If $v\in E$, the same
+exchange in $E$ gives a witness in $\F$ by shiftedness. If $v\notin E$,
+the original witness still works.
 The $D_j$ are upward closed across the layers, and
 $\sh Z_j\subseteq Z_{j-1}$ for $1\le j\le r$, where $\sh$ denotes the lower shadow.
 
@@ -209,14 +214,17 @@ The pair $H=D_p$, $G=D_r$ is admissible. Moreover $G=\F\cap\binom{[m]}r$
 and $A\cup\{m+1\}\in\F$ for every $A\in H$.
 \end{lemma}
 \begin{proof}
-Complete a witnessing trace to the prescribed $r$-set inside $[m]$ by
-moving exterior labels to the missing interior positions. For a prescribed
-$p$-set, perform the same operation leaving one exterior position.
-Move the final exterior label to $m+1$ if necessary. These moves
-establish the assertions about membership in $\F$. A forbidden
-partition of $[m]$ would now give a matching in $\F$ by adjoining
-$m+1$ to its small part. The other requirements follow immediately
-from the definition of the layers.
+Fix $A\in D_j$ for $j=p$ or $r$, and take a witness $E$ with
+$T=E\cap[m]\subseteq A$. Pair the $j-|T|$ points of $A\dif T$
+with distinct points of $E\dif[m]$, of which there are $r-|T|$.
+Every replacement moves to a smaller, previously unused label. Thus
+each intermediate set belongs to $\F$. For $j=r$ this produces $A$
+itself. The reverse inclusion for $G$ uses the set as its own witness.
+For $j=p$ one exterior point remains. Move it down to $m+1$ if needed.
+
+A forbidden partition of $[m]$ would now give a matching in $\F$ by
+adjoining $m+1$ to its small part. The extension condition follows
+from the upward closure of the layers.
 \end{proof}
 
 \begin{lemma}\label{mixed}
@@ -276,14 +284,27 @@ then $Y$ contains every $(p+1)$-set on some $d$ points.
 \begin{proof}
 Retain exactly $\binom d{p+1}$ members. If more than $d$ points occur,
 some point has positive degree $b<\binom{d-1}p$, by averaging.
-Split at that point into the deletion $\A$ and link $\B$. The link has
-$|\sh\B|>pb/(d-p)$. To see strictness, compress the link in colex order
-onto $d-1$ points. Incidence counting gives the weak bound, and equality
-would force the nonempty compressed family to be closed under all
-one-point exchanges, contradicting $b<\binom{d-1}p$.
-The deletion has size $\binom d{p+1}-b$, hence
-$|\sh\A|\ge\binom dp-pb/(d-p)$ by the last segment of the preceding
-proof. The shadow has at least $|\sh\A|+|\sh\B|$ members, a contradiction.
+Split at this point $v$ into the deletion $\A$ and link $\B$.
+For the link, Kruskal--Katona reduces the lower bound to the first $b$
+$p$-sets in colex on $[d-1]$. Each of these has $p$ immediate subsets,
+each in at most $d-p$ of the sets. Equality in the incidence bound
+would put every possible extension of each shadow member in the link
+after compression. The compressed family would then be closed under
+one-point exchanges. Since any two $p$-sets are joined by such
+exchanges, it would be the whole layer. Thus $|\sh\B|>pb/(d-p)$.
+
+For the deletion, apply Kruskal--Katona directly with
+$q=d-1$. The first $\binom d{p+1}-b$ sets consist of all $(p+1)$-sets
+on $[d-1]$ and $\binom{d-1}p-b$ sets containing $d$. Counting incidences
+in the latter link gives
+\[
+ |\sh\A|\ \ge\ \binom{d-1}p+\frac{p}{d-p}
+     \left(\binom{d-1}p-b\right)
+   = \binom dp-\frac{pb}{d-p}.
+\]
+The shadow contains $\sh\A$ and the sets obtained by adjoining $v$ to
+$\sh\B$. These are disjoint classes and their sizes sum to more than
+$\binom dp$, a contradiction.
 On at most $d$ points the retained family must be complete.
 \end{proof}
 
@@ -429,9 +450,25 @@ The subtraction matters when several missing sets could pay for
 the same $x(A)$. For example, if $y(B_j\wedge B_{j+1})=1$, both
 endpoints are missing but the right side can lose one unit.
 
+\paragraph{One row by hand.}
+For $k=5$, line 60,566 of the decompressed certificate, counting
+the header, has weight $3{,}000$. Its sets are
+\[
+ A=(3,7,10,20),\quad B=(4,12,15,16,21),\quad C=(11,13,14,17,22).
+\]
+Keep $B,C$ fixed. Three copies of $A$ can be shifted respectively to
+$(1,5,8,18)$, $(2,6,9,19)$ and $(3,7,10,20)$. The five resulting
+sets partition $[22]$. Thus $x(A)=1$ forces $B$ or $C$ to be missing.
+If their meet $(4,12,14,16,21)$ is missing, both are missing. In either
+case, and also when $x(A)=0$, the row contributes the valid inequality
+\[
+ x(A)+y(4,12,14,16,21)\le y(B)+y(C).
+\]
+This saves one unit of the right-hand side whenever the meet is missing.
+
 \sectionpage{The certificates}
 \begin{lemma}\label{numeric}
-For $r=5$ and $k\in\{5,6\}$ every admissible pair satisfies
+For $r=5$ and $k\in\{5,6,7\}$ every admissible pair satisfies
 the inequality in its row.
 \[
 \begin{array}{c|c|r|r|r|r}
@@ -439,6 +476,7 @@ the inequality in its row.
   \text{columns} & \text{rows}\\ \hline
  5 & 5{,}168|H|\le 1{,}927|Y| & 5{,}781 & 15{,}504 & 53{,}130 & 76{,}424\\
  6 & 2{,}024|H|\le 625|Y| & 13{,}125 & 42{,}504 & 142{,}506 & 233{,}067\\
+ 7 & 98{,}280|H|\le 25{,}901|Y| & 25{,}901 & 98{,}280 & 324{,}632 & 584{,}540
 \end{array}
 \]
 \end{lemma}
@@ -469,6 +507,7 @@ $k$ & Rows of type (iii) & Zero balances & Least positive balance\\
 \midrule
 5 & 25,137 & 21,285 & 768,538\\
 6 & 52,384 & 55,629 & 176,346\\
+7 & 142,682 & 124,181 & 1,908,910\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -502,6 +541,16 @@ copies. The check tries each allowed multiplicity. For $t>0$ the row
 uses $t$ copies of the small source and $\ell=k-t$ large targets.
 The check reconstructs the meets from consecutive targets.
 
+The SHA-256 digests below identify the compressed certificate files.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rl@{}}
+  $5$ & \texttt{da80c5eb14ec474dbe67fb2c0abb998b2095db3f5b7247f7944532d1c1166a4f}\\
+  $6$ & \texttt{6b15add4ace712dc7afbbf91baa9e6295bf52afaeda731b010ad9b4e9e71fae3}\\
+  $7$ & \texttt{20a2684ff492c46dc196167792426f41328117225decb0caec1e16205fe5735c}\\
+\end{tabular}
+\end{center}
+
 \paragraph{Independent integer arithmetic.}
 Run \texttt{python3 check.py} at the repository root with a C++17
 compiler available. The Python program works with ordered lists and
@@ -530,10 +579,12 @@ The kernel checks the validity of the column enumeration, the updates
 to the integer balances and the final signs. The helper
 \shrt{kernel\_rfl} supplies a reflexivity term for a closed equality.
 The kernel checks the resulting definitional equality.
+For $k=7$, \texttt{BookNotation} expands compact certificate data into
+constructor terms. It supplies no proof of the required equalities.
 
-For $k=5,6$ the files \shrt{Exact55.lean} and \shrt{Exact56.lean}
-prove the values and the equality cases for every $n$.
-The review file \shrt{Check1020.lean} proves the two specializations
+For $k=5,6,7$ the files \shrt{Exact55.lean}, \shrt{Exact56.lean} and
+\shrt{Exact57.lean} prove the values and the equality cases for every $n$.
+The review file \shrt{Check1020.lean} proves all three specializations
 in the notation of Formal Conjectures. The final theorems use only
 \shrt{propext}, \shrt{Classical.choice} and \shrt{Quot.sound}.
 \par\medskip

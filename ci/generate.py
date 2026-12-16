@@ -14,18 +14,19 @@ import sys
 K=int(sys.argv[1])
 root=Path(sys.argv[2])
 certificate=Path(sys.argv[3])
-if K not in (5,6) or not __debug__:
-    raise ValueError('Run in standard Python mode with k = 5 or 6.')
+if K not in (5,6,7) or not __debug__:
+    raise ValueError('Run in standard Python mode with k = 5, 6 or 7.')
 cap=5*K-1
 d=cap-K+1
-namespace={5:'Five',6:'FiveSix'}[K]
-bits=6
+namespace={5:'Five',6:'FiveSix',7:'FiveSeven'}[K]
+bits=7 if K==7 else 6
 base=1<<bits
-mark={5:'',6:'Six'}[K]
+mark={5:'',6:'Six',7:'Seven'}[K]
 prefix=mark+'Batch'
-lean_namespace='Packed'
+wide='Wide' if bits==7 else ''
+lean_namespace=wide or 'Packed'
 depth=K
-mid={5:(8,11,13),6:(9,12,15)}[K]
+mid={5:(8,11,13),6:(9,12,15),7:(10,13,16)}[K]
 low=1<<depth
 ratio=Fraction(comb(d,5),comb(cap,4)-comb(d,4))
 def header(deps):
@@ -69,7 +70,7 @@ def grid():
             x,y=work(a,[]),work(b,[])
             s=[header([f'{mark}Init{a}',f'{mark}Init{b}'])]
         else:
-            if d==depth:s.append(header(['Seed' if K==5 else 'Swift']))
+            if d==depth:s.append(header(['Seed' if K==5 else wide+'Swift']))
             x,y=work(a,s),work(b,s)
         e=f'(.fork {x} {y})'
         if d<=depth or d in mid:
@@ -143,7 +144,7 @@ def make(data,scale,rows=200,steps=4):
         nextfile=f'{prefix}L{num}'
         check=f'{prefix}C{num}'
         body=[header([source])]
-        checkbody=[header([nextfile,'Audit'])]
+        checkbody=[header([nextfile,wide+'Audit'])]
         first=x
         for b in split(parts,rows):
             x+=1
@@ -195,6 +196,17 @@ def make(data,scale,rows=200,steps=4):
         emit(f,''.join(out));cov.append(f)
 
 if __name__=='__main__':
+    if K==7:
+        import tempfile
+        from regroup7 import regroup
+        with tempfile.TemporaryDirectory() as d:
+            output=root
+            root=Path(d)
+            grid()
+            data,scale=source(certificate)
+            make(data,scale)
+            regroup(root,output)
+        sys.exit(0)
     grid()
     data,scale=source(certificate)
     make(data,scale)

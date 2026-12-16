@@ -32,3 +32,21 @@ FiveSix.before56 : Erdos1020.f 31 5 6 = 118755
 'FiveSix.before56' depends on axioms: [propext, Classical.choice, Quot.sound]
 FiveSix.after56 : Erdos1020.f 32 5 6 = 120646
 'FiveSix.after56' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.counted {H G : TwoLevels.Family 34} (h : TwoLevels.Allowed 34 4 7 H G) :
+  Finset.card H * 9828000000 ≤ (Nat.choose 34 5 - Finset.card G) * 2590100000
+'FiveSeven.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.local57 : TwoLevels.LocalBound 5 7
+'FiveSeven.local57' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.erdos_1020_5_7 (n : ℕ) (hn : 34 ≤ n) :
+  Erdos1020.f n 5 7 = max (Nat.choose 34 5) (n.choose 5 - (n - 7 + 1).choose 5)
+'FiveSeven.erdos_1020_5_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.value57 (n : ℕ) :
+  Erdos1020.f n 5 7 = if n ≤ 37 then (min n 34).choose 5 else n.choose 5 - (n - 7 + 1).choose 5
+'FiveSeven.value57' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.extremizers57 {n : ℕ} (F : Finset (Finset (Fin n))) (s : Set.Sized 5 ↑F) (no : ¬F.HasHypergraphMatching 7)
+  (sz : F.card = Erdos1020.f n 5 7) : (n ≤ 37 → TwoLevels.IsComplete F 5 (min n 34)) ∧ (37 < n → TwoLevels.isStar F 5 6)
+'FiveSeven.extremizers57' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.before57 : Erdos1020.f 37 5 7 = 278256
+'FiveSeven.before57' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiveSeven.after57 : Erdos1020.f 38 5 7 = 300566
+'FiveSeven.after57' depends on axioms: [propext, Classical.choice, Quot.sound]

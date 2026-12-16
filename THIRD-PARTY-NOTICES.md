@@ -25,7 +25,7 @@ imports and adds local proofs. The original source files and their open
 statements are not distributed as proofs. [cotejar.py](formal/cotejar.py)
 checks all three definitions and the statement against that revision.
 [Check1020.lean](review/Check1020.lean) adapts the original statement,
-renaming the theorem and specializing its parameters to the two cases
+renaming the theorem and specializing its parameters to the three cases
 proved here. Its proof uses the theorems of this repository.
 
 ## Other dependencies and sources

@@ -31,7 +31,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [K5, K6]
+        group: [K5, K6, K7]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -61,6 +61,24 @@ jobs:
             tables: K6
           - group: K6-part4
             tables: K6
+          - group: K7-part1
+            tables: K7
+          - group: K7-part2
+            tables: K7
+          - group: K7-part3
+            tables: K7
+          - group: K7-part4
+            tables: K7
+          - group: K7-part5
+            tables: K7
+          - group: K7-part6
+            tables: K7
+          - group: K7-part7
+            tables: K7
+          - group: K7-part8
+            tables: K7
+          - group: K7-part9
+            tables: K7
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -82,3 +100,4 @@ jobs:
       - uses: ./.github/actions/build-lean
         with:
           group: report
+

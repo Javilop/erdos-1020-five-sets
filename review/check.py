@@ -1,4 +1,4 @@
-"""Quick audit for Erdős #1020, (r,k) = (5,5) and (5,6).
+"""Quick audit for Erdős #1020, (r,k) = (5,5), (5,6) and (5,7).
 
 Run from a fresh checkout. Requires Python 3.11+, an internet connection
 for the upstream comparison, and a C++17 compiler. The local evidence
@@ -40,7 +40,8 @@ def verify_files():
 
 def boundaries():
     for k, last, expected, other, next_value in [(5, 26, 42504, 39446, 47081),
-                                                  (6, 31, 118755, 104131, 120646)]:
+                                                  (6, 31, 118755, 104131, 120646),
+                                                  (7, 37, 278256, 265986, 300566)]:
         def star(n):
             return comb(n, 5) - comb(n-k+1, 5)
         clique = comb(5*k-1, 5)
@@ -53,15 +54,15 @@ def boundaries():
 
 def local_reports():
     proof = json.loads((ROOT / "verification.json").read_text())
-    require(proof["cases"] == [5, 6] and proof["status"] == "local compilation", "Wrong cases")
+    require(proof["cases"] == [5, 6, 7] and proof["status"] == "local compilation", "Wrong cases")
     records = proof["evidence"]
     again = json.loads((EVIDENCE / "rebuild" / "build.json").read_text())
-    require(len(records) == 1036 and records.keys() == again.keys(), "Module inventory")
+    require(len(records) == 1445 and records.keys() == again.keys(), "Module inventory")
     for name in sorted(records):
         for key in ["source", "axioms"]:
             require(records[name][key] == again[name][key], f"Build mismatch {name} {key}")
     focus = (EVIDENCE / "rebuild" / "five-sets.txt").read_text().splitlines()
-    for k, prefix in [(5, "Five"), (6, "FiveSix")]:
+    for k, prefix in [(5, "Five"), (6, "FiveSix"), (7, "FiveSeven")]:
         for suffix in ["counted", f"local5{k}", f"erdos_1020_5_{k}", f"value5{k}",
                        f"extremizers5{k}", f"before5{k}", f"after5{k}"]:
             line = f"'{prefix}.{suffix}' depends on axioms: " + AXIOMS

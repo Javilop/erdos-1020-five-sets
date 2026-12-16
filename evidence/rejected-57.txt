@@ -1,0 +1,12 @@
+Off57.lean:2:41: error: Type mismatch
+  FiveSeven.before57
+has type
+  Erdos1020.f 37 5 7 = 278256
+but is expected to have type
+  Erdos1020.f 37 5 7 = 278257
+Off57.lean:3:41: error: Type mismatch
+  FiveSeven.after57
+has type
+  Erdos1020.f 38 5 7 = 300566
+but is expected to have type
+  Erdos1020.f 38 5 7 = 300567
